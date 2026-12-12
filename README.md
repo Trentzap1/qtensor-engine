@@ -11,6 +11,15 @@ This repository contains the client SDK required to load and execute models comp
 
 ---
 
+## Latest Release: QTensor v0.02 (`Qtensor/gemma-4-e2b-it-qtensor`)
+
+* **Model Card & Weights (v0.02):** [🤗 Qtensor/gemma-4-e2b-it-qtensor](https://huggingface.co/Qtensor/gemma-4-e2b-it-qtensor) (`3.30 GiB` pure GPU / `2.17 GiB` `stream_cpu`, `58%` MATH-500, `80–87 tok/s` CUDA Graph)
+* **Live ZeroGPU Demo:** [⚡ QTensor Live Cockpit](https://huggingface.co/spaces/trentzap/qtensor-gemma-4-e2b-it-demo)
+* **1-Click Colab Verification (v0.02, Primary):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Trentzap1/qtensor-engine/blob/main/verify_qtensor_v002.ipynb)
+* **Archived v0.01 Verification Notebook:** [`verify_qtensor_v001.ipynb`](verify_qtensor_v001.ipynb)
+
+---
+
 ## The Foundation
 
 * **Zero-Byte Disk Writes:** Purely deterministic closed-form execution.
