@@ -83,7 +83,7 @@
         <a href="/#releases" class="hover:text-[#0b0b0b] transition-colors">Releases</a>
         <a href="/#try-it" class="hover:text-[#0b0b0b] transition-colors">Try It</a>
         <a href="/#how-it-works" class="hover:text-[#0b0b0b] transition-colors">How It Works</a>
-        <a href="/#consult" class="hover:text-[#0b0b0b] transition-colors">Consulting</a>
+        <a href="/#contact" class="hover:text-[#0b0b0b] transition-colors">Consulting</a>
         <a href="/contact" class="text-[#0b0b0b] font-semibold border-b-2 border-[#0b0b0b] pb-0.5">Contact</a>
         <a
           href="https://www.linkedin.com/in/trent-i-parsons/"
@@ -106,21 +106,20 @@
           <span>Explore Models (HF)</span>
           <span aria-hidden="true" class="text-xs">↗</span>
         </a>
-        <button
-          id="btn-open-brief"
-          type="button"
-          class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-5 py-2.5 rounded-full text-sm font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
+        <a
+          href="#contact"
+          class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-5 py-2.5 rounded-full text-sm font-medium hover:bg-black/85 transition-all shadow-sm active:scale-95"
         >
-          <span>Book a Custom Compression Pilot</span>
-          <span aria-hidden="true" class="text-xs">↗</span>
-        </button>
+          <span>Book a Pilot</span>
+          <span aria-hidden="true" class="text-xs">↓</span>
+        </a>
       </div>
     </div>
   </header>
 
   <main>
     <!-- CONTACT HERO SECTION -->
-    <section class="relative pt-20 pb-28 sm:pt-28 sm:pb-36 lg:pt-32 lg:pb-40 border-b border-[#0b0b0b]/10">
+    <section class="relative pt-20 pb-20 sm:pt-28 sm:pb-24 border-b border-[#0b0b0b]/10">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div class="max-w-4xl">
           <!-- Eyebrow -->
@@ -143,7 +142,7 @@
         <!-- CONTACT CARDS GRID -->
         <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
 
-          <!-- Card 1: Trent Parsons (LinkedIn) -->
+          <!-- Card 1: Trent Parsons -->
           <div class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-8 sm:p-10 flex flex-col justify-between shadow-sm hover:border-[#0b0b0b]/30 transition-all">
             <div>
               <div class="flex items-center justify-between mb-6">
@@ -156,7 +155,7 @@
                 Trent Parsons
               </h2>
               <p class="text-base text-[#5b5a55] leading-relaxed mb-6">
-                Architect of the Role-Constrained Fisher-MILP compression methodology and founder of ZeroFold and QTensor. Leads core R&amp;D, IP strategy, custom compression pilots, and institutional partnerships.
+                Architect of the Role-Constrained Fisher-MILP compression methodology and founder of ZeroFold and QTensor. Direct contact for custom PTQ pilots, investor technical diligence, and fixed-VRAM deployment architecture.
               </p>
 
               <div class="space-y-2 mb-8 text-sm">
@@ -205,7 +204,7 @@
                 ZeroFold
               </h2>
               <p class="text-base text-[#5b5a55] leading-relaxed mb-6">
-                Australian deep-tech R&amp;D laboratory and IP studio behind QTensor (operated by Trent Parsons, ABN 67 960 245 395). Oversees foundational solver IP, grant programs, and wholesale/institutional diligence, while QTensor executes commercial compression pilots.
+                Australian deep-tech R&amp;D laboratory and IP studio behind QTensor (operated by Trent Parsons, ABN 67 960 245 395). Oversees foundational solver IP, grant programs, and strategic/institutional diligence, while QTensor executes commercial compression pilots.
               </p>
 
               <div class="space-y-2 mb-8 text-sm">
@@ -236,51 +235,152 @@
           </div>
 
         </div>
+      </div>
+    </section>
 
-        <!-- CUSTOM COMPRESSION PILOTS CALLOUT -->
-        <div class="mt-12 bg-[#0b0b0b] text-[#f5f2ea] rounded-2xl p-8 sm:p-12">
-          <div class="max-w-3xl">
-            <span class="text-xs font-mono uppercase tracking-widest text-[#8e8d88]">Enterprise &amp; Edge Deployment</span>
-            <h3 class="text-2xl sm:text-3xl font-normal tracking-tight text-[#f5f2ea] mt-2 mb-4">
-              Custom Compression Pilots &amp; Technical Diligence
-            </h3>
-            <p class="text-[#a1a1aa] text-base leading-relaxed mb-6">
-              Our public <span class="text-[#f5f2ea] font-mono">Qwen3.5-9B</span>, <span class="text-[#f5f2ea] font-mono">Gemma 4 26B-A4B</span>, and <span class="text-[#f5f2ea] font-mono">Gemma 4 12B</span> GGUFs are openly available on Hugging Face alongside verbatim audit datasets. Reach out to apply the same pure-PTQ pipeline to your proprietary weights.
+    <!-- DIRECT INLINE PILOT FORM SECTION -->
+    <section id="contact" class="py-20 sm:py-24 border-b border-[#0b0b0b]/10 bg-[#faf8f2] scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
+          <!-- Left Column: Info + Dark Callout -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-widest text-[#5b5a55] mb-2">Custom Compression Pilots</p>
+              <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b] leading-tight">
+                Book a Custom Compression Pilot
+              </h2>
+              <p class="mt-4 text-base text-[#5b5a55] leading-relaxed">
+                Share your base or fine-tuned model family, target VRAM ceiling (4 GB, 6 GB, 8 GB, or 16 GB), and evaluation gates to scope a Role-Constrained Fisher-MILP pilot.
+              </p>
+            </div>
+
+            <div class="bg-[#0b0b0b] text-[#f5f2ea] rounded-2xl p-7">
+              <span class="text-xs font-mono uppercase tracking-widest text-[#8e8d88]">Open Weights &amp; Receipts</span>
+              <p class="text-sm text-[#a1a1aa] leading-relaxed mt-3 mb-5">
+                Inspect our public <span class="text-[#f5f2ea] font-mono">Qwen3.5-9B</span>, <span class="text-[#f5f2ea] font-mono">Gemma 4 26B-A4B</span>, and <span class="text-[#f5f2ea] font-mono">Gemma 4 12B</span> GGUFs plus verification traces directly on Hugging Face before scoping a pilot.
+              </p>
+              <div class="flex flex-wrap gap-3">
+                <a
+                  href="https://huggingface.co/Qtensor"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 bg-[#f5f2ea] text-[#0b0b0b] px-4 py-2 rounded-full text-xs font-medium hover:bg-white transition-all"
+                >
+                  <span>Explore Models (HF)</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/trent-i-parsons/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 border border-[#f5f2ea]/30 text-[#f5f2ea] px-4 py-2 rounded-full text-xs font-medium hover:border-[#f5f2ea] hover:bg-[#f5f2ea]/10 transition-all"
+                >
+                  <span>LinkedIn</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Inline Form -->
+          <div class="lg:col-span-7 bg-white border border-[#0b0b0b]/12 rounded-2xl p-6 sm:p-8 shadow-sm">
+            <p class="text-xs font-mono uppercase tracking-widest text-[#5b5a55] mb-1">Direct Pilot Intake</p>
+            <h3 class="text-2xl font-normal tracking-tight text-[#0b0b0b] mb-2">Send Target Model &amp; VRAM Envelope</h3>
+            <p class="text-xs font-mono text-[#5b5a55] mb-6">
+              Prefer direct email? <a href="mailto:consult@qtensor.com.au" class="text-[#0b0b0b] underline hover:opacity-75">consult@qtensor.com.au</a>
             </p>
-            <div class="flex flex-wrap gap-4">
+
+            <form id="consult-form" action="https://formsubmit.co/ajax/consult@qtensor.com.au" method="POST" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="consult-email" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Work Email *</label>
+                  <input
+                    id="consult-email"
+                    name="Work Email"
+                    type="email"
+                    required
+                    placeholder="engineer@company.com"
+                    class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                  />
+                </div>
+                <div>
+                  <label for="consult-org" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Organisation *</label>
+                  <input
+                    id="consult-org"
+                    name="Organisation"
+                    type="text"
+                    required
+                    placeholder="Engineering / AI / Hardware Team"
+                    class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="consult-hw" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Target Hardware &amp; VRAM Budget</label>
+                <input
+                  id="consult-hw"
+                  name="Target Hardware"
+                  type="text"
+                  placeholder="e.g. 6 GB laptop GPU, 8 GB Windows GPU, RTX 5080 (16 GB), on-prem edge"
+                  class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                />
+              </div>
+
+              <div>
+                <label for="consult-notes" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Model &amp; Evaluation Requirements</label>
+                <textarea
+                  id="consult-notes"
+                  name="Project Notes"
+                  rows="3"
+                  placeholder="Base/fine-tuned model family, context window, vision/tool requirements, accuracy or latency gates..."
+                  class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                ></textarea>
+              </div>
+
               <button
-                type="button"
-                onclick="document.getElementById('brief-modal').classList.remove('hidden')"
-                class="inline-flex items-center gap-2 bg-[#f5f2ea] text-[#0b0b0b] px-6 py-3 rounded-full text-sm font-medium hover:bg-white transition-all cursor-pointer"
+                type="submit"
+                id="btn-submit-consult"
+                class="w-full mt-2 inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] py-3.5 rounded-lg text-sm font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
               >
                 <span>Book a Custom Compression Pilot</span>
                 <span aria-hidden="true">↗</span>
               </button>
-              <a
-                href="https://huggingface.co/Qtensor"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 bg-[#f5f2ea]/15 border border-[#f5f2ea]/40 text-[#f5f2ea] px-6 py-3 rounded-full text-sm font-medium hover:bg-[#f5f2ea] hover:text-[#0b0b0b] transition-all"
-              >
-                <span>Explore Models on Hugging Face</span>
-                <span aria-hidden="true">↗</span>
-              </a>
-              <a
-                href="https://www.linkedin.com/in/trent-i-parsons/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 border border-[#f5f2ea]/30 text-[#f5f2ea] px-6 py-3 rounded-full text-sm font-medium hover:border-[#f5f2ea] hover:bg-[#f5f2ea]/10 transition-all"
-              >
-                <span>Message Founder Directly (LinkedIn)</span>
-                <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-            <p class="mt-4 text-xs font-mono text-[#8e8d88]">
-              * Public releases ship under Apache 2.0 with open .milp-allocation.txt manifests; custom client engagements run privately under mutual NDA.
-            </p>
-          </div>
-        </div>
 
+              <p class="text-xs text-[#5b5a55] font-mono leading-relaxed">
+                Your inquiry is routed directly to <a href="mailto:consult@qtensor.com.au" class="underline text-[#0b0b0b] hover:opacity-80">consult@qtensor.com.au</a>.
+              </p>
+            </form>
+
+            <div id="consult-confirmation" class="hidden text-center py-8">
+              <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-[#0b0b0b] text-[#f5f2ea] flex items-center justify-center font-mono text-xl">
+                ✓
+              </div>
+              <h4 class="text-xl font-medium text-[#0b0b0b] mb-2">Pilot Request Received</h4>
+              <p class="text-xs text-[#5b5a55] leading-relaxed mb-6 max-w-md mx-auto">
+                Your compression pilot inquiry has been submitted to consult@qtensor.com.au. We will follow up regarding your target model, VRAM ceiling, and held-out benchmark gates.
+              </p>
+              <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                <button
+                  type="button"
+                  id="btn-copy-consult-info"
+                  class="inline-flex items-center justify-center gap-2 border border-[#0b0b0b]/20 text-[#0b0b0b] px-5 py-2.5 rounded-lg text-xs font-mono hover:bg-[#0b0b0b]/5 transition-all cursor-pointer"
+                >
+                  <span>Copy Request Summary</span>
+                </button>
+                <button
+                  type="button"
+                  id="btn-reset-consult"
+                  class="inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-5 py-2.5 rounded-lg text-xs font-medium hover:bg-black/85 transition-all cursor-pointer"
+                >
+                  Send Another Inquiry
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
       </div>
     </section>
   </main>
@@ -301,140 +401,78 @@
           <a href="/#releases" class="hover:text-[#0b0b0b] transition-colors">Releases</a>
           <a href="/#try-it" class="hover:text-[#0b0b0b] transition-colors">Try It</a>
           <a href="/#how-it-works" class="hover:text-[#0b0b0b] transition-colors">How It Works</a>
-          <a href="/#consult" class="hover:text-[#0b0b0b] transition-colors">Consulting</a>
+          <a href="/#contact" class="hover:text-[#0b0b0b] transition-colors">Consulting</a>
           <a href="/contact" class="hover:text-[#0b0b0b] transition-colors font-medium text-[#0b0b0b]">Contact</a>
           <a href="https://huggingface.co/Qtensor" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b0b0b] transition-colors">Hugging Face ↗</a>
           <a href="https://www.linkedin.com/in/trent-i-parsons/" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b0b0b] transition-colors">LinkedIn ↗</a>
-          <button type="button" onclick="document.getElementById('brief-modal').classList.remove('hidden')" class="hover:text-[#0b0b0b] transition-colors cursor-pointer">
-            Book a Pilot ↗
-          </button>
+          <a href="#contact" class="hover:text-[#0b0b0b] transition-colors">Book a Pilot ↓</a>
         </div>
       </div>
 
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-        <p>© 2026 QTensor by <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#0b0b0b] transition-colors">ZeroFold</a> · Operated by Trent Parsons (ABN 67 960 245 395 · Tasmania, Australia).</p>
-        <p><a href="mailto:consult@qtensor.com.au" class="underline hover:text-[#0b0b0b] transition-colors">consult@qtensor.com.au</a> · All Rights Reserved</p>
+        <p>© 2026 QTensor by <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#0b0b0b] transition-colors">ZeroFold</a> · Operated by Trent Parsons (ABN 67 960 245 395 · Tasmania, Australia) · <a href="mailto:consult@qtensor.com.au" class="underline hover:text-[#0b0b0b] transition-colors">consult@qtensor.com.au</a> · All Rights Reserved.</p>
       </div>
     </div>
   </footer>
 
-  <!-- MODAL: CUSTOM COMPRESSION PILOT ACCESS -->
-  <div id="brief-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm hidden">
-    <div class="bg-white rounded-2xl max-w-lg w-full p-8 border border-[#0b0b0b]/15 shadow-2xl relative">
-      <button
-        id="btn-close-brief"
-        type="button"
-        class="absolute top-6 right-6 text-sm font-mono text-[#5b5a55] hover:text-[#0b0b0b] transition-colors cursor-pointer"
-      >
-        [CLOSE ✕]
-      </button>
-
-      <p class="text-xs font-mono uppercase tracking-widest text-[#5b5a55] mb-2">Custom Compression Pilot</p>
-      <h3 class="text-2xl font-normal tracking-tight text-[#0b0b0b] mb-4">Book a Custom Compression Pilot</h3>
-      <p class="text-sm text-[#5b5a55] mb-6 leading-relaxed">
-        Share your target model family, strict VRAM budget, and evaluation requirements to scope a pure-PTQ Fisher-MILP pilot.
-      </p>
-
-      <form id="brief-form" action="https://formsubmit.co/ajax/consult@qtensor.com.au" method="POST" class="space-y-4">
-        <div>
-          <label for="brief-email" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Work Email *</label>
-          <input
-            id="brief-email"
-            name="Work Email"
-            type="email"
-            required
-            placeholder="engineer@enterprise.com"
-            class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
-          />
-        </div>
-        <div>
-          <label for="brief-org" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Organisation *</label>
-          <input
-            id="brief-org"
-            name="Organisation"
-            type="text"
-            required
-            placeholder="Engineering / AI / Hardware Co."
-            class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
-          />
-        </div>
-        <div>
-          <label for="brief-hw" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Target Hardware</label>
-          <input
-            id="brief-hw"
-            name="Target Hardware"
-            type="text"
-            placeholder="e.g. 6 GB Laptop GPU, RTX 5080 (16 GB), On-Prem Edge"
-            class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
-          />
-        </div>
-
-        <button
-          type="submit"
-          id="btn-submit-request"
-          class="w-full mt-2 inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] py-3 rounded-lg text-sm font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
-        >
-          <span>Submit Request</span>
-          <span aria-hidden="true">↗</span>
-        </button>
-
-        <p class="mt-3 text-xs text-[#5b5a55] font-mono leading-relaxed">
-          Your information is securely routed to <a href="mailto:consult@qtensor.com.au" class="underline text-[#0b0b0b] hover:opacity-80">consult@qtensor.com.au</a>. For direct founder inquiries, contact Trent Parsons on <a href="https://www.linkedin.com/in/trent-i-parsons/" target="_blank" rel="noopener noreferrer" class="underline text-[#0b0b0b] hover:opacity-80">LinkedIn ↗</a>.
-        </p>
-      </form>
-
-      <div id="brief-confirmation" class="hidden text-center py-6">
-        <div class="w-10 h-10 mx-auto mb-3 rounded-full bg-[#0b0b0b] text-[#f5f2ea] flex items-center justify-center font-mono">
-          ✓
-        </div>
-        <h4 class="text-lg font-medium text-[#0b0b0b] mb-1">Request Received</h4>
-        <p class="text-xs text-[#5b5a55] leading-relaxed mb-6">
-          Your compression pilot inquiry has been submitted to consult@qtensor.com.au. An engineering representative will follow up shortly.
-        </p>
-        <button
-          type="button"
-          onclick="document.getElementById('brief-modal').classList.add('hidden')"
-          class="inline-flex items-center justify-center px-6 py-2 rounded-full bg-[#0b0b0b] text-[#f5f2ea] text-xs font-medium hover:bg-black/85 transition-all cursor-pointer"
-        >
-          Close Window
-        </button>
-      </div>
-    </div>
-  </div>
-
   <script is:inline>
-    const modal = document.getElementById('brief-modal');
-    const openBtn = document.getElementById('btn-open-brief');
-    const closeBtn = document.getElementById('btn-close-brief');
-    const form = document.getElementById('brief-form');
-    const conf = document.getElementById('brief-confirmation');
-
-    if (openBtn) openBtn.onclick = () => modal.classList.remove('hidden');
-    if (closeBtn) closeBtn.onclick = () => modal.classList.add('hidden');
-    if (modal) {
-      modal.onclick = (e) => {
-        if (e.target === modal) modal.classList.add('hidden');
-      };
+    function copyToClipboard(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise((resolve, reject) => {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          resolve();
+        } catch (err) {
+          reject(err);
+        }
+      });
     }
-    if (form) {
+
+    const form = document.getElementById('consult-form');
+    const conf = document.getElementById('consult-confirmation');
+    const submitBtn = document.getElementById('btn-submit-consult');
+    const copyBtn = document.getElementById('btn-copy-consult-info');
+    const resetBtn = document.getElementById('btn-reset-consult');
+    let lastSummary = '';
+
+    if (form && conf) {
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
-
-        const submitBtn = document.getElementById('btn-submit-request') || form.querySelector('button[type="submit"]');
-        const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
+        const originalHtml = submitBtn ? submitBtn.innerHTML : '';
         if (submitBtn) {
           submitBtn.disabled = true;
           submitBtn.innerHTML = '<span>Submitting...</span>';
         }
 
-        const email = document.getElementById('brief-email')?.value || '';
-        const org = document.getElementById('brief-org')?.value || '';
-        const hw = document.getElementById('brief-hw')?.value || 'Not specified';
+        const email = document.getElementById('consult-email')?.value || '';
+        const org = document.getElementById('consult-org')?.value || '';
+        const hw = document.getElementById('consult-hw')?.value || 'Not specified';
+        const notes = document.getElementById('consult-notes')?.value || '';
+
+        lastSummary = [
+          'QTensor Custom Compression Pilot Request',
+          `Email: ${email}`,
+          `Organisation: ${org}`,
+          `Target Hardware: ${hw}`,
+          notes ? `Notes: ${notes}` : '',
+          `Timestamp: ${new Date().toISOString()}`
+        ].filter(Boolean).join('\n');
 
         const payload = {
-          "Work Email": email,
-          "Organisation": org,
-          "Target Hardware": hw,
+          'Work Email': email,
+          'Organisation': org,
+          'Target Hardware': hw,
+          ...(notes ? { 'Project Notes': notes } : {}),
           email: email,
           organisation: org,
           targetHardware: hw,
@@ -459,19 +497,35 @@
           } else {
             console.error('Submission failed with status:', response.status);
             alert('Submission failed with status ' + response.status + '. Please try again or email consult@qtensor.com.au directly.');
-            if (submitBtn) {
-              submitBtn.disabled = false;
-              submitBtn.innerHTML = originalBtnHtml;
-            }
           }
         } catch (err) {
           console.error('Submission error:', err);
           alert('Network error submitting request. Please try again or email consult@qtensor.com.au directly.');
+        } finally {
           if (submitBtn) {
             submitBtn.disabled = false;
-            submitBtn.innerHTML = originalBtnHtml;
+            submitBtn.innerHTML = originalHtml;
           }
         }
+      });
+    }
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        copyToClipboard(lastSummary).then(() => {
+          copyBtn.innerHTML = '<span>Copied to Clipboard!</span>';
+          setTimeout(() => {
+            copyBtn.innerHTML = '<span>Copy Request Summary</span>';
+          }, 1800);
+        });
+      });
+    }
+
+    if (resetBtn && form && conf) {
+      resetBtn.addEventListener('click', () => {
+        form.reset();
+        conf.classList.add('hidden');
+        form.classList.remove('hidden');
       });
     }
   </script>
