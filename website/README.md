@@ -5,7 +5,7 @@ Static **Astro 4 + Tailwind CSS** marketing and benchmark showcase for **QTensor
 - **Live Site:** [qtensor.com.au](https://qtensor.com.au)
 - **Public Releases:** [huggingface.co/Qtensor](https://huggingface.co/Qtensor)
 - **Benchmark Dataset:** [huggingface.co/datasets/Qtensor/gemma-4-edge-benchmarks](https://huggingface.co/datasets/Qtensor/gemma-4-edge-benchmarks)
-- **Engineering Practice:** [zerofold.com.au](https://zerofold.com.au)
+- **Parent Holding Company:** [ZeroFold Pty Ltd](https://zerofold.com.au)
 - **Consulting & Custom Pilots:** `consult@qtensor.com.au`
 
 ---

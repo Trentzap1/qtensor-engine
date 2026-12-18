@@ -88,7 +88,7 @@
           rel="noopener noreferrer"
           class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#0b0b0b]/5 text-[#5b5a55] border border-[#0b0b0b]/10 hover:text-[#0b0b0b] hover:border-[#0b0b0b]/25 transition-all"
         >
-          <span>A ZeroFold Technology</span>
+          <span>A ZeroFold Company</span>
           <span aria-hidden="true" class="text-[10px]">↗</span>
         </a>
       </div>
@@ -292,6 +292,9 @@
                   <td class="py-4 px-5 text-xs">
                     <div>
                       <span class="font-mono font-semibold text-[#0b0b0b]">79.15%</span> (:IQ3_S, p = 0.0091 vs. stock IQ3_XXS; -24.5% Gen KLD vs. Unsloth UD-IQ3_XXS)
+                    </div>
+                    <div class="mt-1">
+                      <span class="font-mono font-semibold text-[#0b0b0b]">78.18%</span> (:IQ3_XS)
                     </div>
                   </td>
                   <td class="py-4 px-5 font-mono text-xs">
@@ -703,7 +706,7 @@
             <!-- Left Column -->
             <div class="lg:col-span-5">
               <p class="text-xs font-mono font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
-                <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b0b0b] underline underline-offset-4 decoration-[#0b0b0b]/30">ZeroFold</a> Engineering Practice
+                Operating Company of <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b0b0b] underline underline-offset-4 decoration-[#0b0b0b]/30">ZeroFold Pty Ltd</a>
               </p>
               <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b] leading-tight">
                 Custom Compression Pilots for Proprietary Models
@@ -843,7 +846,7 @@
             Ready to fit your model inside a fixed VRAM budget?
           </h2>
           <p class="mt-6 text-lg sm:text-xl text-[#8e8d88] leading-relaxed">
-            Test our public Qwen3.5-9B and Gemma 4 GGUFs directly from Hugging Face, or scope a custom Fisher-MILP compression run for your weights in Melbourne.
+            Test our public Qwen3.5-9B and Gemma 4 GGUFs directly from Hugging Face, or scope a custom Fisher-MILP compression run for your weights with our team in Australia.
           </p>
           <div class="mt-10 flex flex-wrap items-center gap-4">
             <a
@@ -892,7 +895,7 @@
       </div>
 
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-        <p>© 2026 QTensor Pty Ltd. Developed by <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#0b0b0b] transition-colors">ZeroFold</a>, a Melbourne-based software engineering firm.</p>
+        <p>© 2026 QTensor — an operating company of <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#0b0b0b] transition-colors">ZeroFold Pty Ltd</a> (Tasmania, Australia).</p>
         <p><a href="mailto:consult@qtensor.com.au" class="underline hover:text-[#0b0b0b] transition-colors">consult@qtensor.com.au</a> · All Rights Reserved</p>
       </div>
     </div>
@@ -993,7 +996,7 @@
 
   <!-- INTERACTIVE COPY-TO-CLIPBOARD, FORM & MODAL SCRIPTS -->
   <script is:inline>
-    function copyTextSafe(text) {
+    function copyToClipboard(text) {
       if (navigator.clipboard && navigator.clipboard.writeText) {
         return navigator.clipboard.writeText(text);
       }
@@ -1022,7 +1025,7 @@
         const codeEl = targetId ? document.getElementById(targetId) : null;
         if (!codeEl) return;
         const text = (codeEl.textContent || '').trim();
-        copyTextSafe(text).then(() => {
+        copyToClipboard(text).then(() => {
           btn.textContent = 'Copied!';
           setTimeout(() => {
             btn.textContent = 'Copy';
@@ -1106,7 +1109,7 @@
 
       if (copyBtn) {
         copyBtn.addEventListener('click', () => {
-          copyTextSafe(lastSummary).then(() => {
+          copyToClipboard(lastSummary).then(() => {
             copyBtn.innerHTML = '<span>Copied to Clipboard!</span>';
             setTimeout(() => {
               copyBtn.innerHTML = '<span>' + cfg.copyIdleLabel + '</span>';
