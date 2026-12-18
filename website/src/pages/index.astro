@@ -1,6 +1,6 @@
 ---
-// QTensor - Edge AI Inference Engine
-// ZeroFold Design System: Sophisticated, pragmatic, highly spaced, and outcome-focused.
+// QTensor - Role-Constrained Fisher-MILP Model Compression
+// ZeroFold Design System: Paper & Ink engineering aesthetic.
 ---
 
 <!DOCTYPE html>
@@ -8,18 +8,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>QTensor Edge | Deterministic AI Inference Engine</title>
-  <meta name="description" content="QTensor Edge is a deterministic, training-free LLM compression engine. Compile AI models for sub-3GB edge silicon using proprietary fixed-point Triton kernels. Engineered by ZeroFold." />
+  <title>QTensor — Role-Constrained Fisher-MILP GGUF Compression (Qwen3.5-9B &amp; Gemma 4)</title>
+  <meta name="description" content="Pure post-training quantization (PTQ) GGUFs — zero gradient training, zero KL fine-tuning, zero weight factorization — engineered for 4 GB, 6 GB, 8 GB, and 16 GB VRAM envelopes with per-tensor .milp-allocation.txt manifests and held-out benchmark receipts." />
 
   <!-- Open Graph / Twitter Meta Tags -->
-  <meta property="og:title" content="QTensor Edge | Deterministic AI Inference Engine" />
-  <meta property="og:description" content="QTensor Edge is a deterministic, training-free LLM compression engine. Compile AI models for sub-3GB edge silicon using proprietary fixed-point Triton kernels. Engineered by ZeroFold." />
+  <meta property="og:title" content="QTensor — Role-Constrained Fisher-MILP GGUF Compression (Qwen3.5-9B &amp; Gemma 4)" />
+  <meta property="og:description" content="Pure PTQ GGUFs built for strict 4–16 GB VRAM envelopes with Role-Constrained Fisher-MILP, public .milp-allocation.txt manifests, and held-out benchmark receipts for Qwen3.5-9B and Gemma 4." />
   <meta property="og:url" content="https://qtensor.com.au/" />
-  <meta property="og:site_name" content="QTensor Edge" />
+  <meta property="og:site_name" content="QTensor" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="QTensor Edge | Deterministic AI Inference Engine" />
-  <meta name="twitter:description" content="QTensor Edge is a deterministic, training-free LLM compression engine. Compile AI models for sub-3GB edge silicon using proprietary fixed-point Triton kernels. Engineered by ZeroFold." />
+  <meta name="twitter:title" content="QTensor — Role-Constrained Fisher-MILP GGUF Compression (Qwen3.5-9B &amp; Gemma 4)" />
+  <meta name="twitter:description" content="Pure PTQ GGUFs built for strict 4–16 GB VRAM envelopes with Role-Constrained Fisher-MILP, public .milp-allocation.txt manifests, and held-out benchmark receipts." />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -57,7 +57,6 @@
       color: var(--paper);
     }
 
-    /* Modal Animation */
     .modal-backdrop {
       transition: opacity 0.25s ease-out;
     }
@@ -83,9 +82,9 @@
         <a href="/" class="text-2xl font-semibold tracking-tight text-[#0b0b0b] hover:opacity-80 transition-opacity">
           QTensor
         </a>
-        <a 
-          href="https://zerofold.com.au/" 
-          target="_blank" 
+        <a
+          href="https://zerofold.com.au/"
+          target="_blank"
           rel="noopener noreferrer"
           class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#0b0b0b]/5 text-[#5b5a55] border border-[#0b0b0b]/10 hover:text-[#0b0b0b] hover:border-[#0b0b0b]/25 transition-all"
         >
@@ -94,288 +93,325 @@
         </a>
       </div>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-[#5b5a55]">
-        <a href="#baseline" class="hover:text-[#0b0b0b] transition-colors">Baseline</a>
-        <a href="#benchmarks" class="hover:text-[#0b0b0b] transition-colors">Benchmarks</a>
-        <a href="#engine" class="hover:text-[#0b0b0b] transition-colors">The Engine</a>
-        <a href="#simulator" class="hover:text-[#0b0b0b] transition-colors">Simulator</a>
-        <a href="#models" class="hover:text-[#0b0b0b] transition-colors">Models</a>
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-[#5b5a55]">
+        <a href="#releases" class="hover:text-[#0b0b0b] transition-colors">Releases</a>
+        <a href="#try-it" class="hover:text-[#0b0b0b] transition-colors">Try It</a>
+        <a href="#how-it-works" class="hover:text-[#0b0b0b] transition-colors">How It Works</a>
+        <a href="#models" class="hover:text-[#0b0b0b] transition-colors">Repositories</a>
+        <a href="#consult" class="hover:text-[#0b0b0b] transition-colors">Consulting</a>
         <a href="/contact" class="hover:text-[#0b0b0b] transition-colors">Contact</a>
       </nav>
 
       <div class="flex items-center gap-3">
-        <a 
-          href="#simulator"
+        <a
+          href="https://huggingface.co/Qtensor"
+          target="_blank"
+          rel="noopener noreferrer"
           class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-medium border border-[#0b0b0b]/20 text-[#0b0b0b] hover:bg-[#0b0b0b]/5 transition-all"
         >
-          <span>View Live Telemetry</span>
+          <span>Hugging Face</span>
+          <span aria-hidden="true" class="text-xs">↗</span>
+        </a>
+        <a
+          href="#consult"
+          class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-5 py-2.5 rounded-full text-sm font-medium hover:bg-black/85 transition-all shadow-sm active:scale-95"
+        >
+          <span>Book a Pilot</span>
           <span aria-hidden="true" class="text-xs">↓</span>
         </a>
-        <button 
-          type="button"
-          data-modal-open="brief"
-          class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-5 py-2.5 rounded-full text-sm font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
-        >
-          <span>Request Evaluation License</span>
-          <span aria-hidden="true" class="text-xs">↗</span>
-        </button>
       </div>
     </div>
   </header>
 
   <main>
     <!-- 1. HERO SECTION -->
-    <section class="relative pt-20 pb-28 sm:pt-28 sm:pb-36 lg:pt-36 lg:pb-44 border-b border-[#0b0b0b]/10">
+    <section class="relative pt-20 pb-20 sm:pt-28 sm:pb-24 lg:pt-32 lg:pb-28 border-b border-[#0b0b0b]/10">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="max-w-4xl">
+        <div class="max-w-5xl">
           <!-- Eyebrow -->
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-medium uppercase tracking-wider bg-[#0b0b0b]/5 text-[#5b5a55] border border-[#0b0b0b]/10 mb-6">
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-            <span>QTensor v2.0 · Subspace Residual Bridging Engine</span>
+            <span>Pure Post-Training Quantization · Public GGUF Releases</span>
           </div>
 
-          <!-- Massive Headline -->
-          <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-normal tracking-tight text-[#0b0b0b] leading-[1.03]">
-            Edge AI Inference.<br />
-            Compiled analytically.
+          <!-- Headline -->
+          <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-normal tracking-tight text-[#0b0b0b] leading-[1.06]">
+            Role-Constrained Fisher-MILP Model Compression for Edge &amp; Fixed-VRAM GPUs
           </h1>
 
-          <!-- Subtext -->
-          <p class="mt-8 sm:mt-10 text-xl sm:text-2xl text-[#5b5a55] font-normal leading-relaxed max-w-2xl">
-            Zero-byte disk writes. Zero gradient training epochs. QTensor compresses foundation-class LLMs to sub-3GB edge silicon and consumer GPUs using deterministic linear algebra and subspace residual bridges.
+          <!-- Subheadline -->
+          <p class="mt-8 text-lg sm:text-2xl text-[#5b5a55] font-normal leading-relaxed max-w-4xl">
+            Pure post-training quantization (PTQ) GGUFs — zero gradient training, zero KL fine-tuning, zero weight factorization — engineered to hit strict 4 GB, 6 GB, 8 GB, and 16 GB VRAM envelopes with full per-tensor allocation manifests (<code class="font-mono text-base sm:text-lg text-[#0b0b0b] bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded">.milp-allocation.txt</code>) and held-out benchmark receipts.
           </p>
 
-          <!-- Action Buttons -->
+          <!-- Primary CTAs -->
           <div class="mt-10 sm:mt-12 flex flex-wrap items-center gap-4 sm:gap-5">
-            <button 
-              type="button"
-              data-modal-open="brief"
-              class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-7 py-3.5 rounded-full text-base font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
+            <a
+              href="https://huggingface.co/Qtensor"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-7 py-3.5 rounded-full text-base font-medium hover:bg-black/85 transition-all shadow-sm active:scale-95"
             >
-              <span>Request Evaluation License</span>
+              <span>Explore Models on Hugging Face</span>
               <span aria-hidden="true">↗</span>
-            </button>
-            <a 
-              href="#simulator"
-              class="inline-flex items-center gap-2 border border-[#0b0b0b]/20 text-[#5b5a55] hover:text-[#0b0b0b] px-6 py-3.5 rounded-full text-base font-medium hover:bg-[#0b0b0b]/5 transition-all"
+            </a>
+            <a
+              href="#consult"
+              class="inline-flex items-center gap-2 border border-[#0b0b0b]/25 text-[#0b0b0b] hover:bg-[#0b0b0b]/5 px-7 py-3.5 rounded-full text-base font-medium transition-all"
             >
-              <span>View Live Telemetry ↓</span>
+              <span>Book a Custom Compression Pilot ↓</span>
             </a>
           </div>
+        </div>
 
-          <!-- Verification Badge -->
-          <div class="mt-8 flex flex-wrap items-center gap-y-2 gap-x-6 text-xs font-mono text-[#5b5a55]">
-            <span class="flex items-center gap-1.5 text-[#0b0b0b]">
-              <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Verified on Silicon
-            </span>
-            <span>Llama 3.2 3B (2.98 GiB)</span>
-            <span>Qwen 2.5 Coder 7B (3.02 GB)</span>
-            <span>Gemma 4 E4B-IT (15.15 GB Peak)</span>
-            <span>Gemma 2 9B (5.71 GB · 72.06% MMLU)</span>
+        <!-- Credibility Strip -->
+        <div class="mt-16 sm:mt-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-y border-[#0b0b0b]/15 divide-y sm:divide-y-0 sm:divide-x divide-[#0b0b0b]/15 bg-[#faf8f2]/60">
+          <div class="py-8 sm:px-6 lg:first:pl-0">
+            <div class="text-4xl sm:text-5xl font-light tracking-tight text-[#0b0b0b] font-mono">
+              2,180+
+            </div>
+            <div class="mt-3 text-sm text-[#5b5a55] leading-relaxed">
+              Hugging Face downloads in week one across our public Gemma 4 and Qwen3.5 releases.
+            </div>
+          </div>
+
+          <div class="py-8 sm:px-6">
+            <div class="text-4xl sm:text-5xl font-light tracking-tight text-[#0b0b0b] font-mono">
+              5.42 GiB
+            </div>
+            <div class="mt-3 text-sm text-[#5b5a55] leading-relaxed">
+              Peak VRAM for multimodal <span class="font-mono text-[#0b0b0b]">Qwen3.5-9B</span> + 8K <span class="font-mono text-[#0b0b0b]">q8_0</span> KV + GPU vision.
+            </div>
+          </div>
+
+          <div class="py-8 sm:px-6">
+            <div class="text-4xl sm:text-5xl font-light tracking-tight text-[#0b0b0b] font-mono">
+              193.9 <span class="text-2xl">tok/s</span>
+            </div>
+            <div class="mt-3 text-sm text-[#5b5a55] leading-relaxed">
+              Peak decode throughput on RTX 5080 (<span class="font-mono text-[#0b0b0b]">4 GB</span> text-only tier, 3× mean).
+            </div>
+          </div>
+
+          <div class="py-8 sm:px-6 lg:last:pr-0">
+            <div class="text-4xl sm:text-5xl font-light tracking-tight text-[#0b0b0b] font-mono">
+              100%
+            </div>
+            <div class="mt-3 text-sm text-[#5b5a55] leading-relaxed">
+              Transparent per-tensor <span class="font-mono text-[#0b0b0b]">.milp-allocation.txt</span> manifests &amp; zero-overlap eval splits.
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. THE BASELINE (The Verified Metrics) -->
-    <section id="baseline" class="py-24 sm:py-32 border-b border-[#0b0b0b]/10 bg-[#faf8f2]">
+    <!-- 2. VERIFIED DEPLOYMENT MATRIX -->
+    <section id="releases" class="py-24 sm:py-28 border-b border-[#0b0b0b]/10 bg-[#faf8f2]">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="mb-14">
-          <p class="text-xs sm:text-sm font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
-            The Baseline
+        <div class="max-w-3xl mb-12">
+          <p class="text-xs sm:text-sm font-mono font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
+            Audited Public Releases
           </p>
           <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b]">
-            Deterministic performance verified on hardware silicon.
-          </h2>
-          <p class="mt-3 text-base text-[#5b5a55] max-w-2xl">
-            Evaluated non-mocked with exact AST syntax validation, cosine similarity telemetry, and zero repetition loops.
-          </p>
-        </div>
-
-        <!-- 3-Column Metric Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-3 border-y border-[#0b0b0b]/15 divide-y md:divide-y-0 md:divide-x divide-[#0b0b0b]/15">
-          <!-- Metric 1 -->
-          <div class="py-10 md:py-12 md:pr-10 lg:pr-12">
-            <div class="text-5xl sm:text-6xl lg:text-7xl font-light tracking-tight text-[#0b0b0b] font-mono">
-              15.15 GB
-            </div>
-            <div class="mt-4 text-base sm:text-lg text-[#0b0b0b] font-medium">
-              Peak VRAM footprint on RTX 5080.
-            </div>
-            <p class="mt-2 text-sm text-[#5b5a55] leading-relaxed">
-              Evaluates 4-billion parameter models entirely within consumer hardware limits without host swapping.
-            </p>
-          </div>
-
-          <!-- Metric 2 -->
-          <div class="py-10 md:py-12 md:px-10 lg:px-12">
-            <div class="text-5xl sm:text-6xl lg:text-7xl font-light tracking-tight text-[#0b0b0b] font-mono">
-              81.1%
-            </div>
-            <div class="mt-4 text-base sm:text-lg text-[#0b0b0b] font-medium">
-              AST Syntactic Validity | 0.0% Degenerate Loop Collapse (LiveCodeBench v6).
-            </div>
-            <p class="mt-2 text-sm text-[#5b5a55] leading-relaxed">
-              Retains 32.5% Pass@1 on AtCoder standard I/O.
-            </p>
-          </div>
-
-          <!-- Metric 3 -->
-          <div class="py-10 md:py-12 md:pl-10 lg:pl-12">
-            <div class="text-5xl sm:text-6xl lg:text-7xl font-light tracking-tight text-[#0b0b0b] font-mono">
-              14.2 TPS
-            </div>
-            <div class="mt-4 text-base sm:text-lg text-[#0b0b0b] font-medium">
-              Sustained generation throughput.
-            </div>
-            <p class="mt-2 text-sm text-[#5b5a55] leading-relaxed">
-              Instantaneous closed-form linear algebra compression executed with zero gradient training epochs.
-            </p>
-          </div>
-        </div>
-
-        <!-- Verification & Methodology Note -->
-        <div class="mt-8 pt-6 border-t border-[#0b0b0b]/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          <p class="text-xs sm:text-sm text-[#5b5a55] font-mono leading-relaxed max-w-4xl">
-            Methodology: Evaluated live across official benchmark suites: HumanEval+ (54.88% Pass@1 on Qwen2.5-Coder-7B), LiveCodeBench v6 (175 problems, 81.1% AST, 58.1% Easy Pass@1 on Gemma 4 E4B-IT, 30.0% Pass@1 on Gemma 2 9B), MMLU 5-shot (72.06% Macro-Average / 95.82% retention on Gemma 2 9B QTensor), and Llama 3.2 3B (0.80 exit cosine similarity). Full audited telemetry maps and Triton kernel specifications are available in the Technical Brief.
-          </p>
-          <button 
-            type="button"
-            data-modal-open="brief"
-            class="text-xs font-mono text-[#0b0b0b] hover:opacity-70 underline whitespace-nowrap cursor-pointer"
-          >
-            Request Evaluation License ↗
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. PRODUCTION MODEL MATRIX (New Data Showcase) -->
-    <section id="benchmarks" class="py-24 sm:py-32 border-b border-[#0b0b0b]/10 bg-[#f5f2ea]">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="max-w-3xl mb-14">
-          <p class="text-xs sm:text-sm font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
-            Hardware Verification
-          </p>
-          <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b]">
-            Production Deployment Matrix
+            Verified Deployment Matrix
           </h2>
           <p class="mt-3 text-base text-[#5b5a55]">
-            Real measured footprints, benchmark accuracy, and target silicon across verified QTensor compilations.
+            Live public GGUFs and benchmark receipts with deterministic greedy evaluation, binary GiB VRAM telemetry, and per-tensor allocation manifests.
           </p>
         </div>
 
-        <!-- Table Container -->
+        <!-- Deployment Matrix Table -->
         <div class="bg-white border border-[#0b0b0b]/12 rounded-xl overflow-hidden shadow-sm">
           <div class="overflow-x-auto">
-            <table class="w-full text-left border-collapse font-mono text-xs sm:text-sm">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
               <thead>
-                <tr class="bg-[#faf8f2] border-b border-[#0b0b0b]/12 text-[#5b5a55] uppercase text-[11px] tracking-wider">
-                  <th class="py-4 px-6 font-semibold">Model Architecture</th>
-                  <th class="py-4 px-6 font-semibold">Base Footprint</th>
-                  <th class="py-4 px-6 font-semibold">QTensor Footprint</th>
-                  <th class="py-4 px-6 font-semibold">Reduction</th>
-                  <th class="py-4 px-6 font-semibold">Verified Benchmark</th>
-                  <th class="py-4 px-6 font-semibold">Target Hardware</th>
-                  <th class="py-4 px-6 font-semibold text-right">Access</th>
+                <tr class="bg-[#111111] text-[#a1a1aa] font-mono uppercase text-[11px] tracking-wider">
+                  <th class="py-4 px-5 font-semibold text-white">Model &amp; Tier</th>
+                  <th class="py-4 px-5 font-semibold">Size &amp; Vision</th>
+                  <th class="py-4 px-5 font-semibold">VRAM Envelope</th>
+                  <th class="py-4 px-5 font-semibold">Verified Held-Out Accuracy</th>
+                  <th class="py-4 px-5 font-semibold">Decode Speed</th>
+                  <th class="py-4 px-5 font-semibold text-right">Hugging Face</th>
                 </tr>
               </thead>
               <tbody class="divide-y divide-[#0b0b0b]/10 text-[#0b0b0b]">
-                <!-- Row 1: Llama 3.2 3B v2 -->
-                <tr class="hover:bg-[#f5f2ea]/50 transition-colors">
-                  <td class="py-4 px-6 font-medium">
-                    <div class="font-sans font-semibold text-[#0b0b0b]">Llama 3.2 3B QTensor v2</div>
-                    <div class="text-[11px] text-[#5b5a55]">Protected Semantic Corridor Compilation</div>
+                <!-- Row 1: Qwen3.5-9B QTensor-6G -->
+                <tr class="hover:bg-[#f5f2ea]/60 transition-colors align-top">
+                  <td class="py-5 px-5">
+                    <div class="font-semibold text-[#0b0b0b] text-sm sm:text-base">
+                      Qwen3.5-9B <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 ml-1">QTensor-6G · :IQ4_XS</span>
+                    </div>
+                    <div class="text-xs text-[#5b5a55] mt-1">Flagship 6 GB Laptop + Vision</div>
                   </td>
-                  <td class="py-4 px-6 text-[#5b5a55]">6.00 GiB (BF16)</td>
-                  <td class="py-4 px-6 font-semibold text-emerald-700">2.98 GiB (v1) / 5.60 GiB (v2)</td>
-                  <td class="py-4 px-6 font-medium text-emerald-600">-50.4% / -6.7%</td>
-                  <td class="py-4 px-6">
-                    <span class="inline-flex items-center gap-1 text-[#0b0b0b]">
-                      <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> 0.8008 Cosine Sim
-                    </span>
-                    <div class="text-[11px] text-[#5b5a55]">Zero Repetition Loops</div>
+                  <td class="py-5 px-5 font-mono">
+                    <div class="font-semibold text-[#0b0b0b]">4.44 GiB</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">+ 0.58 GiB mmproj-Q8_0</div>
                   </td>
-                  <td class="py-4 px-6 text-[#5b5a55]">ARM Cortex / Apple Silicon / 4GB Edge</td>
-                  <td class="py-4 px-6 text-right">
-                    <button type="button" data-modal-open="brief" class="inline-flex items-center gap-1 text-xs font-mono font-medium text-[#0b0b0b] hover:opacity-70 underline cursor-pointer">
-                      <span>Request Evaluation License</span> ↗
-                    </button>
+                  <td class="py-5 px-5 font-mono">
+                    <div class="font-semibold text-emerald-800">5.42 GiB Peak</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">@ 8K q8_0 KV + GPU vision</div>
+                    <div class="text-[11px] text-[#5b5a55]">4.50 GiB w/ --no-mmproj-offload</div>
                   </td>
-                </tr>
-
-                <!-- Row 2: Qwen 2.5 Coder 7B -->
-                <tr class="hover:bg-[#f5f2ea]/50 transition-colors">
-                  <td class="py-4 px-6 font-medium">
-                    <div class="font-sans font-semibold text-[#0b0b0b]">Qwen 2.5 Coder 7B QTensor</div>
-                    <div class="text-[11px] text-[#5b5a55]">Tier 1 Analytical Corridor Compilation</div>
+                  <td class="py-5 px-5">
+                    <div class="font-mono font-semibold text-[#0b0b0b]">82.74% combined (614 held-out)</div>
+                    <div class="text-xs text-[#5b5a55] mt-0.5">391/475 SymPy MATH-500 · 117/139 HumanEval</div>
+                    <div class="text-xs text-emerald-800 font-medium mt-0.5">Ranked #1 of 11 tested · beats --target-size 4.42g (80.29%, McNemar p = 0.0489)</div>
                   </td>
-                  <td class="py-4 px-6 text-[#5b5a55]">14.2 GB (FP16)</td>
-                  <td class="py-4 px-6 font-semibold text-emerald-700">3.02 GB</td>
-                  <td class="py-4 px-6 font-medium text-emerald-600">-78.7%</td>
-                  <td class="py-4 px-6">
-                    <span class="inline-flex items-center gap-1 text-[#0b0b0b]">
-                      <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> 54.88% Pass@1
-                    </span>
-                    <div class="text-[11px] text-[#5b5a55]">HumanEval+ Sandbox</div>
+                  <td class="py-5 px-5 font-mono">
+                    <div class="font-semibold text-[#0b0b0b]">166.7 tok/s</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">RTX 5080 (3× mean)</div>
                   </td>
-                  <td class="py-4 px-6 text-[#5b5a55]">4GB Industrial Edge / Jetson Orin</td>
-                  <td class="py-4 px-6 text-right">
-                    <button type="button" data-modal-open="brief" class="inline-flex items-center gap-1 text-xs font-mono font-medium text-[#0b0b0b] hover:opacity-70 underline cursor-pointer">
-                      <span>Request Evaluation License</span> ↗
-                    </button>
+                  <td class="py-5 px-5 text-right whitespace-nowrap">
+                    <a
+                      href="https://huggingface.co/Qtensor/Qwen3.5-9B-qtensor-GGUF"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#0b0b0b] underline hover:opacity-70"
+                    >
+                      <span>Repo</span> ↗
+                    </a>
                   </td>
                 </tr>
 
-                <!-- Row 3: Gemma 4 E4B-IT -->
-                <tr class="hover:bg-[#f5f2ea]/50 transition-colors">
-                  <td class="py-4 px-6 font-medium">
-                    <div class="font-sans font-semibold text-[#0b0b0b]">Gemma 4 E4B-IT QTensor</div>
-                    <div class="text-[11px] text-[#5b5a55]">Analytical Subspace Bridge Compilation</div>
+                <!-- Row 2: Qwen3.5-9B 4 GB Tiers -->
+                <tr class="hover:bg-[#f5f2ea]/60 transition-colors align-top bg-[#faf8f2]/70">
+                  <td class="py-4 px-5">
+                    <div class="font-semibold text-[#0b0b0b]">
+                      Qwen3.5-9B 4 GB Tiers
+                    </div>
+                    <div class="text-xs font-mono text-[#5b5a55] mt-1">QTensor-4G-Plus (:IQ3_S) · QTensor-4G (:IQ3_XS)</div>
                   </td>
-                  <td class="py-4 px-6 text-[#5b5a55]">16.0 GB (&gt;16GB OOM)</td>
-                  <td class="py-4 px-6 font-semibold text-emerald-700">15.15 GB Peak VRAM</td>
-                  <td class="py-4 px-6 font-medium text-emerald-600">Fits 16GB VRAM</td>
-                  <td class="py-4 px-6">
-                    <span class="inline-flex items-center gap-1 text-[#0b0b0b]">
-                      <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> 81.1% AST Correct
-                    </span>
-                    <div class="text-[11px] text-[#5b5a55]">58.1% Pass@1 (LiveCodeBench v6)</div>
+                  <td class="py-4 px-5 font-mono text-xs">
+                    <div>:IQ3_S — <strong class="text-[#0b0b0b]">3.73 GiB</strong></div>
+                    <div class="mt-1">:IQ3_XS — <strong class="text-[#0b0b0b]">3.58 GiB</strong></div>
                   </td>
-                  <td class="py-4 px-6 text-[#5b5a55]">RTX 5080 (16GB) / Consumer GPUs</td>
-                  <td class="py-4 px-6 text-right">
-                    <button type="button" data-modal-open="brief" class="inline-flex items-center gap-1 text-xs font-mono font-medium text-[#0b0b0b] hover:opacity-70 underline cursor-pointer">
-                      <span>Request Evaluation License</span> ↗
-                    </button>
+                  <td class="py-4 px-5 font-mono text-xs text-[#5b5a55]">
+                    <div>:IQ3_S — 6 GB / size-matched 4 GB</div>
+                    <div class="mt-1">:IQ3_XS — <strong class="text-[#0b0b0b]">3.75 GiB</strong> peak @ 4K text-only</div>
+                  </td>
+                  <td class="py-4 px-5 text-xs">
+                    <div>
+                      <span class="font-mono font-semibold text-[#0b0b0b]">79.15%</span> (:IQ3_S, p = 0.0091 vs. stock IQ3_XXS; -24.5% Gen KLD vs. Unsloth UD-IQ3_XXS)
+                    </div>
+                  </td>
+                  <td class="py-4 px-5 font-mono text-xs">
+                    <div>:IQ3_S — <strong class="text-[#0b0b0b]">190.0 tok/s</strong></div>
+                    <div class="mt-1">:IQ3_XS — <strong class="text-emerald-800">193.9 tok/s</strong></div>
+                  </td>
+                  <td class="py-4 px-5 text-right whitespace-nowrap">
+                    <a
+                      href="https://huggingface.co/Qtensor/Qwen3.5-9B-qtensor-GGUF"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#0b0b0b] underline hover:opacity-70"
+                    >
+                      <span>Repo</span> ↗
+                    </a>
                   </td>
                 </tr>
 
-                <!-- Row 4: Gemma 2 9B QTensor -->
-                <tr class="hover:bg-[#f5f2ea]/50 transition-colors">
-                  <td class="py-4 px-6 font-medium">
-                    <div class="font-sans font-semibold text-[#0b0b0b]">Gemma 2 9B QTensor</div>
-                    <div class="text-[11px] text-[#5b5a55]">Closed-Form Analytical Subspace Decomposition</div>
+                <!-- Row 3: Gemma 4 26B-A4B -->
+                <tr class="hover:bg-[#f5f2ea]/60 transition-colors align-top">
+                  <td class="py-5 px-5">
+                    <div class="font-semibold text-[#0b0b0b] text-sm sm:text-base">
+                      Gemma 4 26B-A4B <span class="font-mono text-xs px-2 py-0.5 rounded bg-[#0b0b0b]/5 text-[#0b0b0b] ml-1">QTensor-16G-MXFP4</span>
+                    </div>
+                    <div class="text-xs text-[#5b5a55] mt-1">16 GB Multimodal MoE · 1.12k+ downloads</div>
                   </td>
-                  <td class="py-4 px-6 text-[#5b5a55]">18.5 GB (BF16)</td>
-                  <td class="py-4 px-6 font-semibold text-emerald-700">
-                    5.71 GB static
-                    <div class="text-[11px] text-[#5b5a55] font-normal font-sans">11.10 GB peak VRAM</div>
+                  <td class="py-5 px-5 font-mono">
+                    <div class="font-semibold text-[#0b0b0b]">12.54 GiB</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">MXFP4 + IQ3_S + Q8_0</div>
+                    <div class="text-[11px] text-[#5b5a55]">+ 0.75 GiB mmproj-Q8_0</div>
                   </td>
-                  <td class="py-4 px-6 font-medium text-emerald-600">-69.1% static</td>
-                  <td class="py-4 px-6">
-                    <span class="inline-flex items-center gap-1 text-[#0b0b0b]">
-                      <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> 72.06% MMLU (95.82% ret.)
-                    </span>
-                    <div class="text-[11px] text-[#5b5a55]">30.0% Pass@1 (100% AST LiveCodeBench)</div>
+                  <td class="py-5 px-5 font-mono">
+                    <div class="font-semibold text-emerald-800">Fits 16 GB GPU</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">Full GPU multimodal MoE</div>
                   </td>
-                  <td class="py-4 px-6 text-[#5b5a55]">
-                    <div>RTX 5080 (16GB) · 14.7 TPS</div>
-                    <div class="text-[11px] text-emerald-700 font-medium">0.0% WDDM PCIe paging</div>
+                  <td class="py-5 px-5">
+                    <div class="font-mono font-semibold text-[#0b0b0b]">88% SymPy MATH-500 · 96% HumanEval</div>
+                    <div class="text-xs text-emerald-800 font-medium mt-0.5">+5% MATH-500 vs. Unsloth UD-IQ4_NL</div>
                   </td>
-                  <td class="py-4 px-6 text-right">
-                    <button type="button" data-modal-open="brief" class="inline-flex items-center gap-1 text-xs font-mono font-medium text-[#0b0b0b] hover:opacity-70 underline cursor-pointer">
-                      <span>Request Evaluation License</span> ↗
-                    </button>
+                  <td class="py-5 px-5 font-mono">
+                    <div class="font-semibold text-[#0b0b0b]">150.3 tok/s</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">@ 8K on 16 GB RTX 5080</div>
+                  </td>
+                  <td class="py-5 px-5 text-right whitespace-nowrap">
+                    <a
+                      href="https://huggingface.co/Qtensor/gemma-4-26b-a4b-it-qtensor-GGUF"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#0b0b0b] underline hover:opacity-70"
+                    >
+                      <span>Repo</span> ↗
+                    </a>
+                  </td>
+                </tr>
+
+                <!-- Row 4: Gemma 4 12B-IT -->
+                <tr class="hover:bg-[#f5f2ea]/60 transition-colors align-top">
+                  <td class="py-5 px-5">
+                    <div class="font-semibold text-[#0b0b0b] text-sm sm:text-base">
+                      Gemma 4 12B-IT <span class="font-mono text-xs px-2 py-0.5 rounded bg-[#0b0b0b]/5 text-[#0b0b0b] ml-1">:IQ3_XXS · :IQ3_S</span>
+                    </div>
+                    <div class="text-xs text-[#5b5a55] mt-1">QTensor-6G &amp; QTensor-8G · 635+ downloads</div>
+                  </td>
+                  <td class="py-5 px-5 font-mono">
+                    <div class="font-semibold text-[#0b0b0b]">4.30 GiB (6 GB)</div>
+                    <div class="font-semibold text-[#0b0b0b] mt-0.5">4.60 GiB (8 GB)</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">+ mmproj-Q8_0 vision</div>
+                  </td>
+                  <td class="py-5 px-5 font-mono">
+                    <div class="font-semibold text-emerald-800">6–8 GB Laptops</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">GPU-resident vision fit</div>
+                  </td>
+                  <td class="py-5 px-5">
+                    <div class="font-mono font-semibold text-[#0b0b0b]">70–71% SymPy MATH-500 · 96% HumanEval</div>
+                    <div class="text-xs text-[#5b5a55] mt-0.5">Zero 2-bit FFNs · Full stage audit JSON</div>
+                  </td>
+                  <td class="py-5 px-5 font-mono">
+                    <div class="font-semibold text-[#0b0b0b]">110–114 tok/s</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">@ 8K context</div>
+                  </td>
+                  <td class="py-5 px-5 text-right whitespace-nowrap">
+                    <a
+                      href="https://huggingface.co/Qtensor/gemma-4-12b-it-qtensor-GGUF"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#0b0b0b] underline hover:opacity-70"
+                    >
+                      <span>Repo</span> ↗
+                    </a>
+                  </td>
+                </tr>
+
+                <!-- Row 5: Public Benchmark Receipts -->
+                <tr class="hover:bg-[#f5f2ea]/60 transition-colors align-top bg-[#111111]/[0.02]">
+                  <td class="py-5 px-5">
+                    <div class="font-semibold text-[#0b0b0b] text-sm sm:text-base">
+                      Public Benchmark Receipts <span class="font-mono text-xs px-2 py-0.5 rounded bg-blue-100 text-blue-900 ml-1">DATASET</span>
+                    </div>
+                    <div class="text-xs font-mono text-[#5b5a55] mt-1">gemma-4-edge-benchmarks · 243+ downloads</div>
+                  </td>
+                  <td class="py-5 px-5 font-mono text-xs text-[#5b5a55]">
+                    <div>Parquet tables +</div>
+                    <div>SHA256SUMS.txt</div>
+                  </td>
+                  <td class="py-5 px-5 font-mono text-xs text-[#5b5a55]">
+                    <div>Open reproducible</div>
+                    <div>audit archive</div>
+                  </td>
+                  <td class="py-5 px-5 text-xs" colspan="2">
+                    <div class="font-mono font-semibold text-[#0b0b0b]">20 summary rows · 1,500 MATH-500 traces · 750 HumanEval traces · 75 4K CoT traces · 8 verbatim audit receipts</div>
+                  </td>
+                  <td class="py-5 px-5 text-right whitespace-nowrap">
+                    <a
+                      href="https://huggingface.co/datasets/Qtensor/gemma-4-edge-benchmarks"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#0b0b0b] underline hover:opacity-70"
+                    >
+                      <span>Dataset</span> ↗
+                    </a>
                   </td>
                 </tr>
               </tbody>
@@ -383,624 +419,411 @@
           </div>
         </div>
 
-        <div class="mt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-mono text-[#5b5a55]">
-          <span>* All models benchmarked zero-shot without fine-tuning or quantization calibration sets.</span>
-          <a href="#simulator" class="text-[#0b0b0b] hover:opacity-70 underline">
-            View Live Telemetry ↓
+        <div class="mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs font-mono text-[#5b5a55]">
+          <span>Pure PTQ only: zero gradient training, zero KL fine-tuning, zero weight factorization. All VRAM measurements in binary GiB (bytes / 1024³).</span>
+          <a href="#try-it" class="text-[#0b0b0b] underline hover:opacity-70 whitespace-nowrap">Try in 1 command ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ONE-LINE TRY-IT BLOCK -->
+    <section id="try-it" class="py-20 sm:py-24 border-b border-[#0b0b0b]/10 bg-[#f5f2ea]">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="bg-[#111111] border border-[#27272a] rounded-2xl p-6 sm:p-10 text-[#f5f5f7] shadow-sm">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b border-[#27272a]">
+            <div>
+              <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-emerald-400 mb-3">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                <span>One-Line Try-It · Verified Ollama Short Tags</span>
+              </div>
+              <h2 class="text-2xl sm:text-3xl font-normal tracking-tight text-white">
+                Run verified QTensor GGUFs locally in one command.
+              </h2>
+              <p class="mt-2 text-sm text-[#a1a1aa] max-w-2xl">
+                Short tags resolve directly via Hugging Face OCI manifests without pulling the wrong file or manual URL wiring.
+              </p>
+            </div>
+            <a
+              href="https://huggingface.co/Qtensor"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-mono font-medium bg-[#f5f2ea] text-[#0b0b0b] hover:bg-white transition-all self-start lg:self-auto"
+            >
+              <span>Browse All Tags on Hugging Face</span> ↗
+            </a>
+          </div>
+
+          <div class="mt-6 grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <!-- Command 1: Qwen3.5-9B -->
+            <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-5 flex flex-col justify-between gap-4">
+              <div class="flex items-center justify-between gap-3">
+                <div>
+                  <span class="text-xs font-mono font-semibold text-emerald-400">Qwen3.5-9B · Flagship 6 GB Multimodal</span>
+                  <div class="text-[11px] font-mono text-[#a1a1aa] mt-0.5">4.44 GiB · 82.74% combined held-out · 166.7 tok/s</div>
+                </div>
+                <button
+                  type="button"
+                  data-copy-target="cmd-qwen35"
+                  class="copy-cmd-btn shrink-0 px-3 py-1.5 rounded-md border border-[#3f3f46] bg-[#27272a] hover:bg-[#3f3f46] text-xs font-mono text-white transition-all cursor-pointer"
+                >
+                  Copy
+                </button>
+              </div>
+              <pre class="overflow-x-auto bg-[#0b0b0d] border border-[#27272a] rounded-lg px-4 py-3 text-xs sm:text-sm font-mono text-[#f5f5f7]"><code id="cmd-qwen35">ollama run hf.co/Qtensor/Qwen3.5-9B-qtensor-GGUF:IQ4_XS</code></pre>
+            </div>
+
+            <!-- Command 2: Gemma 4 12B -->
+            <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-5 flex flex-col justify-between gap-4">
+              <div class="flex items-center justify-between gap-3">
+                <div>
+                  <span class="text-xs font-mono font-semibold text-cyan-400">Gemma 4 12B-IT · 6 GB Laptop Tier</span>
+                  <div class="text-[11px] font-mono text-[#a1a1aa] mt-0.5">4.30 GiB · 70% SymPy MATH-500 · 96% HumanEval · 110–114 tok/s</div>
+                </div>
+                <button
+                  type="button"
+                  data-copy-target="cmd-gemma12b"
+                  class="copy-cmd-btn shrink-0 px-3 py-1.5 rounded-md border border-[#3f3f46] bg-[#27272a] hover:bg-[#3f3f46] text-xs font-mono text-white transition-all cursor-pointer"
+                >
+                  Copy
+                </button>
+              </div>
+              <pre class="overflow-x-auto bg-[#0b0b0d] border border-[#27272a] rounded-lg px-4 py-3 text-xs sm:text-sm font-mono text-[#f5f5f7]"><code id="cmd-gemma12b">ollama run hf.co/Qtensor/gemma-4-12b-it-qtensor-GGUF:IQ3_XXS</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HOW ROLE-CONSTRAINED FISHER-MILP WORKS -->
+    <section id="how-it-works" class="py-24 sm:py-28 border-b border-[#0b0b0b]/10 bg-[#faf8f2]">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="max-w-3xl mb-14">
+          <p class="text-xs sm:text-sm font-mono font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
+            Methodology
+          </p>
+          <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b]">
+            How Role-Constrained Fisher-MILP Works
+          </h2>
+          <p class="mt-3 text-base text-[#5b5a55]">
+            Exact integer linear programming over per-tensor quantization distortion, bounded by strict architectural invariants and audited on held-out evaluations.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Card 1 -->
+          <article class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-7 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="text-xs font-mono uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0b0b0b]/5 text-[#5b5a55] border border-[#0b0b0b]/10">
+                  Topology Guardrails
+                </span>
+                <span class="text-xl font-mono font-light text-[#0b0b0b]">01</span>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-normal tracking-tight text-[#0b0b0b] mb-3">
+                Architectural Role Floors
+              </h3>
+              <p class="text-sm sm:text-base text-[#5b5a55] leading-relaxed">
+                Protects fragile components such as locking Qwen3.5’s 24 tiny <code class="font-mono text-xs bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded text-[#0b0b0b]">ssm_beta_alpha</code> DeltaNet gating matrices to <code class="font-mono text-xs bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded text-[#0b0b0b]">Q8_0</code> for <strong class="font-medium text-[#0b0b0b]">6.38 MiB</strong> total.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-[#0b0b0b]/10 text-xs font-mono text-[#0b0b0b]">
+              Removing role floors in ablation crashed held-out accuracy by <strong>14.2 points</strong> (78.18% → 64.01%, McNemar <strong>p &lt; 1e-6</strong>).
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-7 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="text-xs font-mono uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0b0b0b]/5 text-[#5b5a55] border border-[#0b0b0b]/10">
+                  MILP Objective
+                </span>
+                <span class="text-xl font-mono font-light text-[#0b0b0b]">02</span>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-normal tracking-tight text-[#0b0b0b] mb-3">
+                Scale-Normalized Fisher NMSE (<span class="font-mono">E_norm</span>)
+              </h3>
+              <p class="text-sm sm:text-base text-[#5b5a55] leading-relaxed">
+                Raw activation-weighted squared error varied by up to <strong class="font-medium text-[#0b0b0b]">22,530×</strong> across layers in the same role, starving quiet projections under byte-capped optimization.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-[#0b0b0b]/10 text-xs font-mono text-[#0b0b0b]">
+              Per-tensor normalization collapsed dynamic range to <strong>&lt;9×</strong> and beat unweighted MILP at the exact same file size.
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-7 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="text-xs font-mono uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0b0b0b]/5 text-[#5b5a55] border border-[#0b0b0b]/10">
+                  Auditability
+                </span>
+                <span class="text-xl font-mono font-light text-[#0b0b0b]">03</span>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-normal tracking-tight text-[#0b0b0b] mb-3">
+                Zero-Overlap Verification &amp; Per-Tensor Receipts
+              </h3>
+              <p class="text-sm sm:text-base text-[#5b5a55] leading-relaxed">
+                Every release ships with disjoint calibration and evaluation splits, paired McNemar significance tests, empirical Windows PDH VRAM telemetry, and SHA-256 checksums.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-[#0b0b0b]/10 text-xs font-mono text-[#0b0b0b]">
+              Public <code class="bg-[#0b0b0b]/5 px-1 rounded">.milp-allocation.txt</code> manifests let engineers audit every single tensor type before download.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PUBLIC HUGGING FACE REPOSITORIES -->
+    <section id="models" class="py-24 sm:py-28 border-b border-[#0b0b0b]/10 bg-[#f5f2ea]">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+          <div>
+            <p class="text-xs sm:text-sm font-mono font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
+              Open Artifacts
+            </p>
+            <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b]">
+              Hugging Face Repositories
+            </h2>
+            <p class="mt-3 text-base text-[#5b5a55] max-w-2xl">
+              Apache 2.0 public GGUF checkpoints, multimodal vision projectors, allocation manifests, and downloadable benchmark datasets.
+            </p>
+          </div>
+          <a
+            href="https://huggingface.co/Qtensor"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-6 py-3 rounded-full text-sm font-medium hover:bg-black/85 transition-all shadow-sm self-start md:self-auto"
+          >
+            <span>Explore Qtensor on Hugging Face</span>
+            <span aria-hidden="true">↗</span>
           </a>
         </div>
 
-        <!-- ARCHITECTURE VALIDATION: GEMMA 2 9B QTENSOR (Enterprise Technical Specification) -->
-        <div class="mt-14 bg-white border border-[#0b0b0b]/15 rounded-2xl p-6 sm:p-8 lg:p-10 shadow-sm">
-          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-6 border-b border-[#0b0b0b]/10 mb-8">
-            <div>
-              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0b0b0b]/5 border border-[#0b0b0b]/10 text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-3">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                <span>Enterprise Technical Specification · Audited Telemetry</span>
-              </div>
-              <h3 class="text-2xl sm:text-3xl lg:text-4xl font-normal tracking-tight text-[#0b0b0b]">
-                Architecture Validation: Gemma 2 9B QTensor
-              </h3>
-              <p class="mt-2 text-sm sm:text-base text-[#5b5a55] max-w-3xl">
-                Non-mocked empirical audit on consumer silicon (NVIDIA RTX 5080 16GB) framing zero-paging tensor execution and preserved syntactic-semantic topology.
-              </p>
-            </div>
-            <div class="flex items-center gap-3 shrink-0">
-              <button 
-                type="button" 
-                data-modal-open="brief" 
-                class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-6 py-3 rounded-full text-xs font-mono font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95 whitespace-nowrap"
-              >
-                <span>Request Benchmark Suite</span> ↗
-              </button>
-            </div>
-          </div>
-
-          <!-- 4 Pillars Grid -->
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <!-- 1. Semantic Fidelity -->
-            <div class="bg-[#faf8f2] border border-[#0b0b0b]/10 rounded-xl p-5 sm:p-6 flex flex-col justify-between hover:border-[#0b0b0b]/25 transition-all">
-              <div>
-                <div class="text-[11px] font-mono uppercase tracking-wider text-[#5b5a55] flex items-center justify-between mb-2">
-                  <span>Semantic Fidelity</span>
-                  <span class="px-2 py-0.5 rounded text-[10px] bg-emerald-100 text-emerald-800 font-semibold font-mono">MMLU 5-Shot</span>
-                </div>
-                <div class="text-3xl sm:text-4xl font-light font-mono text-[#0b0b0b] tracking-tight">
-                  72.06%
-                </div>
-                <div class="text-xs font-mono font-medium text-[#0b0b0b] mt-1.5">
-                  Macro-Average (57 Subjects)
-                </div>
-                <p class="mt-3 text-xs text-[#5b5a55] leading-relaxed">
-                  <strong class="text-[#0b0b0b] font-medium">95.82% retention</strong> vs. 18.5GB BF16 baseline (75.20% uncompressed). Zero catastrophic degradation across humanities, STEM, and law.
-                </p>
-              </div>
-              <div class="mt-5 pt-3 border-t border-[#0b0b0b]/10 text-[11px] font-mono text-emerald-700 flex items-center gap-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Validated Semantic Invariance
-              </div>
-            </div>
-
-            <!-- 2. Structural Integrity -->
-            <div class="bg-[#faf8f2] border border-[#0b0b0b]/10 rounded-xl p-5 sm:p-6 flex flex-col justify-between hover:border-[#0b0b0b]/25 transition-all">
-              <div>
-                <div class="text-[11px] font-mono uppercase tracking-wider text-[#5b5a55] flex items-center justify-between mb-2">
-                  <span>Structural Integrity</span>
-                  <span class="px-2 py-0.5 rounded text-[10px] bg-emerald-100 text-emerald-800 font-semibold font-mono">LiveCodeBench v6</span>
-                </div>
-                <div class="text-3xl sm:text-4xl font-light font-mono text-[#0b0b0b] tracking-tight">
-                  30.0%
-                </div>
-                <div class="text-xs font-mono font-medium text-[#0b0b0b] mt-1.5">
-                  Pass@1 (100% AST Validity)
-                </div>
-                <p class="mt-3 text-xs text-[#5b5a55] leading-relaxed">
-                  Zero syntax distortion. Subspace residual bridges preserve recursive call stacks, edge control flow, and eliminate degenerate looping.
-                </p>
-              </div>
-              <div class="mt-5 pt-3 border-t border-[#0b0b0b]/10 text-[11px] font-mono text-emerald-700 flex items-center gap-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> 0.0% Repetition Degeneracy
-              </div>
-            </div>
-
-            <!-- 3. Execution Footprint -->
-            <div class="bg-[#faf8f2] border border-[#0b0b0b]/10 rounded-xl p-5 sm:p-6 flex flex-col justify-between hover:border-[#0b0b0b]/25 transition-all">
-              <div>
-                <div class="text-[11px] font-mono uppercase tracking-wider text-[#5b5a55] flex items-center justify-between mb-2">
-                  <span>Execution Footprint</span>
-                  <span class="px-2 py-0.5 rounded text-[10px] bg-blue-100 text-blue-800 font-semibold font-mono">VRAM Profile</span>
-                </div>
-                <div class="text-3xl sm:text-4xl font-light font-mono text-[#0b0b0b] tracking-tight">
-                  5.71 GB
-                </div>
-                <div class="text-xs font-mono font-medium text-[#0b0b0b] mt-1.5">
-                  Static Weight Allocation
-                </div>
-                <p class="mt-3 text-xs text-[#5b5a55] leading-relaxed">
-                  <strong class="text-[#0b0b0b] font-medium">11.10 GB peak VRAM</strong> during complex legal context processing (1,534+ tokens). Compresses 18.5GB BF16 safely into 16GB VRAM.
-                </p>
-              </div>
-              <div class="mt-5 pt-3 border-t border-[#0b0b0b]/10 text-[11px] font-mono text-blue-700 flex items-center gap-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Fits 16GB Consumer Tier
-              </div>
-            </div>
-
-            <!-- 4. Hardware Profile -->
-            <div class="bg-[#faf8f2] border border-[#0b0b0b]/10 rounded-xl p-5 sm:p-6 flex flex-col justify-between hover:border-[#0b0b0b]/25 transition-all">
-              <div>
-                <div class="text-[11px] font-mono uppercase tracking-wider text-[#5b5a55] flex items-center justify-between mb-2">
-                  <span>Hardware Profile</span>
-                  <span class="px-2 py-0.5 rounded text-[10px] bg-purple-100 text-purple-800 font-semibold font-mono">RTX 5080 16GB</span>
-                </div>
-                <div class="text-3xl sm:text-4xl font-light font-mono text-[#0b0b0b] tracking-tight">
-                  14.7 TPS
-                </div>
-                <div class="text-xs font-mono font-medium text-[#0b0b0b] mt-1.5">
-                  Pure Tensor Core Throughput
-                </div>
-                <p class="mt-3 text-xs text-[#5b5a55] leading-relaxed">
-                  <strong class="text-[#0b0b0b] font-medium">0.0% WDDM PCIe paging</strong>. Pure Tensor Core execution with zero host RAM swap penalty or PCIe bandwidth throttling.
-                </p>
-              </div>
-              <div class="mt-5 pt-3 border-t border-[#0b0b0b]/10 text-[11px] font-mono text-purple-700 flex items-center gap-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span> 0.0 MB Host RAM Swapping
-              </div>
-            </div>
-          </div>
-
-          <!-- Enterprise Engineering Audit Box -->
-          <div class="mt-8 bg-[#111111] border border-[#27272a] rounded-xl p-5 sm:p-6 font-mono text-xs text-[#a1a1aa]">
-            <div class="flex flex-wrap items-center justify-between pb-3 mb-4 border-b border-[#262626] text-[11px]">
-              <div class="flex items-center gap-2 text-white font-medium">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                <span>ENTERPRISE SPECIFICATION & AUDIT TELEMETRY · GEMMA 2 9B QTENSOR</span>
-              </div>
-              <span class="text-emerald-400 font-normal">AUDITED ON SILICON · 57 SUBJECT TASKS</span>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2.5 text-xs">
-              <div class="flex items-center justify-between border-b border-[#222226] pb-2">
-                <span class="text-[#71717a]">Architecture Validation</span>
-                <span class="text-[#f5f5f7] font-semibold">Gemma 2 9B QTensor</span>
-              </div>
-              <div class="flex items-center justify-between border-b border-[#222226] pb-2">
-                <span class="text-[#71717a]">Semantic Fidelity (MMLU 5-Shot)</span>
-                <span class="text-emerald-400 font-semibold">72.06% Macro-Average (95.82% retention vs. 18.5GB BF16 baseline)</span>
-              </div>
-              <div class="flex items-center justify-between border-b border-[#222226] pb-2">
-                <span class="text-[#71717a]">Structural Integrity</span>
-                <span class="text-[#f5f5f7]">30.0% Pass@1 on LiveCodeBench v6 (100% AST Validity)</span>
-              </div>
-              <div class="flex items-center justify-between border-b border-[#222226] pb-2">
-                <span class="text-[#71717a]">Execution Footprint</span>
-                <span class="text-[#f5f5f7]">5.71 GB static weight / 11.10 GB peak VRAM during complex legal context processing</span>
-              </div>
-              <div class="flex items-center justify-between border-b border-[#222226] pb-2">
-                <span class="text-[#71717a]">Hardware Profile</span>
-                <span class="text-purple-300 font-semibold">14.7 TPS on consumer silicon (RTX 5080 16GB)</span>
-              </div>
-              <div class="flex items-center justify-between border-b border-[#222226] pb-2">
-                <span class="text-[#71717a]">Memory Bus & Paging</span>
-                <span class="text-emerald-400 font-semibold">Pure Tensor Core execution and 0.0% WDDM PCIe paging</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. THE ENGINE (How it works - 01, 02, 03 Layout) -->
-    <section id="engine" class="py-24 sm:py-32 lg:py-36 border-b border-[#0b0b0b]/10 bg-[#faf8f2]">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-20">
-          
-          <!-- Left Column (col-span-4) -->
-          <div class="md:col-span-4 md:sticky md:top-32 self-start">
-            <p class="text-xs sm:text-sm font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
-              Architecture
-            </p>
-            <h2 class="text-4xl sm:text-5xl font-normal tracking-tight text-[#0b0b0b]">
-              The Engine
-            </h2>
-            <p class="mt-6 text-base sm:text-lg text-[#5b5a55] leading-relaxed">
-              Deterministic linear algebra replaces heuristic backpropagation. We decompose high-dimensional weights into lean, mathematically stable edge representations.
-            </p>
-            <div class="mt-8 flex flex-wrap items-center gap-4">
-              <button 
-                type="button"
-                data-modal-open="brief"
-                class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-5 py-2.5 rounded-full text-sm font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
-              >
-                <span>Request Evaluation License</span>
-                <span aria-hidden="true">↗</span>
-              </button>
-              <a 
-                href="#simulator"
-                class="inline-flex items-center gap-1.5 text-sm font-medium text-[#5b5a55] hover:text-[#0b0b0b] transition-colors"
-              >
-                <span>View Live Telemetry ↓</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Right Column (col-span-8) with 01, 02, 03 Numbered Taxonomy -->
-          <div class="md:col-span-8 space-y-16">
-            
-            <!-- 01 | Topological Corridor Partitioning -->
-            <article class="border-t border-[#0b0b0b]/15 pt-10">
-              <div class="flex items-baseline justify-between mb-4">
-                <span class="text-xs font-mono font-medium tracking-widest uppercase text-[#5b5a55]">
-                  Topology
-                </span>
-                <span class="text-2xl font-mono font-light text-[#0b0b0b]">
-                  01
-                </span>
-              </div>
-              <h3 class="text-2xl sm:text-3xl font-normal tracking-tight text-[#0b0b0b] mb-4">
-                Topological Corridor Partitioning
-              </h3>
-              <p class="text-lg sm:text-xl text-[#5b5a55] font-normal leading-relaxed">
-                Preserves critical semantic embedding spaces and logit projection boundaries. QTensor isolates rank optimization away from sensitive boundary layers while maintaining 100% native attention mechanics across the network.
-              </p>
-              <div class="mt-6 text-sm text-[#0b0b0b] font-mono bg-[#0b0b0b]/5 px-4 py-2.5 rounded border border-[#0b0b0b]/10 inline-block">
-                Topological Isolation · Zero Manifold Distortion
-              </div>
-            </article>
-
-            <!-- 02 | Subspace Residual Bridging -->
-            <article class="border-t border-[#0b0b0b]/15 pt-10">
-              <div class="flex items-baseline justify-between mb-4">
-                <span class="text-xs font-mono font-medium tracking-widest uppercase text-[#5b5a55]">
-                  Linear Algebra
-                </span>
-                <span class="text-2xl font-mono font-light text-[#0b0b0b]">
-                  02
-                </span>
-              </div>
-              <h3 class="text-2xl sm:text-3xl font-normal tracking-tight text-[#0b0b0b] mb-4">
-                Subspace Residual Bridging
-              </h3>
-              <p class="text-lg sm:text-xl text-[#5b5a55] font-normal leading-relaxed">
-                Standard low-rank factorization causes severe activation collapse and repetitive looping. QTensor employs proprietary analytical residual bridging to dynamically compensate for non-linear energy loss, eliminating repetition loops on long-context code generation.
-              </p>
-              <div class="mt-6 text-sm text-[#0b0b0b] font-mono bg-[#0b0b0b]/5 px-4 py-2.5 rounded border border-[#0b0b0b]/10 inline-block">
-                Closed-Form Stabilization · Non-Linear Activation Protection
-              </div>
-            </article>
-
-            <!-- 03 | Fixed-Point Runtime Pipeline -->
-            <article class="border-t border-[#0b0b0b]/15 pt-10 border-b pb-10">
-              <div class="flex items-baseline justify-between mb-4">
-                <span class="text-xs font-mono font-medium tracking-widest uppercase text-[#5b5a55]">
-                  Silicon Runtime
-                </span>
-                <span class="text-2xl font-mono font-light text-[#0b0b0b]">
-                  03
-                </span>
-              </div>
-              <h3 class="text-2xl sm:text-3xl font-normal tracking-tight text-[#0b0b0b] mb-4">
-                Fixed-Point Runtime Pipeline
-              </h3>
-              <p class="text-lg sm:text-xl text-[#5b5a55] font-normal leading-relaxed">
-                Floating-point drift degrades compressed models over extended context windows. QTensor's proprietary execution kernels run deterministic accumulation directly on silicon, maximizing cache locality and minimizing time-to-first-token (TTFT).
-              </p>
-              <div class="mt-6 text-sm text-[#0b0b0b] font-mono bg-[#0b0b0b]/5 px-4 py-2.5 rounded border border-[#0b0b0b]/10 inline-block">
-                Low-Latency Execution · Sub-millisecond TTFT
-              </div>
-            </article>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. INTERACTIVE COMPILATION SIMULATOR -->
-    <section id="simulator" class="py-24 sm:py-32 lg:py-36 border-b border-[#0b0b0b]/10 bg-[#f5f2ea]">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="max-w-3xl mb-12">
-          <p class="text-xs sm:text-sm font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
-            Compilation Simulator
-          </p>
-          <h2 class="text-4xl sm:text-5xl font-normal tracking-tight text-[#0b0b0b]">
-            Inspect the compiled output.
-          </h2>
-          <p class="mt-4 text-lg text-[#5b5a55] leading-relaxed">
-            Test how QTensor compiles complex algorithmic models into edge-optimized silicon execution using our deterministic engine.
-          </p>
-        </div>
-
-        <!-- Simulator Card -->
-        <div class="max-w-4xl bg-white border border-[#0b0b0b]/12 rounded-xl shadow-sm overflow-hidden">
-          
-          <!-- Controls Bar -->
-          <div class="p-6 sm:p-8 border-b border-[#0b0b0b]/10 bg-white">
-            
-            <!-- Model Selection Bar -->
-            <div class="mb-5">
-              <label class="block text-xs font-mono font-medium tracking-wider uppercase text-[#5b5a55] mb-2">
-                1. Select Model Architecture
-              </label>
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
-                <button 
-                  type="button"
-                  data-model="llama3b"
-                  class="model-tab-btn px-3 py-2 text-xs font-mono rounded-lg border border-[#0b0b0b]/20 bg-[#0b0b0b] text-[#f5f2ea] text-left transition-all cursor-pointer"
-                >
-                  <div class="font-bold">Llama 3.2 3B</div>
-                  <div class="text-[10px] opacity-80">2.98 GiB (Sub-3GB)</div>
-                </button>
-                <button 
-                  type="button"
-                  data-model="qwen7b"
-                  class="model-tab-btn px-3 py-2 text-xs font-mono rounded-lg border border-[#0b0b0b]/15 bg-white text-[#5b5a55] text-left transition-all cursor-pointer hover:border-[#0b0b0b]/40"
-                >
-                  <div class="font-bold">Qwen 2.5 Coder 7B</div>
-                  <div class="text-[10px] opacity-80">3.02 GB (Tier 1)</div>
-                </button>
-                <button 
-                  type="button"
-                  data-model="gemma4"
-                  class="model-tab-btn px-3 py-2 text-xs font-mono rounded-lg border border-[#0b0b0b]/15 bg-white text-[#5b5a55] text-left transition-all cursor-pointer hover:border-[#0b0b0b]/40"
-                >
-                  <div class="font-bold">Gemma 4 E4B-IT</div>
-                  <div class="text-[10px] opacity-80">15.15 GB (Sub-16GB Fit)</div>
-                </button>
-              </div>
-            </div>
-
-            <!-- Task Preset Selector -->
-            <div class="mb-4">
-              <label class="block text-xs font-mono font-medium tracking-wider uppercase text-[#5b5a55] mb-2">
-                2. Select Algorithmic Task Signature
-              </label>
-              <div class="flex flex-wrap gap-2">
-                <button 
-                  type="button"
-                  data-preset="search"
-                  class="preset-btn px-3 py-1.5 text-xs font-mono rounded-md border border-[#0b0b0b]/20 bg-[#f5f2ea] text-[#0b0b0b] hover:bg-[#0b0b0b] hover:text-[#f5f2ea] transition-all cursor-pointer"
-                >
-                  Binary Search (AtCoder abc388)
-                </button>
-                <button 
-                  type="button"
-                  data-preset="attention"
-                  class="preset-btn px-3 py-1.5 text-xs font-mono rounded-md border border-[#0b0b0b]/15 bg-white text-[#5b5a55] hover:bg-[#0b0b0b] hover:text-[#f5f2ea] transition-all cursor-pointer"
-                >
-                  Fused SwiGLU Residual Kernel
-                </button>
-                <button 
-                  type="button"
-                  data-preset="fixedpoint"
-                  class="preset-btn px-3 py-1.5 text-xs font-mono rounded-md border border-[#0b0b0b]/15 bg-white text-[#5b5a55] hover:bg-[#0b0b0b] hover:text-[#f5f2ea] transition-all cursor-pointer"
-                >
-                  Fixed-Point Runtime Pipeline
-                </button>
-              </div>
-            </div>
-
-            <!-- Hardware Target & Prompt Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-4 mb-4">
-              <div class="md:col-span-8">
-                <label class="block text-xs font-mono font-medium tracking-wider uppercase text-[#5b5a55] mb-2">
-                  Task Signature or Prompt
-                </label>
-                <input 
-                  id="prompt-input"
-                  type="text" 
-                  value="def binary_search(arr: list[int], target: int) -> int:"
-                  class="w-full px-4 py-2.5 bg-[#fcfbfa] border border-[#0b0b0b]/20 rounded-lg text-[#0b0b0b] font-mono text-xs sm:text-sm focus:outline-none focus:ring-1 focus:ring-[#0b0b0b] focus:border-[#0b0b0b] transition-all"
-                  placeholder="Enter function signature or prompt..."
-                />
-              </div>
-              <div class="md:col-span-4">
-                <label class="block text-xs font-mono font-medium tracking-wider uppercase text-[#5b5a55] mb-2">
-                  Hardware Silicon Target
-                </label>
-                <select 
-                  id="hardware-target"
-                  class="w-full px-3 py-2.5 bg-[#fcfbfa] border border-[#0b0b0b]/20 rounded-lg text-[#0b0b0b] font-mono text-xs sm:text-sm focus:outline-none focus:ring-1 focus:ring-[#0b0b0b] focus:border-[#0b0b0b] transition-all"
-                >
-                  <option value="rtx5080" selected>NVIDIA RTX 5080 (16GB)</option>
-                  <option value="node4gb">Industrial Edge Node (4GB)</option>
-                  <option value="m2_8gb">Apple M2 / Unified Memory (8GB)</option>
-                  <option value="jetson_8gb">NVIDIA Jetson Orin Nano (8GB)</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="mt-4 flex items-center justify-between">
-              <div class="flex items-center gap-2">
-                <span id="compiling-pulse" class="w-2 h-2 rounded-full bg-[#0b0b0b] opacity-0 transition-opacity"></span>
-                <span id="simulator-status" class="text-xs text-[#5b5a55] font-mono">Ready to compile</span>
-              </div>
-
-              <!-- Run Compilation Button -->
-              <button 
-                id="btn-run-compile"
-                class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-black/85 transition-all shadow-sm cursor-pointer active:scale-95"
-              >
-                <span>Run Compilation</span>
-                <span aria-hidden="true">↗</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Code Output Area with Telemetry Timeline -->
-          <div class="p-6 sm:p-8 bg-[#111111] text-[#f5f5f7]">
-            <div class="flex items-center justify-between pb-4 mb-4 border-b border-[#262626]">
-              <div class="flex items-center gap-3">
-                <span class="text-xs font-mono text-[#888888]">COMPILED OUTPUT</span>
-                <span id="status-badge" class="text-xs font-mono text-[#34d399] flex items-center gap-1">
-                  <span class="w-1.5 h-1.5 rounded-full bg-[#34d399]"></span> DETERMINISTIC EXIT
-                </span>
-              </div>
-              <button 
-                id="btn-copy-code"
-                class="text-xs font-mono text-[#aaaaaa] hover:text-white transition-colors cursor-pointer"
-              >
-                Copy Code
-              </button>
-            </div>
-
-            <!-- Telemetry Timeline -->
-            <div id="telemetry-box" class="mb-5 p-3.5 rounded-lg bg-[#18181b] border border-[#27272a] font-mono text-xs text-[#a1a1aa] space-y-1.5">
-              <div class="text-[10px] uppercase tracking-wider text-[#71717a] font-semibold flex items-center justify-between">
-                <span>Hardware Execution Telemetry</span>
-                <span id="telemetry-badge" class="text-[#34d399] font-normal">Active (14.2 TPS)</span>
-              </div>
-              <div id="telemetry-line-1" class="flex items-center gap-2 text-[#e4e4e7]">
-                <span class="w-1.5 h-1.5 rounded-full bg-[#34d399]"></span> Initializing QTensor v2.0 Subspace Bridge...
-              </div>
-              <div id="telemetry-line-2" class="flex items-center gap-2 text-[#e4e4e7]">
-                <span class="w-1.5 h-1.5 rounded-full bg-[#34d399]"></span> Allocated: 15.15 GB Peak (Fits within 15.92 GB RTX 5080)
-              </div>
-              <div id="telemetry-line-3" class="flex items-center gap-2 text-[#e4e4e7]">
-                <span class="w-1.5 h-1.5 rounded-full bg-[#34d399]"></span> Preserving Attention & Exit Projections · 0% Repetition Loops
-              </div>
-            </div>
-
-            <pre class="font-mono text-xs sm:text-sm leading-relaxed overflow-x-auto text-[#f5f5f7] min-h-[160px]"><code id="code-output">def binary_search(arr: list[int], target: int) -> int:
-    """
-    Compiled via QTensor Edge Engine (Zero-Shot Deterministic Pass)
-    Verified Silicon Execution | 0.0% Repetition Loops
-    """
-    left, right = 0, len(arr) - 1
-    while left <= right:
-        mid = (left + right) // 2
-        val = arr[mid]
-        if val == target:
-            return mid
-        elif val < target:
-            left = mid + 1
-        else:
-            right = mid - 1
-    return -1</code><span id="stream-cursor" class="inline-block w-2 h-4 bg-[#f5f5f7] ml-0.5 animate-pulse opacity-0"></span></pre>
-
-            <div class="mt-6 pt-4 border-t border-[#262626] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs font-mono text-[#777777]">
-              <span id="active-model-summary">Model: Llama 3.2 3B | 2.98 GiB Footprint</span>
-              <span id="target-summary">Target: NVIDIA RTX 5080 (16GB) · 14.2 TPS Verified</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. GATED HUGGING FACE MODELS SHOWCASE -->
-    <section id="models" class="py-24 sm:py-32 border-b border-[#0b0b0b]/10 bg-[#faf8f2]">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
-          <div>
-            <p class="text-xs sm:text-sm font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
-              Model Verification
-            </p>
-            <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b]">
-              Hugging Face Model Repositories
-            </h2>
-            <p class="mt-3 text-base text-[#5b5a55] max-w-2xl">
-              Inspect verified pre-compiled QTensor models with gated safetensors available under MNDA, model cards, and reproducible evaluation configs.
-            </p>
-          </div>
-          <div class="flex flex-wrap items-center gap-3">
-            <button 
-              type="button"
-              data-modal-open="brief"
-              class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-6 py-3 rounded-full text-sm font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
-            >
-              <span>Request Evaluation License</span>
-              <span aria-hidden="true">↗</span>
-            </button>
-            <a 
-              href="#simulator" 
-              class="inline-flex items-center gap-1.5 px-5 py-3 rounded-full text-sm font-medium border border-[#0b0b0b]/20 text-[#5b5a55] hover:text-[#0b0b0b] hover:bg-[#0b0b0b]/5 transition-all"
-            >
-              <span>View Live Telemetry ↓</span>
-            </a>
-          </div>
-        </div>
-
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <!-- Card 1 -->
-          <div class="bg-white border border-[#0b0b0b]/12 rounded-xl p-6 flex flex-col justify-between hover:border-[#0b0b0b]/30 transition-all shadow-sm">
+          <!-- Card 1: Qwen3.5-9B -->
+          <a
+            href="https://huggingface.co/Qtensor/Qwen3.5-9B-qtensor-GGUF"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-white border border-[#0b0b0b]/12 rounded-xl p-6 flex flex-col justify-between hover:border-[#0b0b0b]/40 transition-all shadow-sm group"
+          >
             <div>
               <div class="flex items-center justify-between text-xs font-mono text-[#5b5a55] mb-3">
-                <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-semibold">GATED</span>
-                <span>2.98 GiB</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">PUBLIC · GGUF</span>
+                <span>3.58–4.44 GiB</span>
               </div>
-              <h3 class="font-sans font-bold text-lg text-[#0b0b0b] mb-1">llama-3.2-3b-qtensor-v2</h3>
+              <h3 class="font-sans font-bold text-base text-[#0b0b0b] mb-2 group-hover:underline">Qwen3.5-9B-qtensor-GGUF</h3>
               <p class="text-xs text-[#5b5a55] leading-relaxed mb-4">
-                Topological buffer expansion with analytical corridor compilation. Full AST compliance and 0% repetition loops.
+                Flagship 6 GB build (<span class="font-mono text-[#0b0b0b]">82.74%</span> held-out, <span class="font-mono text-[#0b0b0b]">5.42 GiB</span> peak w/ 8K + vision, <span class="font-mono text-[#0b0b0b]">166.7 tok/s</span>) plus 4 GB companion tiers up to <span class="font-mono text-[#0b0b0b]">193.9 tok/s</span>.
               </p>
             </div>
-            <button 
-              type="button"
-              data-modal-open="brief"
-              class="inline-flex items-center justify-between text-xs font-mono font-medium text-[#0b0b0b] pt-3 border-t border-[#0b0b0b]/10 hover:opacity-70 cursor-pointer w-full text-left"
-            >
-              <span>Request Evaluation License</span> ↗
-            </button>
-          </div>
+            <div class="inline-flex items-center justify-between text-xs font-mono font-medium text-[#0b0b0b] pt-3 border-t border-[#0b0b0b]/10 w-full">
+              <span>View on Hugging Face</span> <span>↗</span>
+            </div>
+          </a>
 
-          <!-- Card 2 -->
-          <div class="bg-white border border-[#0b0b0b]/12 rounded-xl p-6 flex flex-col justify-between hover:border-[#0b0b0b]/30 transition-all shadow-sm">
+          <!-- Card 2: Gemma 4 26B-A4B -->
+          <a
+            href="https://huggingface.co/Qtensor/gemma-4-26b-a4b-it-qtensor-GGUF"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-white border border-[#0b0b0b]/12 rounded-xl p-6 flex flex-col justify-between hover:border-[#0b0b0b]/40 transition-all shadow-sm group"
+          >
             <div>
               <div class="flex items-center justify-between text-xs font-mono text-[#5b5a55] mb-3">
-                <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-semibold">GATED</span>
-                <span>3.02 GB</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">PUBLIC · GGUF</span>
+                <span>12.54 GiB</span>
               </div>
-              <h3 class="font-sans font-bold text-lg text-[#0b0b0b] mb-1">qwen-2.5-coder-7b-qtensor</h3>
+              <h3 class="font-sans font-bold text-base text-[#0b0b0b] mb-2 group-hover:underline">gemma-4-26b-a4b-it-qtensor-GGUF</h3>
               <p class="text-xs text-[#5b5a55] leading-relaxed mb-4">
-                Sub-4GB edge compilation retaining 54.88% Pass@1 on HumanEval+. Zero gradient training.
+                16 GB multimodal MoE (<span class="font-mono text-[#0b0b0b]">MXFP4 + IQ3_S + Q8_0</span> + <span class="font-mono text-[#0b0b0b]">mmproj-Q8_0</span>): <span class="font-mono text-[#0b0b0b]">88%</span> SymPy MATH-500, <span class="font-mono text-[#0b0b0b]">96%</span> HumanEval, <span class="font-mono text-[#0b0b0b]">150.3 tok/s</span> @ 8K.
               </p>
             </div>
-            <button 
-              type="button"
-              data-modal-open="brief"
-              class="inline-flex items-center justify-between text-xs font-mono font-medium text-[#0b0b0b] pt-3 border-t border-[#0b0b0b]/10 hover:opacity-70 cursor-pointer w-full text-left"
-            >
-              <span>Request Evaluation License</span> ↗
-            </button>
-          </div>
+            <div class="inline-flex items-center justify-between text-xs font-mono font-medium text-[#0b0b0b] pt-3 border-t border-[#0b0b0b]/10 w-full">
+              <span>View on Hugging Face</span> <span>↗</span>
+            </div>
+          </a>
 
-          <!-- Card 3 -->
-          <div class="bg-white border border-[#0b0b0b]/12 rounded-xl p-6 flex flex-col justify-between hover:border-[#0b0b0b]/30 transition-all shadow-sm">
+          <!-- Card 3: Gemma 4 12B-IT -->
+          <a
+            href="https://huggingface.co/Qtensor/gemma-4-12b-it-qtensor-GGUF"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-white border border-[#0b0b0b]/12 rounded-xl p-6 flex flex-col justify-between hover:border-[#0b0b0b]/40 transition-all shadow-sm group"
+          >
             <div>
               <div class="flex items-center justify-between text-xs font-mono text-[#5b5a55] mb-3">
-                <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-semibold">GATED</span>
-                <span>5.71 GB (11.10 GB Peak)</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">PUBLIC · GGUF</span>
+                <span>4.30 / 4.60 GiB</span>
               </div>
-              <h3 class="font-sans font-bold text-lg text-[#0b0b0b] mb-1">gemma-2-9b-it-qtensor</h3>
+              <h3 class="font-sans font-bold text-base text-[#0b0b0b] mb-2 group-hover:underline">gemma-4-12b-it-qtensor-GGUF</h3>
               <p class="text-xs text-[#5b5a55] leading-relaxed mb-4">
-                Closed-form analytical subspace decomposition. 72.06% MMLU 5-shot retention (95.82% vs. BF16) and 30.0% Pass@1 on LiveCodeBench v6 with 14.7 TPS on RTX 5080.
+                6–8 GB laptop tiers (<span class="font-mono text-[#0b0b0b]">:IQ3_XXS</span> &amp; <span class="font-mono text-[#0b0b0b]">:IQ3_S</span> + <span class="font-mono text-[#0b0b0b]">mmproj-Q8_0</span>): <span class="font-mono text-[#0b0b0b]">70–71%</span> SymPy MATH-500, <span class="font-mono text-[#0b0b0b]">96%</span> HumanEval, <span class="font-mono text-[#0b0b0b]">110–114 tok/s</span> @ 8K.
               </p>
             </div>
-            <button 
-              type="button"
-              data-modal-open="brief"
-              class="inline-flex items-center justify-between text-xs font-mono font-medium text-[#0b0b0b] pt-3 border-t border-[#0b0b0b]/10 hover:opacity-70 cursor-pointer w-full text-left"
-            >
-              <span>Request Evaluation License</span> ↗
-            </button>
-          </div>
+            <div class="inline-flex items-center justify-between text-xs font-mono font-medium text-[#0b0b0b] pt-3 border-t border-[#0b0b0b]/10 w-full">
+              <span>View on Hugging Face</span> <span>↗</span>
+            </div>
+          </a>
 
-          <!-- Card 4 -->
-          <div class="bg-white border border-[#0b0b0b]/12 rounded-xl p-6 flex flex-col justify-between hover:border-[#0b0b0b]/30 transition-all shadow-sm">
+          <!-- Card 4: Benchmark Dataset -->
+          <a
+            href="https://huggingface.co/datasets/Qtensor/gemma-4-edge-benchmarks"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-white border border-[#0b0b0b]/12 rounded-xl p-6 flex flex-col justify-between hover:border-[#0b0b0b]/40 transition-all shadow-sm group"
+          >
             <div>
               <div class="flex items-center justify-between text-xs font-mono text-[#5b5a55] mb-3">
-                <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-semibold">GATED</span>
-                <span>4.85 GB</span>
+                <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-900 font-semibold">PUBLIC · DATASET</span>
+                <span>243+ DLs</span>
               </div>
-              <h3 class="font-sans font-bold text-lg text-[#0b0b0b] mb-1">QTensor-Llama-3.1-8B</h3>
+              <h3 class="font-sans font-bold text-base text-[#0b0b0b] mb-2 group-hover:underline">gemma-4-edge-benchmarks</h3>
               <p class="text-xs text-[#5b5a55] leading-relaxed mb-4">
-                Enterprise edge compilation for autonomous and embedded systems. High-entropy channel calibration.
+                20 summary rows, 1,500 MATH-500 traces, 750 HumanEval traces, 75 4K CoT traces, and 8 verbatim audit receipts.
               </p>
             </div>
-            <button 
-              type="button"
-              data-modal-open="brief"
-              class="inline-flex items-center justify-between text-xs font-mono font-medium text-[#0b0b0b] pt-3 border-t border-[#0b0b0b]/10 hover:opacity-70 cursor-pointer w-full text-left"
-            >
-              <span>Request Evaluation License</span> ↗
-            </button>
-          </div>
+            <div class="inline-flex items-center justify-between text-xs font-mono font-medium text-[#0b0b0b] pt-3 border-t border-[#0b0b0b]/10 w-full">
+              <span>Inspect Dataset</span> <span>↗</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- 7. ENTERPRISE DEPLOYMENT SECTION (Supported by ZeroFold) -->
-    <section id="enterprise" class="py-24 sm:py-32 border-b border-[#0b0b0b]/10 bg-[#f5f2ea]">
+    <!-- 6. ENTERPRISE CONSULTING / CUSTOM COMPRESSION PILOT -->
+    <section id="consult" class="py-24 sm:py-32 border-b border-[#0b0b0b]/10 bg-[#faf8f2]">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-8 sm:p-12 lg:p-16 shadow-sm">
-          <div class="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-start">
-            
-            <!-- Left Column (col-span-5) -->
-            <div class="md:col-span-5">
+        <div class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-8 sm:p-12 lg:p-14 shadow-sm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
+            <!-- Left Column -->
+            <div class="lg:col-span-5">
               <p class="text-xs font-mono font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
                 <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b0b0b] underline underline-offset-4 decoration-[#0b0b0b]/30">ZeroFold</a> Engineering Practice
               </p>
               <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b] leading-tight">
-                Enterprise Integration & Custom Silicon Runtimes
+                Custom Compression Pilots for Proprietary Models
               </h2>
+              <p class="mt-5 text-base sm:text-lg text-[#5b5a55] leading-relaxed">
+                Built for engineering teams deploying proprietary or fine-tuned LLMs and VLMs onto strict VRAM, latency, laptop, or on-prem edge budgets who need auditable held-out receipts rather than black-box quant presets.
+              </p>
+
+              <div class="mt-8 space-y-3 text-sm text-[#5b5a55] border-t border-[#0b0b0b]/10 pt-6">
+                <div class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 mt-2 shrink-0"></span>
+                  <span>Hard binary GiB VRAM budgets (4 GB, 6 GB, 8 GB, 16 GB) verified on target silicon</span>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 mt-2 shrink-0"></span>
+                  <span>Zero-overlap calibration/eval splits + paired McNemar &amp; generation trace receipts</span>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 mt-2 shrink-0"></span>
+                  <span>Per-tensor <code class="font-mono text-xs bg-[#0b0b0b]/5 px-1 py-0.5 rounded text-[#0b0b0b]">.milp-allocation.txt</code> recipes for llama.cpp, Ollama, and on-prem runtimes</span>
+                </div>
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-[#0b0b0b]/10 text-xs font-mono text-[#5b5a55] space-y-2">
+                <div>Direct Email: <a href="mailto:consult@qtensor.com.au" class="text-[#0b0b0b] underline hover:opacity-75">consult@qtensor.com.au</a></div>
+                <div>Founder LinkedIn: <a href="https://www.linkedin.com/in/trent-i-parsons/" target="_blank" rel="noopener noreferrer" class="text-[#0b0b0b] underline hover:opacity-75">linkedin.com/in/trent-i-parsons/ ↗</a></div>
+              </div>
             </div>
 
-            <!-- Right Column (col-span-7) -->
-            <div class="md:col-span-7">
-              <p class="text-lg sm:text-xl text-[#5b5a55] font-normal leading-relaxed">
-                QTensor's core compiler is supported by <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="text-[#0b0b0b] underline underline-offset-4 hover:opacity-80 transition-opacity">ZeroFold</a>'s engineering practice. We deliver custom kernel optimization, edge hardware integration, and sovereign production pipelines for enterprise, defense, robotics, and embedded systems.
-              </p>
-              <div class="mt-8 flex flex-wrap items-center gap-4">
-                <button 
-                  type="button"
-                  data-modal-open="brief"
-                  class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-6 py-3 rounded-full text-sm font-medium hover:bg-black/85 transition-all shadow-sm cursor-pointer active:scale-95"
+            <!-- Right Column: Inline consult@qtensor.com.au Form -->
+            <div class="lg:col-span-7 bg-[#faf8f2] border border-[#0b0b0b]/12 rounded-2xl p-6 sm:p-8">
+              <p class="text-xs font-mono uppercase tracking-widest text-[#5b5a55] mb-1">Book a Custom Compression Pilot</p>
+              <h3 class="text-2xl font-normal tracking-tight text-[#0b0b0b] mb-6">Send Target Model &amp; VRAM Envelope</h3>
+
+              <form id="consult-form" action="https://formsubmit.co/ajax/consult@qtensor.com.au" method="POST" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="consult-email" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Work Email *</label>
+                    <input
+                      id="consult-email"
+                      name="Work Email"
+                      type="email"
+                      required
+                      placeholder="engineer@company.com"
+                      class="w-full px-4 py-2.5 bg-white border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                    />
+                  </div>
+                  <div>
+                    <label for="consult-org" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Organisation *</label>
+                    <input
+                      id="consult-org"
+                      name="Organisation"
+                      type="text"
+                      required
+                      placeholder="Engineering / AI / Hardware Team"
+                      class="w-full px-4 py-2.5 bg-white border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="consult-hw" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Target Hardware &amp; VRAM Budget</label>
+                  <input
+                    id="consult-hw"
+                    name="Target Hardware"
+                    type="text"
+                    placeholder="e.g. 6 GB laptop GPU, 8 GB Windows GPU, RTX 5080 (16 GB), on-prem edge"
+                    class="w-full px-4 py-2.5 bg-white border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                  />
+                </div>
+
+                <div>
+                  <label for="consult-notes" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Model &amp; Evaluation Requirements</label>
+                  <textarea
+                    id="consult-notes"
+                    name="Project Notes"
+                    rows="3"
+                    placeholder="Base/fine-tuned model family, context window, vision/tool requirements, accuracy or latency gates..."
+                    class="w-full px-4 py-2.5 bg-white border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  id="btn-submit-consult"
+                  class="w-full mt-2 inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] py-3.5 rounded-lg text-sm font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
                 >
-                  <span>Request Evaluation License</span>
+                  <span>Book a Custom Compression Pilot</span>
                   <span aria-hidden="true">↗</span>
                 </button>
-                <a 
-                  href="#simulator"
-                  class="inline-flex items-center gap-1.5 text-sm font-medium text-[#5b5a55] hover:text-[#0b0b0b] transition-colors"
-                >
-                  <span>View Live Telemetry ↓</span>
-                </a>
+
+                <p class="text-xs text-[#5b5a55] font-mono leading-relaxed">
+                  Routed directly to <a href="mailto:consult@qtensor.com.au" class="underline text-[#0b0b0b] hover:opacity-80">consult@qtensor.com.au</a>.
+                </p>
+              </form>
+
+              <div id="consult-confirmation" class="hidden text-center py-8">
+                <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-[#0b0b0b] text-[#f5f2ea] flex items-center justify-center font-mono text-xl">
+                  ✓
+                </div>
+                <h4 class="text-xl font-medium text-[#0b0b0b] mb-2">Pilot Request Received</h4>
+                <p class="text-xs text-[#5b5a55] leading-relaxed mb-6 max-w-md mx-auto">
+                  Your compression pilot inquiry has been submitted to consult@qtensor.com.au. We will follow up regarding your target model, VRAM ceiling, and held-out benchmark gates.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                  <button
+                    type="button"
+                    id="btn-copy-consult-info"
+                    class="inline-flex items-center justify-center gap-2 border border-[#0b0b0b]/20 text-[#0b0b0b] px-5 py-2.5 rounded-lg text-xs font-mono hover:bg-[#0b0b0b]/5 transition-all cursor-pointer"
+                  >
+                    <span>Copy Request Summary</span>
+                  </button>
+                  <button
+                    type="button"
+                    id="btn-reset-consult"
+                    class="inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-5 py-2.5 rounded-lg text-xs font-medium hover:bg-black/85 transition-all cursor-pointer"
+                  >
+                    Send Another Inquiry
+                  </button>
+                </div>
               </div>
             </div>
 
@@ -1009,45 +832,43 @@
       </div>
     </section>
 
-    <!-- 8. BOTTOM CTA PANEL -->
-    <section class="py-24 sm:py-32 bg-[#0b0b0b] text-[#f5f2ea]">
+    <!-- 7. BOTTOM CTA PANEL -->
+    <section class="py-24 sm:py-28 bg-[#0b0b0b] text-[#f5f2ea]">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div class="max-w-3xl">
-          <p class="text-xs sm:text-sm font-medium tracking-widest uppercase text-[#8e8d88] mb-4">
-            Deterministic Acceleration
+          <p class="text-xs sm:text-sm font-mono font-medium tracking-widest uppercase text-[#8e8d88] mb-4">
+            Verified Edge PTQ · Apache 2.0 Artifacts
           </p>
           <h2 class="text-4xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-[#f5f2ea] leading-tight">
-            Ready to deploy sub-3GB intelligence to the edge?
+            Ready to fit your model inside a fixed VRAM budget?
           </h2>
-          <p class="mt-6 text-xl text-[#8e8d88] leading-relaxed">
-            Request our comprehensive technical brief or schedule an engineering consultation with our team in Melbourne.
+          <p class="mt-6 text-lg sm:text-xl text-[#8e8d88] leading-relaxed">
+            Test our public Qwen3.5-9B and Gemma 4 GGUFs directly from Hugging Face, or scope a custom Fisher-MILP compression run for your weights in Melbourne.
           </p>
           <div class="mt-10 flex flex-wrap items-center gap-4">
-            <button 
-              type="button"
-              data-modal-open="brief"
-              class="inline-flex items-center gap-2 bg-[#f5f2ea] text-[#0b0b0b] px-7 py-3.5 rounded-full text-base font-medium hover:bg-white transition-all cursor-pointer shadow-sm active:scale-95"
+            <a
+              href="https://huggingface.co/Qtensor"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 bg-[#f5f2ea] text-[#0b0b0b] px-7 py-3.5 rounded-full text-base font-medium hover:bg-white transition-all shadow-sm active:scale-95"
             >
-              <span>Request Evaluation License</span>
+              <span>Explore Models on Hugging Face</span>
               <span aria-hidden="true">↗</span>
-            </button>
-            <a 
-              href="#simulator"
+            </a>
+            <a
+              href="#consult"
               class="inline-flex items-center gap-2 border border-[#f5f2ea]/40 text-[#f5f2ea] px-7 py-3.5 rounded-full text-base font-medium hover:bg-[#f5f2ea] hover:text-[#0b0b0b] transition-all"
             >
-              <span>View Live Telemetry ↓</span>
+              <span>Book a Custom Compression Pilot ↓</span>
             </a>
           </div>
-          <p class="mt-4 text-xs font-mono text-[#8e8d88]">
-            * Evaluation weights and proprietary Triton kernel sources are released under Enterprise MNDA.
-          </p>
         </div>
       </div>
     </section>
   </main>
 
   <!-- FOOTER -->
-  <footer class="bg-[#f5f2ea] py-16 sm:py-24 border-t border-[#0b0b0b]/10 text-sm text-[#5b5a55]">
+  <footer class="bg-[#f5f2ea] py-16 sm:py-20 border-t border-[#0b0b0b]/10 text-sm text-[#5b5a55]">
     <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-8 pb-12 border-b border-[#0b0b0b]/10">
         <div>
@@ -1055,35 +876,32 @@
             QTensor
           </a>
           <p class="mt-2 text-sm text-[#5b5a55]">
-            Deterministic Edge Intelligence Engine.
+            Role-Constrained Fisher-MILP Model Compression.
           </p>
         </div>
-        <div class="flex flex-wrap gap-8 text-sm">
-          <a href="#baseline" class="hover:text-[#0b0b0b] transition-colors">Baseline</a>
-          <a href="#benchmarks" class="hover:text-[#0b0b0b] transition-colors">Benchmarks</a>
-          <a href="#engine" class="hover:text-[#0b0b0b] transition-colors">The Engine</a>
-          <a href="#simulator" class="hover:text-[#0b0b0b] transition-colors">Simulator</a>
-          <a href="#models" class="hover:text-[#0b0b0b] transition-colors">Models</a>
+        <div class="flex flex-wrap gap-7 text-sm">
+          <a href="#releases" class="hover:text-[#0b0b0b] transition-colors">Releases</a>
+          <a href="#try-it" class="hover:text-[#0b0b0b] transition-colors">Try It</a>
+          <a href="#how-it-works" class="hover:text-[#0b0b0b] transition-colors">How It Works</a>
+          <a href="#models" class="hover:text-[#0b0b0b] transition-colors">Repositories</a>
+          <a href="#consult" class="hover:text-[#0b0b0b] transition-colors">Consulting</a>
           <a href="/contact" class="hover:text-[#0b0b0b] transition-colors">Contact</a>
-          <a href="https://huggingface.co/trentzap" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b0b0b] transition-colors">Hugging Face ↗</a>
+          <a href="https://huggingface.co/Qtensor" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b0b0b] transition-colors">Hugging Face ↗</a>
           <a href="https://www.linkedin.com/in/trent-i-parsons/" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b0b0b] transition-colors">LinkedIn ↗</a>
-          <button type="button" data-modal-open="brief" class="hover:text-[#0b0b0b] transition-colors cursor-pointer">
-            Request Evaluation License ↗
-          </button>
         </div>
       </div>
 
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-        <p>© 2026 QTensor Pty Ltd. QTensor Edge is a proprietary compiler technology developed by <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#0b0b0b] transition-colors">ZeroFold</a>, a Melbourne-based software engineering firm.</p>
-        <p>Patent Pending · All Rights Reserved</p>
+        <p>© 2026 QTensor Pty Ltd. Developed by <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#0b0b0b] transition-colors">ZeroFold</a>, a Melbourne-based software engineering firm.</p>
+        <p><a href="mailto:consult@qtensor.com.au" class="underline hover:text-[#0b0b0b] transition-colors">consult@qtensor.com.au</a> · All Rights Reserved</p>
       </div>
     </div>
   </footer>
 
-  <!-- MINIMALIST MODAL: TECHNICAL BRIEF ACCESS & EVALUATION LICENSE -->
+  <!-- MODAL: CUSTOM COMPRESSION PILOT -->
   <div id="brief-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm hidden modal-backdrop">
     <div class="bg-white rounded-2xl max-w-lg w-full p-8 border border-[#0b0b0b]/15 shadow-2xl relative modal-panel">
-      <button 
+      <button
         type="button"
         data-modal-close="brief"
         class="absolute top-6 right-6 text-sm font-mono text-[#5b5a55] hover:text-[#0b0b0b] transition-colors cursor-pointer"
@@ -1091,48 +909,48 @@
         [CLOSE ✕]
       </button>
 
-      <p class="text-xs font-mono uppercase tracking-widest text-[#5b5a55] mb-2">Technical Brief Access</p>
-      <h3 class="text-2xl font-normal tracking-tight text-[#0b0b0b] mb-4">Request Evaluation License</h3>
+      <p class="text-xs font-mono uppercase tracking-widest text-[#5b5a55] mb-2">Custom Compression Pilot</p>
+      <h3 class="text-2xl font-normal tracking-tight text-[#0b0b0b] mb-3">Book a Custom Compression Pilot</h3>
       <p class="text-sm text-[#5b5a55] mb-6 leading-relaxed">
-        Access the complete QTensor v2.0 evaluation license, technical specifications, and gated model weights.
+        Share your target model family, hard VRAM ceiling, and evaluation requirements to scope a Role-Constrained Fisher-MILP engagement.
       </p>
 
       <form id="brief-form" action="https://formsubmit.co/ajax/consult@qtensor.com.au" method="POST" class="space-y-4">
         <div>
-          <label class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Work Email *</label>
-          <input 
+          <label for="brief-email" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Work Email *</label>
+          <input
             id="brief-email"
             name="Work Email"
-            type="email" 
-            required 
-            placeholder="engineer@enterprise.com" 
+            type="email"
+            required
+            placeholder="engineer@enterprise.com"
             class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
           />
         </div>
         <div>
-          <label class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Organisation *</label>
-          <input 
+          <label for="brief-org" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Organisation *</label>
+          <input
             id="brief-org"
             name="Organisation"
-            type="text" 
-            required 
-            placeholder="Automotive / Robotics / Hardware Co." 
+            type="text"
+            required
+            placeholder="Engineering / AI / Hardware Co."
             class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
           />
         </div>
         <div>
-          <label class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Target Hardware</label>
-          <input 
+          <label for="brief-hw" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Target Hardware</label>
+          <input
             id="brief-hw"
             name="Target Hardware"
-            type="text" 
-            placeholder="e.g. NVIDIA RTX 5080 (16GB), Jetson Orin Nano, Apple M-Series" 
+            type="text"
+            placeholder="e.g. 6 GB Laptop GPU, RTX 5080 (16 GB), On-Prem Edge"
             class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
           />
         </div>
 
-        <button 
-          type="submit" 
+        <button
+          type="submit"
           id="btn-submit-request"
           class="w-full mt-2 inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] py-3 rounded-lg text-sm font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
         >
@@ -1141,7 +959,7 @@
         </button>
 
         <p class="mt-3 text-xs text-[#5b5a55] font-mono leading-relaxed">
-          Your request is routed directly to <a href="mailto:consult@qtensor.com.au" class="underline text-[#0b0b0b] hover:opacity-80">consult@qtensor.com.au</a>. For urgent enterprise or defense queries, connect directly on <a href="https://www.linkedin.com/in/trent-i-parsons/" target="_blank" rel="noopener noreferrer" class="underline text-[#0b0b0b] hover:opacity-80">LinkedIn ↗</a>.
+          Your request is routed directly to <a href="mailto:consult@qtensor.com.au" class="underline text-[#0b0b0b] hover:opacity-80">consult@qtensor.com.au</a>. For direct inquiries, connect on <a href="https://www.linkedin.com/in/trent-i-parsons/" target="_blank" rel="noopener noreferrer" class="underline text-[#0b0b0b] hover:opacity-80">LinkedIn ↗</a>.
         </p>
       </form>
 
@@ -1151,18 +969,17 @@
         </div>
         <h4 class="text-xl font-medium text-[#0b0b0b] mb-1">Request Received</h4>
         <p class="text-xs text-[#5b5a55] leading-relaxed mb-6">
-          Your evaluation license request has been securely submitted to consult@qtensor.com.au. An engineering representative will review your target hardware specifications and contact you shortly.
+          Your pilot request has been submitted to consult@qtensor.com.au. An engineering representative will follow up shortly.
         </p>
-
         <div class="space-y-3">
-          <button 
+          <button
             type="button"
             id="btn-copy-brief-info"
             class="w-full inline-flex items-center justify-center gap-2 border border-[#0b0b0b]/20 text-[#0b0b0b] py-2.5 rounded-lg text-xs font-mono hover:bg-[#0b0b0b]/5 transition-all cursor-pointer"
           >
             <span>Copy Request Summary to Clipboard</span>
           </button>
-          <button 
+          <button
             type="button"
             data-modal-close="brief"
             class="w-full inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] py-2.5 rounded-lg text-xs font-medium hover:bg-black/85 transition-all cursor-pointer"
@@ -1174,480 +991,213 @@
     </div>
   </div>
 
-  <!-- INTERACTIVE SIMULATOR & MODAL CONTROLLER SCRIPT -->
+  <!-- INTERACTIVE COPY-TO-CLIPBOARD, FORM & MODAL SCRIPTS -->
   <script is:inline>
-    // ----------------------------------------------------
-    // 1. DATA MODELS & PRESETS
-    // ----------------------------------------------------
-    const modelProfiles = {
-      llama3b: {
-        name: "Llama 3.2 3B QTensor v2",
-        footprint: "2.98 GiB (v1) / 5.60 GiB (v2)",
-        tps: "84 TPS",
-        cosineSim: "0.8008",
-        techNote: "Protected Semantic Corridor Compilation",
-        vramText: "VRAM: 2,981 MB (Fits in 4GB Edge Node)",
-        snippets: {
-          search: {
-            prompt: "def binary_search(arr: list[int], target: int) -> int:",
-            code: `def binary_search(arr: list[int], target: int) -> int:
-    """
-    Compiled via QTensor Edge Engine (Zero-Shot Deterministic Pass)
-    Verified Silicon Execution | 0.0% Repetition Loops
-    """
-    left, right = 0, len(arr) - 1
-    while left <= right:
-        mid = (left + right) // 2
-        val = arr[mid]
-        if val == target:
-            return mid
-        elif val < target:
-            left = mid + 1
-        else:
-            right = mid - 1
-    return -1`
-          },
-          attention: {
-            prompt: "def fused_attention(q: Tensor, k: Tensor, v: Tensor) -> Tensor:",
-            code: `def fused_swiglu_attention(q: Tensor, k: Tensor, v: Tensor) -> Tensor:
-    """
-    QTensor Edge Engine Attention Kernel
-    Deterministic Fixed-Point Execution
-    """
-    # Native attention preservation across all layers
-    scores = fixed_point_matmul(q, k.transpose(-2, -1), scale=0.125)
-    weights = softmax_fixed_point(scores, dim=-1)
-    return fixed_point_matmul(weights, v)`
-          },
-          fixedpoint: {
-            prompt: "def fixed_point_dot(a: IntTensor, b: IntTensor) -> IntTensor:",
-            code: `def fixed_point_dot(a: IntTensor, b: IntTensor) -> IntTensor:
-    """
-    Fixed-Point Runtime Pipeline
-    Eliminates non-linear SwiGLU underflow drift.
-    """
-    acc = int160(0)
-    for i in range(len(a)):
-        prod = int160(a[i]) * int160(b[i])
-        acc += (prod >> 130)
-    return acc`
-          }
-        }
-      },
-      qwen7b: {
-        name: "Qwen 2.5 Coder 7B QTensor",
-        footprint: "3.02 GB (Tier 1)",
-        tps: "72 TPS",
-        cosineSim: "0.7842",
-        techNote: "Tier 1 Analytical Corridor Compilation · HumanEval 54.88% Pass@1",
-        vramText: "VRAM: 3,024 MB (Success - Fits in 4GB Edge Silicon)",
-        snippets: {
-          search: {
-            prompt: "def binary_search(arr: list[int], target: int) -> int:",
-            code: `def binary_search(arr: list[int], target: int) -> int:
-    """
-    Compiled via QTensor Tier 1 Engine (Qwen 2.5 Coder 7B)
-    Deterministic closed-form execution on 4GB edge hardware.
-    Pass@1: 54.88% on HumanEval+ Sandbox.
-    """
-    left, right = 0, len(arr) - 1
-    while left <= right:
-        mid = (left + right) // 2
-        val = arr[mid]
-        if val == target:
-            return mid
-        elif val < target:
-            left = mid + 1
-        else:
-            right = mid - 1
-    return -1`
-          },
-          attention: {
-            prompt: "def fused_attention(q: Tensor, k: Tensor, v: Tensor) -> Tensor:",
-            code: `def fused_attention_qwen(q: Tensor, k: Tensor, v: Tensor) -> Tensor:
-    """
-    QTensor Tier 1 L1-Bypass Attention Kernel
-    Streams projections directly through shared registers.
-    """
-    scores = fixed_point_matmul(q, k.transpose(-2, -1), scale=0.078)
-    weights = softmax_fixed_point(scores, dim=-1)
-    return fixed_point_matmul(weights, v)`
-          },
-          fixedpoint: {
-            prompt: "def fixed_point_dot(a: IntTensor, b: IntTensor) -> IntTensor:",
-            code: `def fixed_point_dot_qwen(a: IntTensor, b: IntTensor) -> IntTensor:
-    """
-    Fixed-Point Accumulation Pipeline on RTX / Jetson Orin
-    """
-    acc = int160(0)
-    for i in range(len(a)):
-        acc += (int160(a[i]) * int160(b[i])) >> 130
-    return acc`
-          }
-        }
-      },
-      gemma4: {
-        name: "Gemma 4 E4B-IT QTensor",
-        footprint: "15.15 GB Peak (Sub-16GB Fit)",
-        tps: "14.2 TPS",
-        cosineSim: "0.8114",
-        techNote: "Analytical Subspace Bridge Compilation",
-        vramText: "VRAM: 15.15 GB (Fits within 15.92 GB RTX 5080)",
-        snippets: {
-          search: {
-            prompt: "def binary_search(arr: list[int], target: int) -> int:",
-            code: `import sys
-
-def solve():
-    """
-    Compiled via QTensor Edge Engine (Zero-Shot Deterministic Pass)
-    LiveCodeBench v6 Verified | 81.1% AST Correctness | 0% Loop Collapse
-    """
-    lines = sys.stdin.read().split()
-    if not lines:
-        return
-    n, q = map(int, lines[:2])
-    arr = list(map(int, lines[2:2+n]))
-    queries = list(map(int, lines[2+n:2+n+q]))
-    
-    for target in queries:
-        lo, hi = 0, n - 1
-        found = -1
-        while lo <= hi:
-            mid = (lo + hi) // 2
-            if arr[mid] == target:
-                found = mid
-                break
-            elif arr[mid] < target:
-                lo = mid + 1
-            else:
-                hi = mid - 1
-        print(found)
-
-if __name__ == '__main__':
-    solve()`
-          },
-          attention: {
-            prompt: "def fused_attention(q: Tensor, k: Tensor, v: Tensor) -> Tensor:",
-            code: `def fused_gemma_sliding_window_attention(q: Tensor, k: Tensor, v: Tensor) -> Tensor:
-    """
-    Gemma 4 Sliding-Window Attention Kernel with Pristine Semantic Buffers
-    Preserves critical semantic embedding spaces and logit projection boundaries.
-    """
-    window_size = 1024
-    scores = fixed_point_sliding_window(q, k, window_size=window_size)
-    return fixed_point_matmul(softmax_fixed_point(scores), v)`
-          },
-          fixedpoint: {
-            prompt: "def fixed_point_dot(a: IntTensor, b: IntTensor) -> IntTensor:",
-            code: `def fixed_point_subspace_bridge_dot(a: IntTensor, b: IntTensor) -> IntTensor:
-    """
-    Analytical residual bridge compensation dynamically normalized on silicon.
-    """
-    acc = int160(0)
-    for i in range(len(a)):
-        acc += (int160(a[i]) * int160(b[i])) >> 130
-    return acc`
-          }
-        }
+    function copyTextSafe(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text);
       }
-    };
+      return new Promise((resolve, reject) => {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          resolve();
+        } catch (err) {
+          reject(err);
+        }
+      });
+    }
 
-    let currentModelKey = 'llama3b';
-    let currentTaskKey = 'search';
-
-    const hardwareProfiles = {
-      node4gb: {
-        label: "Industrial Edge Node (4GB)",
-        vramText: "Allocated: 2.98 GB (Fits in 4GB Edge Silicon)",
-        tps: "84 TPS"
-      },
-      m2_8gb: {
-        label: "Apple M2 Unified Memory (8GB)",
-        vramText: "Allocated: 2.98 GB (Fits in 8GB RAM, 37% load)",
-        tps: "84 TPS"
-      },
-      jetson_8gb: {
-        label: "NVIDIA Jetson Orin Nano (8GB)",
-        vramText: "Allocated: 3.02 GB (Zero swap, fits in 8GB unified)",
-        tps: "68 TPS"
-      },
-      rtx5080: {
-        label: "NVIDIA RTX 5080 (16GB)",
-        vramText: "Allocated: 15.15 GB Peak (Fits within 15.92 GB VRAM)",
-        tps: "14.2 TPS"
-      }
-    };
-
-    // ----------------------------------------------------
-    // 2. SIMULATOR CONTROLLER
-    // ----------------------------------------------------
-    const btnRun = document.getElementById('btn-run-compile');
-    const statusText = document.getElementById('simulator-status');
-    const pulse = document.getElementById('compiling-pulse');
-    const codeOutput = document.getElementById('code-output');
-
-    const targetSelect = document.getElementById('hardware-target');
-    const targetSummary = document.getElementById('target-summary');
-    const activeModelSummary = document.getElementById('active-model-summary');
-    const telBadge = document.getElementById('telemetry-badge');
-    const line1 = document.getElementById('telemetry-line-1');
-    const line2 = document.getElementById('telemetry-line-2');
-    const line3 = document.getElementById('telemetry-line-3');
-    const streamCursor = document.getElementById('stream-cursor');
-
-    // Model Tab switcher
-    document.querySelectorAll('.model-tab-btn').forEach(btn => {
+    // 1. One-Line Try-It copy buttons
+    document.querySelectorAll('.copy-cmd-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const mKey = btn.getAttribute('data-model');
-        if (!modelProfiles[mKey]) return;
-        currentModelKey = mKey;
-
-        document.querySelectorAll('.model-tab-btn').forEach(b => {
-          b.classList.remove('bg-[#0b0b0b]', 'text-[#f5f2ea]', 'border-[#0b0b0b]/20');
-          b.classList.add('bg-white', 'text-[#5b5a55]', 'border-[#0b0b0b]/15');
+        const targetId = btn.getAttribute('data-copy-target');
+        const codeEl = targetId ? document.getElementById(targetId) : null;
+        if (!codeEl) return;
+        const text = (codeEl.textContent || '').trim();
+        copyTextSafe(text).then(() => {
+          btn.textContent = 'Copied!';
+          setTimeout(() => {
+            btn.textContent = 'Copy';
+          }, 1600);
         });
-        btn.classList.add('bg-[#0b0b0b]', 'text-[#f5f2ea]', 'border-[#0b0b0b]/20');
-        btn.classList.remove('bg-white', 'text-[#5b5a55]', 'border-[#0b0b0b]/15');
-
-        const prof = modelProfiles[mKey];
-        activeModelSummary.textContent = `Model: ${prof.name} | ${prof.footprint}`;
-        
-        // Auto-adjust target hardware dropdown
-        if (mKey === 'gemma4') {
-          targetSelect.value = 'rtx5080';
-        } else if (mKey === 'qwen7b') {
-          targetSelect.value = 'node4gb';
-        }
-
-        updateSimulatorView();
       });
     });
 
-    // Preset button switcher
-    document.querySelectorAll('.preset-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        currentTaskKey = btn.getAttribute('data-preset');
-        document.querySelectorAll('.preset-btn').forEach(b => {
-          b.classList.remove('bg-[#f5f2ea]', 'text-[#0b0b0b]', 'border-[#0b0b0b]/20');
-          b.classList.add('bg-white', 'text-[#5b5a55]', 'border-[#0b0b0b]/15');
-        });
-        btn.classList.add('bg-[#f5f2ea]', 'text-[#0b0b0b]', 'border-[#0b0b0b]/20');
-        btn.classList.remove('bg-white', 'text-[#5b5a55]', 'border-[#0b0b0b]/15');
+    // 2. Shared FormSubmit AJAX handler (inline #consult-form & modal #brief-form)
+    function bindPilotForm(cfg) {
+      const form = document.getElementById(cfg.formId);
+      const conf = document.getElementById(cfg.confId);
+      const submitBtn = document.getElementById(cfg.submitBtnId);
+      const copyBtn = document.getElementById(cfg.copyBtnId);
+      if (!form || !conf) return;
 
-        updateSimulatorView();
-        triggerCompile();
-      });
-    });
+      let lastSummary = '';
 
-    function updateSimulatorView() {
-      const model = modelProfiles[currentModelKey];
-      const snippet = model.snippets[currentTaskKey] || model.snippets.search;
-      document.getElementById('prompt-input').value = snippet.prompt;
-    }
-
-    targetSelect.addEventListener('change', () => {
-      const hw = hardwareProfiles[targetSelect.value] || hardwareProfiles.node4gb;
-      const model = modelProfiles[currentModelKey];
-      targetSummary.textContent = `Target: ${hw.label} · ${hw.tps} Verified`;
-      line2.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-[#34d399]"></span> ${hw.vramText}`;
-    });
-
-    let streamInterval = null;
-
-    function streamCodeOutput(fullText) {
-      if (streamInterval) clearInterval(streamInterval);
-      codeOutput.textContent = "";
-      streamCursor.classList.remove('opacity-0');
-      
-      let index = 0;
-      const chunkSize = 20;
-      streamInterval = setInterval(() => {
-        index += chunkSize;
-        if (index >= fullText.length) {
-          codeOutput.textContent = fullText;
-          clearInterval(streamInterval);
-          streamCursor.classList.add('opacity-0');
-          btnRun.disabled = false;
-          statusText.textContent = "Execution complete · Verified deterministic exit";
-          pulse.classList.add('opacity-0');
-        } else {
-          codeOutput.textContent = fullText.slice(0, index);
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const originalHtml = submitBtn ? submitBtn.innerHTML : '';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = '<span>Submitting...</span>';
         }
-      }, 35);
+
+        const email = document.getElementById(cfg.emailId)?.value || '';
+        const org = document.getElementById(cfg.orgId)?.value || '';
+        const hw = document.getElementById(cfg.hwId)?.value || 'Not specified';
+        const notes = cfg.notesId ? (document.getElementById(cfg.notesId)?.value || '') : '';
+
+        lastSummary = [
+          'QTensor Custom Compression Pilot Request',
+          `Email: ${email}`,
+          `Organisation: ${org}`,
+          `Target Hardware: ${hw}`,
+          notes ? `Notes: ${notes}` : '',
+          `Timestamp: ${new Date().toISOString()}`
+        ].filter(Boolean).join('\n');
+
+        const payload = {
+          'Work Email': email,
+          'Organisation': org,
+          'Target Hardware': hw,
+          ...(notes ? { 'Project Notes': notes } : {}),
+          email: email,
+          organisation: org,
+          targetHardware: hw,
+          _replyto: email,
+          _subject: `QTensor Custom Compression Pilot - ${org}`
+        };
+
+        try {
+          const endpoint = form.getAttribute('action') || 'https://formsubmit.co/ajax/consult@qtensor.com.au';
+          const response = await fetch(endpoint, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify(payload)
+          });
+
+          if (response.status === 200) {
+            form.classList.add('hidden');
+            conf.classList.remove('hidden');
+          } else {
+            console.error('Submission failed with status:', response.status);
+            alert('Submission failed with status ' + response.status + '. Please try again or email consult@qtensor.com.au directly.');
+          }
+        } catch (err) {
+          console.error('Submission error:', err);
+          alert('Network error submitting request. Please try again or email consult@qtensor.com.au directly.');
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalHtml;
+          }
+        }
+      });
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          copyTextSafe(lastSummary).then(() => {
+            copyBtn.innerHTML = '<span>Copied to Clipboard!</span>';
+            setTimeout(() => {
+              copyBtn.innerHTML = '<span>' + cfg.copyIdleLabel + '</span>';
+            }, 1800);
+          });
+        });
+      }
+
+      return { form, conf };
     }
 
-    function triggerCompile() {
-      const model = modelProfiles[currentModelKey];
-      const hw = hardwareProfiles[targetSelect.value] || hardwareProfiles.node4gb;
-      const snippet = model.snippets[currentTaskKey] || model.snippets.search;
+    const consultHandles = bindPilotForm({
+      formId: 'consult-form',
+      confId: 'consult-confirmation',
+      submitBtnId: 'btn-submit-consult',
+      copyBtnId: 'btn-copy-consult-info',
+      copyIdleLabel: 'Copy Request Summary',
+      emailId: 'consult-email',
+      orgId: 'consult-org',
+      hwId: 'consult-hw',
+      notesId: 'consult-notes'
+    });
 
-      targetSummary.textContent = `Target: ${hw.label} · ${hw.tps} Verified`;
-      statusText.textContent = `Executing deterministic ${model.name} compilation...`;
-      pulse.classList.remove('opacity-0');
-      btnRun.disabled = true;
-
-      // Telemetry sequence
-      line1.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-[#34d399] animate-pulse"></span> Compiling ${model.name}...`;
-      line2.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-neutral-600"></span> ${hw.vramText}`;
-      line3.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-neutral-600"></span> Measuring Cosine Similarity (Layer 24)...`;
-
-      setTimeout(() => {
-        line1.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-[#34d399]"></span> ${model.name} Compiled in 11.4s`;
-        line2.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-[#34d399]"></span> ${hw.vramText}`;
-      }, 180);
-
-      setTimeout(() => {
-        line3.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-[#34d399]"></span> Exit Cosine Sim: ${model.cosineSim} · 0% Repetition Loops`;
-        statusText.textContent = `Streaming tokens @ ${hw.tps}`;
-        streamCodeOutput(snippet.code);
-      }, 400);
+    const resetConsultBtn = document.getElementById('btn-reset-consult');
+    if (resetConsultBtn && consultHandles) {
+      resetConsultBtn.addEventListener('click', () => {
+        consultHandles.form.reset();
+        consultHandles.conf.classList.add('hidden');
+        consultHandles.form.classList.remove('hidden');
+      });
     }
 
-    btnRun.addEventListener('click', () => {
-      triggerCompile();
+    bindPilotForm({
+      formId: 'brief-form',
+      confId: 'brief-confirmation',
+      submitBtnId: 'btn-submit-request',
+      copyBtnId: 'btn-copy-brief-info',
+      copyIdleLabel: 'Copy Request Summary to Clipboard',
+      emailId: 'brief-email',
+      orgId: 'brief-org',
+      hwId: 'brief-hw',
+      notesId: null
     });
 
-    // Copy code button
-    document.getElementById('btn-copy-code').addEventListener('click', () => {
-      const text = codeOutput.textContent;
-      navigator.clipboard.writeText(text);
-      const btn = document.getElementById('btn-copy-code');
-      btn.textContent = "Copied!";
-      setTimeout(() => {
-        btn.textContent = "Copy Code";
-      }, 1500);
-    });
-
-    // ----------------------------------------------------
-    // 3. ROBUST CALL-TO-ACTION & MODAL CONTROLLER
-    // ----------------------------------------------------
+    // 3. Optional modal compatibility controller
     const modal = document.getElementById('brief-modal');
     const briefForm = document.getElementById('brief-form');
     const briefConf = document.getElementById('brief-confirmation');
-    const btnDirectMailto = document.getElementById('btn-direct-mailto');
-    const btnCopyBriefInfo = document.getElementById('btn-copy-brief-info');
 
     function openModal() {
+      if (!modal) return;
       modal.classList.remove('hidden');
       modal.classList.add('flex');
       document.body.style.overflow = 'hidden';
     }
 
     function closeModal() {
+      if (!modal) return;
       modal.classList.add('hidden');
       modal.classList.remove('flex');
       document.body.style.overflow = '';
       setTimeout(() => {
-        briefForm.classList.remove('hidden');
-        briefConf.classList.add('hidden');
+        if (briefForm) briefForm.classList.remove('hidden');
+        if (briefConf) briefConf.classList.add('hidden');
       }, 300);
     }
 
-    // Attach to all buttons with data-modal-open="brief"
-    document.querySelectorAll('[data-modal-open="brief"]').forEach(btn => {
+    document.querySelectorAll('[data-modal-open="brief"]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.preventDefault();
         openModal();
       });
     });
 
-    // Attach to all close buttons
-    document.querySelectorAll('[data-modal-close="brief"]').forEach(btn => {
+    document.querySelectorAll('[data-modal-close="brief"]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.preventDefault();
         closeModal();
       });
     });
 
-    // Click outside backdrop to close
-    modal.addEventListener('click', (e) => {
-      if (e.target === modal) {
-        closeModal();
-      }
-    });
+    if (modal) {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+    }
 
-    // Escape key closes modal
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+      if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) {
         closeModal();
       }
-    });
-
-    let lastSubmissionSummary = "";
-
-    // Form submission handler
-    briefForm.addEventListener('submit', async (e) => {
-      e.preventDefault();
-
-      const submitBtn = document.getElementById('btn-submit-request') || briefForm.querySelector('button[type="submit"]');
-      const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.innerHTML = '<span>Submitting...</span>';
-      }
-
-      const email = document.getElementById('brief-email')?.value || '';
-      const org = document.getElementById('brief-org')?.value || '';
-      const hw = document.getElementById('brief-hw')?.value || 'NVIDIA RTX 5080 (16GB)';
-
-      lastSubmissionSummary = `QTensor Evaluation License Request:
-Email: ${email}
-Organisation: ${org}
-Target Hardware: ${hw}
-Timestamp: ${new Date().toISOString()}`;
-
-      const payload = {
-        "Work Email": email,
-        "Organisation": org,
-        "Target Hardware": hw,
-        email: email,
-        organisation: org,
-        targetHardware: hw,
-        _replyto: email,
-        _subject: `QTensor Evaluation License Request - ${org}`
-      };
-
-      try {
-        const endpoint = briefForm.getAttribute('action') || 'https://formsubmit.co/ajax/consult@qtensor.com.au';
-        const response = await fetch(endpoint, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: JSON.stringify(payload)
-        });
-
-        // Toggle UI to Request Received success state ONLY upon receiving a 200 OK response
-        if (response.status === 200) {
-          briefForm.classList.add('hidden');
-          briefConf.classList.remove('hidden');
-        } else {
-          console.error('Submission failed with status:', response.status);
-          alert('Submission failed with status ' + response.status + '. Please try again or email consult@qtensor.com.au directly.');
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = originalBtnHtml;
-          }
-        }
-      } catch (err) {
-        console.error('Submission error:', err);
-        alert('Network error submitting request. Please try again or email consult@qtensor.com.au directly.');
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = originalBtnHtml;
-        }
-      }
-    });
-
-    // Copy brief summary button
-    btnCopyBriefInfo.addEventListener('click', () => {
-      navigator.clipboard.writeText(lastSubmissionSummary);
-      btnCopyBriefInfo.innerHTML = "<span>Copied to Clipboard!</span>";
-      setTimeout(() => {
-        btnCopyBriefInfo.innerHTML = "<span>Copy Request Summary to Clipboard</span>";
-      }, 2000);
     });
   </script>
 </body>
