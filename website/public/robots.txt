@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /intake
+
+Sitemap: https://qtensor.com.au/sitemap.xml

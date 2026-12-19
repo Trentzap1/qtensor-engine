@@ -1,0 +1,372 @@
+---
+// QTensor · Post-Payment Sprint & Audit Intake
+// Configured with noindex, nofollow for Stripe redirect target.
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Sprint Intake // QTensor — Fixed-VRAM Compression</title>
+  <meta name="description" content="Post-checkout technical intake for QTensor Sponsored Public Quants, Quant & Loop Audits, and 48-Hour Private Compression Sprints." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#f5f2ea" />
+  <meta name="color-scheme" content="light" />
+  <style>
+    :root {
+      --paper: #f5f2ea;
+      --ink: #0b0b0b;
+      --muted: #5b5a55;
+    }
+    body {
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-[#f5f2ea] text-[#0b0b0b] antialiased selection:bg-[#0b0b0b] selection:text-[#f5f2ea]">
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 w-full bg-[#f5f2ea]/90 backdrop-blur-md border-b border-[#0b0b0b]/10">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-4 sm:gap-6">
+        <a href="/" class="text-2xl font-semibold tracking-tight text-[#0b0b0b] hover:opacity-80 transition-opacity">
+          QTensor
+        </a>
+        <a
+          href="https://zerofold.com.au/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#0b0b0b]/5 text-[#5b5a55] border border-[#0b0b0b]/10 hover:text-[#0b0b0b] hover:border-[#0b0b0b]/25 transition-all"
+        >
+          <span>A ZeroFold Technology</span>
+          <span aria-hidden="true" class="text-[10px]">↗</span>
+        </a>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-[#5b5a55]">
+        <a href="/#releases" class="hover:text-[#0b0b0b] transition-colors">Releases</a>
+        <a href="/#pricing" class="hover:text-[#0b0b0b] transition-colors">Pricing</a>
+        <a href="/contact" class="hover:text-[#0b0b0b] transition-colors">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="py-16 sm:py-24">
+    <div class="max-w-3xl mx-auto px-6 sm:px-8">
+      <!-- Confirmation Banner -->
+      <div id="tier-banner" class="hidden mb-6 rounded-xl bg-emerald-50 border border-emerald-200 px-5 py-4 text-sm text-emerald-950">
+        <div class="flex items-center gap-2 font-mono text-xs uppercase tracking-wider font-semibold text-emerald-800 mb-1">
+          <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+          <span>Checkout Complete · Technical Intake</span>
+        </div>
+        <p id="tier-banner-text" class="text-sm text-emerald-900"></p>
+      </div>
+
+      <div class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-8 sm:p-12 shadow-sm">
+        <p class="text-xs font-mono font-medium uppercase tracking-widest text-[#5b5a55] mb-2">
+          Post-Payment Sprint Onboarding
+        </p>
+        <h1 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b]">
+          Submit Your Target Model &amp; VRAM Spec
+        </h1>
+        <p class="mt-3 text-sm sm:text-base text-[#5b5a55] leading-relaxed">
+          Complete the form below so we can lock your calibration queue. Your 48-hour turnaround begins once we receive your public model ID or private weights upload. Prefer direct email?
+          <a href="mailto:consult@qtensor.com.au" class="text-[#0b0b0b] underline hover:opacity-75">consult@qtensor.com.au</a>.
+        </p>
+
+        <form id="intake-form" action="https://formsubmit.co/ajax/consult@qtensor.com.au" method="POST" class="mt-8 space-y-5">
+          <!-- 1. Service Tier -->
+          <div>
+            <label for="intake-tier" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Selected Service Tier *</label>
+            <select
+              id="intake-tier"
+              name="Service Tier"
+              required
+              class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+            >
+              <option value="Sponsored Public Quant (US$299)">Sponsored Public Quant (US$299)</option>
+              <option value="Quant & Loop Audit (US$495)">Quant &amp; Loop Audit (US$495)</option>
+              <option value="48-Hour Private Compression Sprint (US$1,495)">48-Hour Private Compression Sprint (US$1,495)</option>
+            </select>
+          </div>
+
+          <!-- 2 & 3. Name/Org & Email -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="intake-org" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Full Name &amp; Organisation *</label>
+              <input
+                id="intake-org"
+                name="Full Name & Organisation"
+                type="text"
+                required
+                placeholder="Alex Chen, Acme Robotics"
+                class="w-full px-4 py-2.5 bg-white border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+              />
+            </div>
+            <div>
+              <label for="intake-email" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Work Email / Stripe Receipt Email *</label>
+              <input
+                id="intake-email"
+                name="Work / Receipt Email"
+                type="email"
+                required
+                placeholder="alex@company.com"
+                class="w-full px-4 py-2.5 bg-white border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+              />
+            </div>
+          </div>
+
+          <!-- 4. Model Source -->
+          <div>
+            <label for="intake-model" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Target Model Source *</label>
+            <input
+              id="intake-model"
+              name="Target Model Source"
+              type="text"
+              required
+              placeholder="e.g. openbmb/MiniCPM5-15B-A2.5B or Private Fine-Tune"
+              class="w-full px-4 py-2.5 bg-white border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+            />
+            <label class="mt-2.5 flex items-start gap-2.5 text-xs text-[#5b5a55] cursor-pointer">
+              <input
+                id="intake-private-nda"
+                type="checkbox"
+                class="mt-0.5 h-4 w-4 rounded border-[#0b0b0b]/30 text-[#0b0b0b] focus:ring-[#0b0b0b]"
+              />
+              <span>Private weights — email me a secure upload link + Mutual NDA</span>
+            </label>
+          </div>
+
+          <!-- 5. Target Hardware & Strict Peak VRAM -->
+          <div>
+            <label for="intake-hw" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Target Hardware &amp; Strict Peak VRAM Ceiling (GiB) *</label>
+            <input
+              id="intake-hw"
+              name="Target Hardware & VRAM Ceiling"
+              type="text"
+              required
+              placeholder="e.g. RTX 4060 8 GB — <= 7.80 GiB or Jetson Orin NX 16 GB"
+              class="w-full px-4 py-2.5 bg-white border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+            />
+          </div>
+
+          <!-- 6 & 7. Runtime Envelope & Baseline Quant -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="intake-env" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Runtime Envelope</label>
+              <input
+                id="intake-env"
+                name="Runtime Envelope"
+                type="text"
+                placeholder="e.g. 32K ctx, q8_0 KV, -np 1, llama.cpp / Ollama"
+                class="w-full px-4 py-2.5 bg-white border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+              />
+            </div>
+            <div>
+              <label for="intake-baseline" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Baseline Quant to Beat</label>
+              <input
+                id="intake-baseline"
+                name="Baseline Quant to Beat"
+                type="text"
+                placeholder="e.g. Official Q4_K_M or custom link"
+                class="w-full px-4 py-2.5 bg-white border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+              />
+            </div>
+          </div>
+
+          <!-- 8. Special Requirements -->
+          <div>
+            <label for="intake-notes" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Special Requirements / Agentic Tool-Call Notes</label>
+            <textarea
+              id="intake-notes"
+              name="Special Requirements"
+              rows="4"
+              placeholder="Optional: tool-calling schemas, vision/mmproj needs, domain evaluation prompts, or sponsor credit name (for Sponsored Public Quant)."
+              class="w-full px-4 py-2.5 bg-white border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            id="btn-submit-intake"
+            class="w-full inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] py-3.5 rounded-lg text-sm font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
+          >
+            <span>Submit Sprint Spec →</span>
+          </button>
+
+          <p class="text-xs font-mono text-[#5b5a55] leading-relaxed">
+            Routed securely to <a href="mailto:consult@qtensor.com.au" class="underline text-[#0b0b0b]">consult@qtensor.com.au</a>. Receipts issued under Trent Ian Parsons trading as QTensor (ABN 67 960 245 395 · Not currently registered for GST).
+          </p>
+        </form>
+
+        <!-- Confirmation State -->
+        <div id="intake-confirmation" class="hidden text-center py-8">
+          <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-emerald-600 text-white flex items-center justify-center font-mono text-xl">
+            ✓
+          </div>
+          <h2 class="text-2xl font-medium text-[#0b0b0b] mb-2">Sprint Specification Received</h2>
+          <p class="text-sm text-[#5b5a55] leading-relaxed max-w-lg mx-auto mb-6">
+            Thank you — your spec has been submitted to <strong class="text-[#0b0b0b]">consult@qtensor.com.au</strong>.
+            Your 48-hour turnaround clock begins upon receipt of your public model ID or private weights upload (if selected, we will email your secure upload link and Mutual NDA shortly).
+          </p>
+          <div class="flex flex-wrap gap-3 justify-center">
+            <button
+              type="button"
+              id="btn-copy-intake"
+              class="inline-flex items-center justify-center gap-2 border border-[#0b0b0b]/20 text-[#0b0b0b] px-5 py-2.5 rounded-lg text-xs font-mono hover:bg-[#0b0b0b]/5 transition-all cursor-pointer"
+            >
+              Copy Spec Summary
+            </button>
+            <a
+              href="/"
+              class="inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-5 py-2.5 rounded-lg text-xs font-medium hover:bg-black/85 transition-all"
+            >
+              Back to qtensor.com.au
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-[#f5f2ea] py-12 border-t border-[#0b0b0b]/10 text-xs text-[#5b5a55]">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 text-center sm:text-left">
+      <p>© 2026 Trent Ian Parsons trading as QTensor (ABN 67 960 245 395 · Launceston, Tasmania, Australia) · <a href="mailto:consult@qtensor.com.au" class="underline hover:text-[#0b0b0b]">consult@qtensor.com.au</a> · All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script is:inline>
+    const TIER_MAP = {
+      sponsored: 'Sponsored Public Quant (US$299)',
+      audit: 'Quant & Loop Audit (US$495)',
+      sprint: '48-Hour Private Compression Sprint (US$1,495)',
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const tierParam = (params.get('tier') || '').toLowerCase();
+    const tierSelect = document.getElementById('intake-tier');
+    const tierBanner = document.getElementById('tier-banner');
+    const tierBannerText = document.getElementById('tier-banner-text');
+
+    if (tierParam && TIER_MAP[tierParam] && tierSelect) {
+      tierSelect.value = TIER_MAP[tierParam];
+      if (tierBanner && tierBannerText) {
+        tierBanner.classList.remove('hidden');
+        tierBannerText.textContent = `Pre-selected tier: ${TIER_MAP[tierParam]}. Submit your model & VRAM envelope below to start your queue.`;
+      }
+      if (tierParam === 'sprint') {
+        const ndaCb = document.getElementById('intake-private-nda');
+        if (ndaCb) ndaCb.checked = true;
+      }
+    }
+
+    const privateCb = document.getElementById('intake-private-nda');
+    const modelInput = document.getElementById('intake-model');
+    if (privateCb && modelInput) {
+      privateCb.addEventListener('change', () => {
+        if (privateCb.checked && !modelInput.value.trim()) {
+          modelInput.value = 'Private weights (awaiting secure upload link + Mutual NDA)';
+        }
+      });
+    }
+
+    let lastSummary = '';
+    const form = document.getElementById('intake-form');
+    const conf = document.getElementById('intake-confirmation');
+    const submitBtn = document.getElementById('btn-submit-intake');
+    const copyBtn = document.getElementById('btn-copy-intake');
+
+    if (form && conf) {
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const origHtml = submitBtn ? submitBtn.innerHTML : '';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = '<span>Submitting Spec...</span>';
+        }
+
+        const tier = document.getElementById('intake-tier')?.value || '';
+        const org = document.getElementById('intake-org')?.value || '';
+        const email = document.getElementById('intake-email')?.value || '';
+        const modelSrc = document.getElementById('intake-model')?.value || '';
+        const privateNda = Boolean(document.getElementById('intake-private-nda')?.checked);
+        const hw = document.getElementById('intake-hw')?.value || '';
+        const env = document.getElementById('intake-env')?.value || 'Not specified';
+        const baseline = document.getElementById('intake-baseline')?.value || 'Not specified';
+        const notes = document.getElementById('intake-notes')?.value || '';
+
+        lastSummary = [
+          'QTensor Sprint Technical Intake',
+          `Tier: ${tier}`,
+          `Name / Org: ${org}`,
+          `Email: ${email}`,
+          `Model Source: ${modelSrc}`,
+          `Private Weights / Mutual NDA: ${privateNda ? 'YES' : 'NO'}`,
+          `Target Hardware & VRAM Ceiling: ${hw}`,
+          `Runtime Envelope: ${env}`,
+          `Baseline Quant: ${baseline}`,
+          notes ? `Notes: ${notes}` : '',
+          `Timestamp: ${new Date().toISOString()}`,
+        ].filter(Boolean).join('\n');
+
+        const payload = {
+          'Service Tier': tier,
+          'Full Name & Organisation': org,
+          'Work / Receipt Email': email,
+          'Target Model Source': modelSrc,
+          'Private Weights / Mutual NDA': privateNda ? 'YES — send secure upload link + Mutual NDA' : 'NO',
+          'Target Hardware & VRAM Ceiling': hw,
+          'Runtime Envelope': env,
+          'Baseline Quant to Beat': baseline,
+          ...(notes ? { 'Special Requirements': notes } : {}),
+          email: email,
+          _replyto: email,
+          _subject: `QTensor Intake [${tier}] - ${org}`,
+        };
+
+        try {
+          const resp = await fetch('https://formsubmit.co/ajax/consult@qtensor.com.au', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+          if (resp.status === 200) {
+            form.classList.add('hidden');
+            conf.classList.remove('hidden');
+          } else {
+            alert('Submission failed (HTTP ' + resp.status + '). Please email consult@qtensor.com.au directly with your spec.');
+          }
+        } catch (err) {
+          alert('Network error submitting intake spec. Please email consult@qtensor.com.au directly.');
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = origHtml;
+          }
+        }
+      });
+    }
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        if (!lastSummary) return;
+        navigator.clipboard?.writeText(lastSummary).then(() => {
+          copyBtn.textContent = 'Copied!';
+          setTimeout(() => { copyBtn.textContent = 'Copy Spec Summary'; }, 1800);
+        });
+      });
+    }
+  </script>
+</body>
+</html>

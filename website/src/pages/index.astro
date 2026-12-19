@@ -1,6 +1,7 @@
 ---
 // QTensor - Role-Constrained Fisher-MILP Model Compression
 // ZeroFold Design System: Paper & Ink engineering aesthetic.
+import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
 ---
 
 <!DOCTYPE html>
@@ -8,18 +9,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>QTensor — Role-Constrained Fisher-MILP GGUF Compression (Qwen3.5-9B &amp; Gemma 4)</title>
-  <meta name="description" content="Pure post-training quantization (PTQ) GGUFs — zero gradient training, zero KL fine-tuning, zero weight factorization — engineered for 4 GB, 6 GB, 8 GB, and 16 GB VRAM envelopes with per-tensor .milp-allocation.txt manifests and held-out benchmark receipts." />
+  <title>QTensor — Fixed-VRAM LLM &amp; GGUF Compression (4–16 GB GPUs)</title>
+  <meta name="description" content="Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets. Verified MiniCPM5-15B, Qwen3.5-9B &amp; Gemma 4 releases, 48-hour private sprints, and enterprise pilots." />
 
   <!-- Open Graph / Twitter Meta Tags -->
-  <meta property="og:title" content="QTensor — Role-Constrained Fisher-MILP GGUF Compression (Qwen3.5-9B &amp; Gemma 4)" />
-  <meta property="og:description" content="Pure PTQ GGUFs built for strict 4–16 GB VRAM envelopes with Role-Constrained Fisher-MILP, public .milp-allocation.txt manifests, and held-out benchmark receipts for Qwen3.5-9B and Gemma 4." />
+  <meta property="og:title" content="QTensor — Fixed-VRAM LLM &amp; GGUF Compression (4–16 GB GPUs)" />
+  <meta property="og:description" content="Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets. Verified MiniCPM5-15B, Qwen3.5-9B &amp; Gemma 4 releases, 48-hour private sprints, and enterprise pilots." />
   <meta property="og:url" content="https://qtensor.com.au/" />
   <meta property="og:site_name" content="QTensor" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="QTensor — Role-Constrained Fisher-MILP GGUF Compression (Qwen3.5-9B &amp; Gemma 4)" />
-  <meta name="twitter:description" content="Pure PTQ GGUFs built for strict 4–16 GB VRAM envelopes with Role-Constrained Fisher-MILP, public .milp-allocation.txt manifests, and held-out benchmark receipts." />
+  <meta name="twitter:title" content="QTensor — Fixed-VRAM LLM &amp; GGUF Compression (4–16 GB GPUs)" />
+  <meta name="twitter:description" content="Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets. Verified MiniCPM5-15B, Qwen3.5-9B &amp; Gemma 4 releases, 48-hour private sprints, and enterprise pilots." />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -98,6 +99,7 @@
         <a href="#try-it" class="hover:text-[#0b0b0b] transition-colors">Try It</a>
         <a href="#how-it-works" class="hover:text-[#0b0b0b] transition-colors">How It Works</a>
         <a href="#models" class="hover:text-[#0b0b0b] transition-colors">Repositories</a>
+        <a href="#pricing" class="hover:text-[#0b0b0b] transition-colors">Pricing</a>
         <a href="#contact" class="hover:text-[#0b0b0b] transition-colors">Consulting</a>
         <a href="/contact" class="hover:text-[#0b0b0b] transition-colors">Contact</a>
       </nav>
@@ -167,38 +169,38 @@
         <!-- Credibility Strip -->
         <div class="mt-16 sm:mt-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-y border-[#0b0b0b]/15 divide-y sm:divide-y-0 sm:divide-x divide-[#0b0b0b]/15 bg-[#faf8f2]/60">
           <div class="py-8 sm:px-6 lg:first:pl-0">
-            <div class="text-4xl sm:text-5xl font-light tracking-tight text-[#0b0b0b] font-mono">
-              2,180+
+            <div class="text-3xl sm:text-4xl font-light tracking-tight text-[#0b0b0b] font-mono">
+              445.8–530+ <span class="text-xl">tok/s</span>
             </div>
             <div class="mt-3 text-sm text-[#5b5a55] leading-relaxed">
-              Hugging Face downloads in week one across our public Gemma 4 and Qwen3.5 releases.
+              <span class="font-mono text-[#0b0b0b]">MiniCPM5-15B</span> + <span class="font-mono text-[#0b0b0b]">DSpark-Q8_0</span> on RTX 5080 (<span class="font-mono text-[#0b0b0b]">193.9 tok/s</span> on 4 GB <span class="font-mono text-[#0b0b0b]">Qwen3.5-9B</span>).
             </div>
           </div>
 
           <div class="py-8 sm:px-6">
-            <div class="text-4xl sm:text-5xl font-light tracking-tight text-[#0b0b0b] font-mono">
-              5.42 GiB
+            <div class="text-3xl sm:text-4xl font-light tracking-tight text-[#0b0b0b] font-mono">
+              3.75–7.80 <span class="text-xl">GiB</span>
             </div>
             <div class="mt-3 text-sm text-[#5b5a55] leading-relaxed">
-              Peak VRAM for multimodal <span class="font-mono text-[#0b0b0b]">Qwen3.5-9B</span> + 8K <span class="font-mono text-[#0b0b0b]">q8_0</span> KV + GPU vision.
+              Strict VRAM fit: 4 GB Qwen3.5 text-only, <span class="font-mono text-[#0b0b0b]">5.42 GiB</span> Qwen3.5 + Vision, <strong class="text-[#0b0b0b]">7.80 GiB</strong> MiniCPM5-15B + <span class="font-mono text-[#0b0b0b]">DSpark-Q8_0</span> + 32K KV.
             </div>
           </div>
 
           <div class="py-8 sm:px-6">
-            <div class="text-4xl sm:text-5xl font-light tracking-tight text-[#0b0b0b] font-mono">
-              193.9 <span class="text-2xl">tok/s</span>
+            <div class="text-3xl sm:text-4xl font-light tracking-tight text-[#0b0b0b] font-mono">
+              -40% <span class="text-xl">loops</span>
             </div>
             <div class="mt-3 text-sm text-[#5b5a55] leading-relaxed">
-              Peak decode throughput on RTX 5080 (<span class="font-mono text-[#0b0b0b]">4 GB</span> text-only tier, 3× mean).
+              Fewer MATH-500 8K thinking loops (<span class="font-mono text-[#0b0b0b]">p = 0.0043</span>) &amp; <strong class="text-[#0b0b0b]">-41.2%</strong> KLD drift vs. official <span class="font-mono text-[#0b0b0b]">Q4_K_M</span>.
             </div>
           </div>
 
           <div class="py-8 sm:px-6 lg:last:pr-0">
-            <div class="text-4xl sm:text-5xl font-light tracking-tight text-[#0b0b0b] font-mono">
+            <div class="text-3xl sm:text-4xl font-light tracking-tight text-[#0b0b0b] font-mono">
               100%
             </div>
             <div class="mt-3 text-sm text-[#5b5a55] leading-relaxed">
-              Transparent per-tensor <span class="font-mono text-[#0b0b0b]">.milp-allocation.txt</span> manifests &amp; zero-overlap eval splits.
+              Transparent per-tensor <span class="font-mono text-[#0b0b0b]">.milp-allocation.txt</span> manifests &amp; SHA-256 verification receipts.
             </div>
           </div>
         </div>
@@ -235,6 +237,51 @@
                 </tr>
               </thead>
               <tbody class="divide-y divide-[#0b0b0b]/10 text-[#0b0b0b]">
+                <!-- Row 0: MiniCPM5-15B-A2.5B (NEW Flagship MoE) -->
+                <tr class="hover:bg-[#f5f2ea]/60 transition-colors align-top bg-emerald-50/40">
+                  <td class="py-5 px-5">
+                    <div class="font-semibold text-[#0b0b0b] text-sm sm:text-base">
+                      MiniCPM5-15B-A2.5B <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 ml-1">NEW · MoE</span>
+                    </div>
+                    <div class="text-xs font-mono text-[#5b5a55] mt-1">QTensor-16G-Pro (:Q5_K_M) · 12G-Speed (:Q4_K_S) · 8G-Turbo (:IQ3_XS)</div>
+                    <div class="text-xs text-[#5b5a55] mt-0.5">160-expert MoE + bundled <span class="font-mono text-[#0b0b0b]">DSpark-Q8_0</span></div>
+                  </td>
+                  <td class="py-5 px-5 font-mono text-xs">
+                    <div><strong class="text-[#0b0b0b]">5.80 GiB</strong> (8G)</div>
+                    <div class="mt-0.5"><strong class="text-[#0b0b0b]">8.36 GiB</strong> (12G)</div>
+                    <div class="mt-0.5"><strong class="text-[#0b0b0b]">11.48 GiB</strong> (16G)</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-1">+ 439 MiB DSpark-Q8_0</div>
+                  </td>
+                  <td class="py-5 px-5 font-mono text-xs">
+                    <div class="font-semibold text-emerald-800">7.80 GiB peak (8G)</div>
+                    <div class="text-[11px] text-[#5b5a55]">@ 32K -np 1 (8 GB GPU fit)</div>
+                    <div class="mt-1"><strong class="text-[#0b0b0b]">10.32 GiB</strong> @ 32K -np 4 (12G)</div>
+                    <div class="mt-0.5"><strong class="text-[#0b0b0b]">14.76 GiB</strong> @ 128K -np 4 (16G)</div>
+                  </td>
+                  <td class="py-5 px-5 text-xs">
+                    <div class="font-mono font-semibold text-[#0b0b0b]">12G-Speed: -41.2% Gen KLD (0.02708 vs 0.04607)</div>
+                    <div class="text-emerald-800 font-medium mt-0.5">-40% fewer MATH-500 8K length-cap loops (21/475 vs 35/475, McNemar p = 0.0043)</div>
+                    <div class="text-[#5b5a55] mt-0.5">89.93% HumanEval · 86.74% MATH-500 · 20/20 Agentic (0 loops)</div>
+                    <div class="text-[#5b5a55] mt-0.5">8G-Turbo: 85.05% MATH-500 · 19/20 Agentic (0 loops)</div>
+                  </td>
+                  <td class="py-5 px-5 font-mono text-xs">
+                    <div class="font-semibold text-emerald-800">445.8 tok/s @ 32K</div>
+                    <div class="text-[11px] text-[#5b5a55]">(530+ tok/s @ 8K on 12G)</div>
+                    <div class="mt-1">412.7 tok/s (8G) · 362.8 (16G)</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">RTX 5080 w/ DSpark-Q8_0</div>
+                  </td>
+                  <td class="py-5 px-5 text-right whitespace-nowrap">
+                    <a
+                      href="https://huggingface.co/Qtensor/MiniCPM5-15B-A2.5B-qtensor-GGUF"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#0b0b0b] underline hover:opacity-70"
+                    >
+                      <span>Repo</span> ↗
+                    </a>
+                  </td>
+                </tr>
+
                 <!-- Row 1: Qwen3.5-9B QTensor-6G -->
                 <tr class="hover:bg-[#f5f2ea]/60 transition-colors align-top">
                   <td class="py-5 px-5">
@@ -457,7 +504,26 @@
             </a>
           </div>
 
-          <div class="mt-6 grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <div class="mt-6 space-y-5">
+            <!-- Command 0: MiniCPM5-15B + DSpark-Q8_0 (Full width) -->
+            <div class="bg-[#18181b] border border-emerald-500/40 rounded-xl p-5 flex flex-col justify-between gap-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <span class="text-xs font-mono font-semibold text-emerald-400">MiniCPM5-15B · 12G-Speed + DSpark-Q8_0 (445.8–530+ tok/s)</span>
+                  <div class="text-[11px] font-mono text-[#a1a1aa] mt-0.5">8.36 GiB + 439 MiB DSpark · -41.2% Gen KLD · -40% MATH loops (p = 0.0043) · llama-server</div>
+                </div>
+                <button
+                  type="button"
+                  data-copy-target="cmd-minicpm5"
+                  class="copy-cmd-btn shrink-0 px-3 py-1.5 rounded-md border border-[#3f3f46] bg-[#27272a] hover:bg-[#3f3f46] text-xs font-mono text-white transition-all cursor-pointer self-start sm:self-auto"
+                >
+                  Copy
+                </button>
+              </div>
+              <pre class="overflow-x-auto bg-[#0b0b0d] border border-[#27272a] rounded-lg px-4 py-3 text-xs font-mono text-[#f5f5f7]"><code id="cmd-minicpm5">llama-server -m MiniCPM5-15B-A2.5B-QTensor-12G-Q4_K_S.gguf -md MiniCPM5-15B-A2.5B-DSpark-Q8_0.gguf --spec-type draft-dspark --spec-draft-n-max 7 -ngld 99 -ngl 99 -fa on --min-p 0 --jinja -c 32768 -ctk q8_0 -ctv q8_0</code></pre>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
             <!-- Command 1: Qwen3.5-9B -->
             <div class="bg-[#18181b] border border-[#27272a] rounded-xl p-5 flex flex-col justify-between gap-4">
               <div class="flex items-center justify-between gap-3">
@@ -493,6 +559,7 @@
               </div>
               <pre class="overflow-x-auto bg-[#0b0b0d] border border-[#27272a] rounded-lg px-4 py-3 text-xs sm:text-sm font-mono text-[#f5f5f7]"><code id="cmd-gemma12b">ollama run hf.co/Qtensor/gemma-4-12b-it-qtensor-GGUF:IQ3_XXS</code></pre>
             </div>
+            </div>
           </div>
         </div>
       </div>
@@ -527,7 +594,7 @@
                 Architectural Role Floors
               </h3>
               <p class="text-sm sm:text-base text-[#5b5a55] leading-relaxed">
-                Protects fragile components such as locking Qwen3.5’s 24 tiny <code class="font-mono text-xs bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded text-[#0b0b0b]">ssm_beta_alpha</code> DeltaNet gating matrices to <code class="font-mono text-xs bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded text-[#0b0b0b]">Q8_0</code> for <strong class="font-medium text-[#0b0b0b]">6.38 MiB</strong> total.
+                Protects fragile components such as locking Qwen3.5’s 24 tiny <code class="font-mono text-xs bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded text-[#0b0b0b]">ssm_beta_alpha</code> DeltaNet gating matrices to <code class="font-mono text-xs bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded text-[#0b0b0b]">Q8_0</code> for <strong class="font-medium text-[#0b0b0b]">6.38 MiB</strong> total. On MiniCPM5-15B, dropping just 30 MiB of <code class="font-mono text-xs bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded text-[#0b0b0b]">attn_kv</code> (56 <code class="font-mono text-xs bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded text-[#0b0b0b]">attn_k</code>/<code class="font-mono text-xs bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded text-[#0b0b0b]">attn_v</code> tensors) to <code class="font-mono text-xs bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded text-[#0b0b0b]">IQ3_S</code> pushed KLD to <strong class="font-medium text-[#0b0b0b]">0.05179</strong> — worse than quantizing the entire 15B model to official <code class="font-mono text-xs bg-[#0b0b0b]/5 px-1.5 py-0.5 rounded text-[#0b0b0b]">Q4_K_M</code> (<strong class="font-medium text-[#0b0b0b]">0.04607</strong>).
               </p>
             </div>
             <div class="mt-6 pt-4 border-t border-[#0b0b0b]/10 text-xs font-mono text-[#0b0b0b]">
@@ -606,8 +673,30 @@
           </a>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <!-- Card 1: Qwen3.5-9B -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5">
+          <!-- Card 1: MiniCPM5-15B-A2.5B -->
+          <a
+            href="https://huggingface.co/Qtensor/MiniCPM5-15B-A2.5B-qtensor-GGUF"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-white border-2 border-[#0b0b0b]/25 rounded-xl p-6 flex flex-col justify-between hover:border-[#0b0b0b]/60 transition-all shadow-sm group"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 text-[11px] font-mono text-[#5b5a55] mb-3">
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">PUBLIC · GGUF</span>
+                <span class="text-right">5.80–11.48 GiB</span>
+              </div>
+              <h3 class="font-sans font-bold text-sm text-[#0b0b0b] mb-2 group-hover:underline break-words">MiniCPM5-15B-A2.5B-qtensor-GGUF</h3>
+              <p class="text-xs text-[#5b5a55] leading-relaxed mb-4">
+                3-tier 160-expert MoE + <span class="font-mono text-[#0b0b0b]">439 MiB DSpark-Q8_0</span>: <span class="font-mono text-[#0b0b0b]">445.8–530+ tok/s</span>, <span class="font-mono text-[#0b0b0b]">-41.2%</span> Gen KLD, <span class="font-mono text-[#0b0b0b]">-40%</span> MATH loops (<span class="font-mono text-[#0b0b0b]">p=0.0043</span>).
+              </p>
+            </div>
+            <div class="inline-flex items-center justify-between text-xs font-mono font-medium text-[#0b0b0b] pt-3 border-t border-[#0b0b0b]/10 w-full">
+              <span>View on Hugging Face</span> <span>↗</span>
+            </div>
+          </a>
+
+          <!-- Card 2: Qwen3.5-9B -->
           <a
             href="https://huggingface.co/Qtensor/Qwen3.5-9B-qtensor-GGUF"
             target="_blank"
@@ -698,7 +787,159 @@
       </div>
     </section>
 
-    <!-- 6. ENTERPRISE CONSULTING / CUSTOM COMPRESSION PILOT -->
+    <!-- 6. SELF-SERVE PRICING & STRIPE CHECKOUT -->
+    <section id="pricing" class="py-24 sm:py-28 border-b border-[#0b0b0b]/10 bg-[#f5f2ea] scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="max-w-3xl mb-8">
+          <p class="text-xs sm:text-sm font-mono font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
+            Self-Serve Sprints &amp; Enterprise Pilots
+          </p>
+          <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b]">
+            Fixed-Price Compression &amp; Verification
+          </h2>
+          <p class="mt-3 text-base text-[#5b5a55] leading-relaxed">
+            Order a 48-hour diagnostic, private pure-PTQ sprint, or full enterprise pilot. Zero retraining, zero custom runtime forks, and deterministic before-vs-after proof.
+          </p>
+          <div class="mt-6">
+            <a
+              href="/downloads/qtensor-sample-diagnostic-report.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full text-xs sm:text-sm font-mono font-medium bg-white border border-[#0b0b0b]/25 text-[#0b0b0b] hover:border-[#0b0b0b] hover:bg-[#faf8f2] transition-all shadow-sm"
+            >
+              <span>Inspect a Real 2-Page Deliverable (PDF) ↗</span>
+              <span class="text-[11px] text-[#5b5a55]">MiniCPM5-15B Verified Sample · 503 KB</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
+          <!-- Card 1: Sponsored Public Quant -->
+          <div class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0b0b0b]/5 text-[#0b0b0b] border border-[#0b0b0b]/10">QUEUE JUMP</span>
+                <span class="text-xs font-mono text-[#5b5a55]">48 hrs</span>
+              </div>
+              <h3 class="text-xl font-medium tracking-tight text-[#0b0b0b]">Sponsored Public Quant</h3>
+              <div class="mt-3 flex items-baseline gap-2">
+                <span class="text-3xl font-mono font-semibold text-[#0b0b0b]">US$299</span>
+                <span class="text-xs font-mono text-[#5b5a55]">(~A$450)</span>
+              </div>
+              <ul class="mt-5 space-y-2.5 text-xs sm:text-sm text-[#5b5a55] leading-relaxed">
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Any public Hugging Face model (≤32B)</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>1 target VRAM envelope (4–16 GB)</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Published publicly under <code class="font-mono text-[#0b0b0b]">Qtensor</code> (optional sponsor credit)</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span><code class="font-mono text-[#0b0b0b]">.milp-allocation.txt</code> manifest + SHA-256 checksums</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Branded <strong class="text-[#0b0b0b]">2-Page Executive Diagnostic PDF</strong></span></li>
+              </ul>
+            </div>
+            <a
+              href={STRIPE_PAYMENT_LINKS.sponsoredPublicQuant}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 w-full inline-flex items-center justify-center gap-2 border border-[#0b0b0b]/25 text-[#0b0b0b] hover:bg-[#0b0b0b] hover:text-[#f5f2ea] px-4 py-3 rounded-lg text-sm font-medium transition-all"
+            >
+              <span>Order Public Quant →</span>
+            </a>
+          </div>
+
+          <!-- Card 2: Quant & Loop Audit -->
+          <div class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-blue-100 text-blue-900">100% CREDITED</span>
+                <span class="text-xs font-mono text-[#5b5a55]">48 hrs</span>
+              </div>
+              <h3 class="text-xl font-medium tracking-tight text-[#0b0b0b]">Quant &amp; Loop Audit</h3>
+              <div class="mt-3 flex items-baseline gap-2">
+                <span class="text-3xl font-mono font-semibold text-[#0b0b0b]">US$495</span>
+                <span class="text-xs font-mono text-[#5b5a55]">(~A$750)</span>
+              </div>
+              <ul class="mt-5 space-y-2.5 text-xs sm:text-sm text-[#5b5a55] leading-relaxed">
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>48-hour independent audit of your stock, Unsloth, or internal quant</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Disjoint General &amp; Domain KLD vs. BF16 teacher</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>20-prompt agentic tool-call &amp; repetition-loop test</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Empirical <code class="font-mono text-[#0b0b0b]">nvidia-smi</code> Peak VRAM &amp; <code class="font-mono text-[#0b0b0b]">llama-server</code> config fix</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span><strong class="text-[#0b0b0b]">100% credited</strong> toward a Private Sprint within 14 days</span></li>
+              </ul>
+            </div>
+            <a
+              href={STRIPE_PAYMENT_LINKS.quantLoopAudit}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 w-full inline-flex items-center justify-center gap-2 border border-[#0b0b0b]/25 text-[#0b0b0b] hover:bg-[#0b0b0b] hover:text-[#f5f2ea] px-4 py-3 rounded-lg text-sm font-medium transition-all"
+            >
+              <span>Order 48h Audit →</span>
+            </a>
+          </div>
+
+          <!-- Card 3: 48-Hour Private Sprint (MOST POPULAR) -->
+          <div class="bg-[#111111] text-[#f5f2ea] border-2 border-[#0b0b0b] rounded-2xl p-6 flex flex-col justify-between shadow-md ring-1 ring-emerald-500/40">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-500 text-[#0b0b0b]">MOST POPULAR</span>
+                <span class="text-xs font-mono text-[#a1a1aa]">48 hrs</span>
+              </div>
+              <h3 class="text-xl font-medium tracking-tight text-white">48-Hour Private Sprint</h3>
+              <div class="mt-3 flex items-baseline gap-2">
+                <span class="text-3xl font-mono font-semibold text-white">US$1,495</span>
+                <span class="text-xs font-mono text-[#a1a1aa]">(~A$2,250)</span>
+              </div>
+              <ul class="mt-5 space-y-2.5 text-xs sm:text-sm text-[#d4d4d8] leading-relaxed">
+                <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">•</span><span>Private pure-PTQ Fisher-MILP GGUF for proprietary/fine-tuned weights (≤32B)</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">•</span><span>Engineered to your exact VRAM, context, KV &amp; <code class="font-mono text-white">-np</code> ceiling</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">•</span><span>Per-tensor <code class="font-mono text-white">.milp-allocation.txt</code> + SHA-256 audit pack</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">•</span><span>Branded <strong class="text-white">2-Page Executive Diagnostic PDF</strong> (Before vs. After)</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">•</span><span>Mutual NDA + signed <strong class="text-white">7-Day Data Purge Certificate</strong></span></li>
+              </ul>
+            </div>
+            <a
+              href={STRIPE_PAYMENT_LINKS.privateCompressionSprint}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 w-full inline-flex items-center justify-center gap-2 bg-[#f5f2ea] text-[#0b0b0b] hover:bg-white px-4 py-3 rounded-lg text-sm font-semibold transition-all shadow-sm"
+            >
+              <span>Start 48h Sprint →</span>
+            </a>
+          </div>
+
+          <!-- Card 4: Enterprise Fixed-Outcome Pilot -->
+          <div class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0b0b0b]/5 text-[#0b0b0b] border border-[#0b0b0b]/10">3-WEEK SOW</span>
+                <span class="text-xs font-mono text-[#5b5a55]">Invoice / SOW</span>
+              </div>
+              <h3 class="text-xl font-medium tracking-tight text-[#0b0b0b]">Enterprise Fixed-Outcome Pilot</h3>
+              <div class="mt-3 flex items-baseline gap-2">
+                <span class="text-2xl sm:text-3xl font-mono font-semibold text-[#0b0b0b]">From A$25,000</span>
+              </div>
+              <ul class="mt-5 space-y-2.5 text-xs sm:text-sm text-[#5b5a55] leading-relaxed">
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Multi-tier hardware SKUs (Jetson Orin, DGX Spark, RTX/L40S) &amp; &gt;32B models</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Full held-out MATH-500, HumanEval &amp; custom domain evaluation</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Paired two-sided exact McNemar statistical receipts</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Complete <strong class="text-[#0b0b0b]">5-Page SOW Milestone Verification PDF</strong></span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Fixed-fee Gate-Pass Guarantee (50% start / 50% on verified gate pass)</span></li>
+              </ul>
+            </div>
+            <a
+              href="#contact"
+              class="mt-6 w-full inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] hover:bg-black/85 px-4 py-3 rounded-lg text-sm font-medium transition-all"
+            >
+              <span>Scope Enterprise Pilot ↓</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Risk-Reversal & Billing Transparency Strip -->
+        <div class="mt-8 rounded-xl bg-white border border-[#0b0b0b]/12 px-6 py-4 text-xs sm:text-sm text-[#5b5a55] leading-relaxed">
+          <strong class="text-[#0b0b0b]">Gate-Pass Guarantee:</strong> If QTensor fails to fit your target VRAM ceiling or beat your baseline KLD/stability on Tiers 2–3, we re-run at no charge or refund 100%. All card processing fees are included in listed prices (zero checkout surcharges). Commercial invoices/receipts issued under Trent Ian Parsons trading as QTensor (ABN 67 960 245 395 · Not currently registered for GST).
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ENTERPRISE CONSULTING / CUSTOM COMPRESSION PILOT -->
     <section id="contact" class="py-24 sm:py-32 border-b border-[#0b0b0b]/10 bg-[#faf8f2] scroll-mt-20">
       <span id="consult" class="scroll-mt-24"></span>
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
@@ -851,7 +1092,7 @@
             Ready to fit your model inside a fixed VRAM budget?
           </h2>
           <p class="mt-6 text-lg sm:text-xl text-[#8e8d88] leading-relaxed">
-            Test our public Qwen3.5-9B and Gemma 4 GGUFs directly from Hugging Face, or scope a custom Fisher-MILP compression run for your weights.
+            Test our public MiniCPM5-15B, Qwen3.5-9B, and Gemma 4 GGUFs directly from Hugging Face, or scope a custom Fisher-MILP compression run for your weights.
           </p>
           <div class="mt-10 flex flex-wrap items-center gap-4">
             <a
@@ -892,6 +1133,7 @@
           <a href="#try-it" class="hover:text-[#0b0b0b] transition-colors">Try It</a>
           <a href="#how-it-works" class="hover:text-[#0b0b0b] transition-colors">How It Works</a>
           <a href="#models" class="hover:text-[#0b0b0b] transition-colors">Repositories</a>
+          <a href="#pricing" class="hover:text-[#0b0b0b] transition-colors">Pricing</a>
           <a href="#contact" class="hover:text-[#0b0b0b] transition-colors">Consulting</a>
           <a href="/contact" class="hover:text-[#0b0b0b] transition-colors">Contact</a>
           <a href="https://huggingface.co/Qtensor" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b0b0b] transition-colors">Hugging Face ↗</a>
@@ -900,7 +1142,7 @@
       </div>
 
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-        <p>© 2026 QTensor by <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#0b0b0b] transition-colors">ZeroFold</a> · Operated by Trent Parsons (ABN 67 960 245 395 · Tasmania, Australia) · <a href="mailto:consult@qtensor.com.au" class="underline hover:text-[#0b0b0b] transition-colors">consult@qtensor.com.au</a> · All Rights Reserved.</p>
+        <p>© 2026 Trent Ian Parsons trading as QTensor by <a href="https://zerofold.com.au" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#0b0b0b] transition-colors">ZeroFold</a> (ABN 67 960 245 395 · Launceston, Tasmania, Australia) · <a href="mailto:consult@qtensor.com.au" class="underline hover:text-[#0b0b0b] transition-colors">consult@qtensor.com.au</a> · All Rights Reserved.</p>
       </div>
     </div>
   </footer>
