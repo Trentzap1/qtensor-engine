@@ -8,7 +8,7 @@ The QTensor Engine core compiler is proprietary. This repository contains the op
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
 
-   Copyright 2026 QTensor Pty Ltd
+   Copyright 2026 Trent Ian Parsons trading as QTensor (ABN 67 960 245 395)
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.

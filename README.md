@@ -1,69 +1,37 @@
-# QTensor Edge | Deterministic AI Inference Engine
+# QTensor | Role-Constrained Fisher-MILP Edge AI Compression
 
-QTensor Edge is a deterministic inference engine and SDK for executing analytically compressed LLMs on edge silicon.
+> **Note:** This repository previously hosted the archived v2.0 Python/Triton client SDK prototype. Current flagship QTensor releases are **zero-Python, zero-`trust_remote_code` pure-PTQ GGUFs** running natively in upstream `llama.cpp`, Ollama, and LM Studio.
 
-This repository contains the client SDK required to load and execute models compiled by the QTensor Engine.
-
-* **Product Site:** [qtensor.com.au](https://qtensor.com.au)
-* **Engineering Practice:** [ZeroFold](https://zerofold.com.au)
+* **Live Models (`13,700+` HF Downloads):** [huggingface.co/Qtensor](https://huggingface.co/Qtensor)
+* **Product Site & Pricing:** [qtensor.com.au](https://qtensor.com.au)
+* **Reproducible Benchmarks:** [Trentzap1/qtensor-benchmarks](https://github.com/Trentzap1/qtensor-benchmarks)
+* **Parent R&D Practice:** [ZeroFold](https://zerofold.com.au)
 * **Founder & Lead Architect:** [Trent Parsons (LinkedIn)](https://www.linkedin.com/in/trent-i-parsons/)
-* **Enterprise Flagship (7B):** [🤗 trentzap/QTensor-7B-Enterprise-Edge](https://huggingface.co/trentzap/QTensor-7B-Enterprise-Edge)
+* **Commercial Inquiries & Pilots:** `consult@qtensor.com.au`
 
 ---
 
-## Latest Release: QTensor v0.02 (`Qtensor/gemma-4-e2b-it-qtensor`)
+## Current Flagship GGUF Lineup
 
-* **Model Card & Weights (v0.02):** [🤗 Qtensor/gemma-4-e2b-it-qtensor](https://huggingface.co/Qtensor/gemma-4-e2b-it-qtensor) (`3.30 GiB` pure GPU / `2.17 GiB` `stream_cpu`, `58%` MATH-500, `80–87 tok/s` CUDA Graph)
-* **Live ZeroGPU Demo:** [⚡ QTensor Live Cockpit](https://huggingface.co/spaces/trentzap/qtensor-gemma-4-e2b-it-demo)
-* **1-Click Colab Verification (v0.02, Primary):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Trentzap1/qtensor-engine/blob/main/verify_qtensor_v002.ipynb)
-* **Archived v0.01 Verification Notebook:** [`verify_qtensor_v001.ipynb`](verify_qtensor_v001.ipynb)
-
----
-
-## The Foundation
-
-* **Zero-Byte Disk Writes:** Purely deterministic closed-form execution.
-* **Sub-4GB Edge Footprint:** 3.02 GB VRAM on Qwen2.5-Coder-7B (breaking the edge barrier).
-* **Hardware-Native Triton Acceleration:** Multi-limb fixed-point kernels eliminating floating-point drift and memory bottlenecks.
-* **Silicon-Verified Accuracy:** 54.88% Pass@1 on HumanEval (retaining 64.7% of raw 84.8% baseline capability).
+| Model | Repo | Peak VRAM (Verified) | Runtime Requirement |
+| :--- | :--- | :---: | :--- |
+| **`Qwen3.5-9B`** | [`Qtensor/Qwen3.5-9B-qtensor-GGUF`](https://huggingface.co/Qtensor/Qwen3.5-9B-qtensor-GGUF) | `3.75–5.42 GiB` (`4G` / `6G` + Vision) | Upstream `llama.cpp` |
+| **`Gemma 4 12B-IT`** | [`Qtensor/gemma-4-12b-it-qtensor-GGUF`](https://huggingface.co/Qtensor/gemma-4-12b-it-qtensor-GGUF) | `~8 GiB` | Upstream `llama.cpp` |
+| **`MiniCPM5-15B-A2.5B`** | [`Qtensor/MiniCPM5-15B-A2.5B-qtensor-GGUF`](https://huggingface.co/Qtensor/MiniCPM5-15B-A2.5B-qtensor-GGUF) | `7.80–14.76 GiB` (`+ DSpark-Q8_0`) | `llama.cpp >= b12847` |
+| **`Gemma 4 26B-A4B-IT`** | [`Qtensor/gemma-4-26b-a4b-it-qtensor-GGUF`](https://huggingface.co/Qtensor/gemma-4-26b-a4b-it-qtensor-GGUF) | `~12.54 GiB` | Upstream `llama.cpp` |
+| **`Muse-Glimmer-1.5-30B`** | [`Qtensor/Muse-Glimmer-1.5-30B-qtensor-GGUF`](https://huggingface.co/Qtensor/Muse-Glimmer-1.5-30B-qtensor-GGUF) | `15.49 GiB` (Vision + 32K `q8_0` KV) | `llama.cpp >= b13489` |
 
 ---
 
-## Product Architecture & Tiers
+## Commercial Pilots & Custom Compression
 
-* **Tier 1 (Deterministic Foundation):** Purely analytical, zero-epoch compilation for maximum stability. Decomposes weight matrices in closed form, fitting models within sub-3GB to sub-4GB footprints with zero gradient descent or fine-tuning.
-* **v2.0 Asymmetric (Active R&D):** Advanced scaling pipeline utilizing targeted Knowledge Distillation and boundary LoRA adapters for higher-parameter architectures (such as Llama-3-8B).
-
----
-
-## Quickstart
-
-```bash
-pip install git+https://github.com/Trentzap1/qtensor-engine.git
-```
-
-```python
-from qtensor import QTensorModel
-
-# Load a pre-compiled QTensor Engine model
-model = QTensorModel.from_pretrained("trentzap/QTensor-7B-Enterprise-Edge")
-
-response = model.generate("def quicksort(arr: list[int]) -> list[int]:", max_tokens=128)
-print(response)
-```
+For air-gapped fixed-VRAM (4–16 GB) edge compression sprints, reproducible KLD/PPL/task receipts, and custom GGUF compilation:
+* **Website & Pricing:** [qtensor.com.au/#pricing](https://qtensor.com.au/#pricing)
+* **Contact:** `consult@qtensor.com.au`
+* **Founder:** [Trent Parsons (LinkedIn)](https://www.linkedin.com/in/trent-i-parsons/)
 
 ---
 
-## Enterprise & Technical Due Diligence
+QTensor Australia (`qtensor.com.au`) is an independent Tasmanian edge AI model compression practice operated by Trent Ian Parsons (`ABN 67 960 245 395 · Launceston, Tasmania, Australia`) and is not affiliated with Qtensor Pty Ltd (WA) or Argonne National Laboratory.
 
-The core QTensor compiler (analytical corridor allocation, subspace residual bridging, and proprietary fixed-point runtime kernels) is maintained privately by ZeroFold. 
-
-For institutional venture capital technical diligence packs, commercial licensing, or embedded runtime integration:
-* **Web Portal:** [qtensor.com.au](https://qtensor.com.au)
-* **ZeroFold Practice:** [zerofold.com.au](https://zerofold.com.au) · [zerofold.co/contact](https://zerofold.co/contact)
-* **Leadership Contact:** [Trent Parsons (LinkedIn)](https://www.linkedin.com/in/trent-i-parsons/)
-* **Gated Evaluation Weights:** [Hugging Face Repository](https://huggingface.co/trentzap/QTensor-7B-Enterprise-Edge)
-
----
-
-© 2026 QTensor Pty Ltd. QTensor Edge is developed by [ZeroFold](https://zerofold.com.au). Patent Pending · All Rights Reserved.
+© 2026 QTensor by ZeroFold · Operated by Trent Ian Parsons (`ABN 67 960 245 395`) · All Rights Reserved.
