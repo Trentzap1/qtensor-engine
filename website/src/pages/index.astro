@@ -24,23 +24,84 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "QTensor",
-      "legalName": "Trent Ian Parsons trading as QTensor",
-      "url": "https://qtensor.com.au/",
-      "email": "consult@qtensor.com.au",
-      "description": "Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets with 16,400+ public downloads on Hugging Face.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Launceston",
-        "addressRegion": "TAS",
-        "addressCountry": "AU"
-      },
-      "identifier": "ABN 67 960 245 395",
-      "sameAs": [
-        "https://huggingface.co/Qtensor",
-        "https://zerofold.com.au/",
-        "https://www.linkedin.com/in/trent-i-parsons/"
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://qtensor.com.au/#organization",
+          "name": "QTensor",
+          "legalName": "Trent Ian Parsons trading as QTensor",
+          "url": "https://qtensor.com.au/",
+          "email": "consult@qtensor.com.au",
+          "description": "Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets with 16,400+ public downloads on Hugging Face.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Launceston",
+            "addressRegion": "TAS",
+            "addressCountry": "AU"
+          },
+          "identifier": "ABN 67 960 245 395",
+          "sameAs": [
+            "https://huggingface.co/Qtensor",
+            "https://zerofold.com.au/",
+            "https://www.linkedin.com/in/trent-i-parsons/"
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://qtensor.com.au/#pilots",
+          "name": "QTensor Fixed-Fee Compression Pilots",
+          "serviceType": "Post-Training Quantization & Fixed-VRAM Model Compression",
+          "provider": {
+            "@id": "https://qtensor.com.au/#organization"
+          },
+          "areaServed": "Worldwide",
+          "url": "https://qtensor.com.au/#pilots",
+          "description": "Fixed-scope AUD model compression pilots delivering verified GGUF artifacts, .milp-allocation.txt manifests, and held-out evaluation receipts for client hardware.",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "QTensor Compression Pilot Tiers",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Feasibility Audit",
+                "url": "https://qtensor.com.au/contact/?tier=audit#scoping",
+                "priceCurrency": "AUD",
+                "price": "3500",
+                "description": "5 business days. Baseline FP16/BF16 telemetry on 1 model (<=35B), role-sensitivity risk profile, target VRAM envelope check, and written pass/fail projection memo. Credited in full toward the Fixed-VRAM Pilot within 30 days."
+              },
+              {
+                "@type": "Offer",
+                "name": "Fixed-VRAM Pilot",
+                "url": "https://qtensor.com.au/contact/?tier=pilot#scoping",
+                "priceCurrency": "AUD",
+                "price": "12000",
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "priceCurrency": "AUD",
+                  "price": "12000",
+                  "minPrice": "9000",
+                  "maxPrice": "15000"
+                },
+                "description": "2 weeks. Typical range A$9,000–A$15,000 by model size & eval complexity. 1–2 production GGUFs, disjoint calibration + zero-overlap held-out eval vs. stock Q4_K_M / Q8_0, paired significance test, .milp-allocation.txt manifest, SHA-256 receipts, and llama-server / Ollama deploy config."
+              },
+              {
+                "@type": "Offer",
+                "name": "Refresh & CI Retainer",
+                "url": "https://qtensor.com.au/contact/?tier=retainer#scoping",
+                "priceCurrency": "AUD",
+                "price": "2500",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "priceCurrency": "AUD",
+                  "price": "2500",
+                  "unitCode": "MON",
+                  "billingDuration": 1
+                },
+                "description": "Monthly in advance, cancel any month. Up to 2 re-compressions + regression gate runs per month with consistent .milp-allocation.txt manifests & SHA-256 audit history."
+              }
+            ]
+          }
+        }
       ]
     }
   </script>
@@ -122,8 +183,8 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
         <a href="#try-it" class="hover:text-[#0b0b0b] transition-colors">Try It</a>
         <a href="#how-it-works" class="hover:text-[#0b0b0b] transition-colors">How It Works</a>
         <a href="#models" class="hover:text-[#0b0b0b] transition-colors">Repositories</a>
-        <a href="#pricing" class="hover:text-[#0b0b0b] transition-colors">Pricing</a>
-        <a href="#contact" class="hover:text-[#0b0b0b] transition-colors">Consulting</a>
+        <a href="#pilots" class="hover:text-[#0b0b0b] transition-colors">Pilots</a>
+        <a href="#pricing" class="hover:text-[#0b0b0b] transition-colors">Sprints</a>
         <a href="/contact" class="hover:text-[#0b0b0b] transition-colors">Contact</a>
       </nav>
 
@@ -138,7 +199,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           <span aria-hidden="true" class="text-xs">↗</span>
         </a>
         <a
-          href="#contact"
+          href="#pilots"
           class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-5 py-2.5 rounded-full text-sm font-medium hover:bg-black/85 transition-all shadow-sm active:scale-95"
         >
           <span>Book a Pilot</span>
@@ -181,7 +242,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
               <span aria-hidden="true">↗</span>
             </a>
             <a
-              href="#contact"
+              href="#pilots"
               class="inline-flex items-center gap-2 border border-[#0b0b0b]/25 text-[#0b0b0b] hover:bg-[#0b0b0b]/5 px-7 py-3.5 rounded-full text-base font-medium transition-all"
             >
               <span>Book a Custom Compression Pilot ↓</span>
@@ -942,6 +1003,135 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
       </div>
     </section>
 
+    <!-- 5B. FIXED-FEE COMPRESSION PILOTS (P2 AUD TIERS) -->
+    <section id="pilots" class="py-24 sm:py-28 border-b border-[#0b0b0b]/10 bg-[#faf8f2] scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="max-w-3xl mb-10">
+          <p class="text-xs sm:text-sm font-mono font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
+            Fixed-Fee Compression Pilots
+          </p>
+          <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b]">
+            Compression Pilots
+          </h2>
+          <p class="mt-3 text-base text-[#5b5a55] leading-relaxed">
+            Fixed-scope engagements for engineering teams compiling proprietary or fine-tuned models onto strict GPU or edge-box budgets with full statistical and per-tensor verification.
+          </p>
+          <p class="mt-2 text-xs font-mono text-[#5b5a55]">
+            Fixed-scope fees in AUD. Delivered as verified artifacts for your own hardware — no cloud hosting required.
+          </p>
+        </div>
+
+        <!-- 3-Tier AUD Pricing Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+          <!-- Tier 1: Feasibility Audit -->
+          <div class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-7 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0b0b0b]/5 text-[#0b0b0b] border border-[#0b0b0b]/10">TIER 1 · AUDIT</span>
+                <span class="text-xs font-mono text-[#5b5a55]">5 business days</span>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-medium tracking-tight text-[#0b0b0b]">Feasibility Audit</h3>
+              <div class="mt-3 flex items-baseline gap-2">
+                <span class="text-3xl sm:text-4xl font-mono font-semibold text-[#0b0b0b]">A$3,500</span>
+              </div>
+              <p class="mt-2 text-xs font-mono text-[#5b5a55] leading-relaxed">
+                100% upfront · Credited in full toward the Fixed-VRAM Pilot within 30 days
+              </p>
+              <ul class="mt-6 space-y-3 text-sm text-[#5b5a55] leading-relaxed">
+                <li class="flex items-start gap-2.5"><span class="text-emerald-700 font-bold">•</span><span>Baseline FP16/BF16 telemetry on 1 model (≤35B)</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-emerald-700 font-bold">•</span><span>Role-sensitivity risk profile &amp; target VRAM envelope check</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-emerald-700 font-bold">•</span><span>Written pass/fail projection memo before committing to full compilation</span></li>
+              </ul>
+            </div>
+            <a
+              href="/contact/?tier=audit#scoping"
+              class="mt-8 w-full inline-flex items-center justify-center gap-2 border border-[#0b0b0b]/25 text-[#0b0b0b] hover:bg-[#0b0b0b] hover:text-[#f5f2ea] px-5 py-3.5 rounded-lg text-sm font-medium transition-all"
+            >
+              <span>Book Audit →</span>
+            </a>
+          </div>
+
+          <!-- Tier 2: Fixed-VRAM Pilot (Flagship / Recommended) -->
+          <div class="bg-[#111111] text-[#f5f2ea] border-2 border-[#0b0b0b] rounded-2xl p-7 flex flex-col justify-between shadow-md ring-1 ring-emerald-500/40">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-500 text-[#0b0b0b]">FLAGSHIP · RECOMMENDED</span>
+                <span class="text-xs font-mono text-[#a1a1aa]">2 weeks</span>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-medium tracking-tight text-white">Fixed-VRAM Pilot</h3>
+              <div class="mt-3 flex items-baseline gap-2">
+                <span class="text-3xl sm:text-4xl font-mono font-semibold text-white">A$12,000</span>
+              </div>
+              <p class="mt-2 text-xs font-mono text-[#a1a1aa] leading-relaxed">
+                Typical range A$9,000–A$15,000 by model size &amp; eval complexity · 50% deposit, 50% on verified delivery
+              </p>
+              <ul class="mt-6 space-y-3 text-sm text-[#d4d4d8] leading-relaxed">
+                <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">•</span><span>1–2 production GGUFs (e.g., <code class="font-mono text-white">balanced</code> + <code class="font-mono text-white">compact</code>, or vision <code class="font-mono text-white">mmproj</code>)</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">•</span><span>Disjoint calibration run + zero-overlap held-out eval vs. stock <code class="font-mono text-white">Q4_K_M</code> / <code class="font-mono text-white">Q8_0</code></span></li>
+                <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">•</span><span>Paired significance test, <code class="font-mono text-white">.milp-allocation.txt</code> manifest, and SHA-256 receipts</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">•</span><span>Ready-to-run <code class="font-mono text-white">llama-server</code> / Ollama deployment config</span></li>
+              </ul>
+            </div>
+            <a
+              href="/contact/?tier=pilot#scoping"
+              class="mt-8 w-full inline-flex items-center justify-center gap-2 bg-[#f5f2ea] text-[#0b0b0b] hover:bg-white px-5 py-3.5 rounded-lg text-sm font-semibold transition-all shadow-sm"
+            >
+              <span>Scope a Pilot →</span>
+            </a>
+          </div>
+
+          <!-- Tier 3: Refresh & CI Retainer -->
+          <div class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-7 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0b0b0b]/5 text-[#0b0b0b] border border-[#0b0b0b]/10">TIER 3 · RETAINER</span>
+                <span class="text-xs font-mono text-[#5b5a55]">Monthly in advance</span>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-medium tracking-tight text-[#0b0b0b]">Refresh &amp; CI Retainer</h3>
+              <div class="mt-3 flex items-baseline gap-2">
+                <span class="text-3xl sm:text-4xl font-mono font-semibold text-[#0b0b0b]">A$2,500/mo</span>
+              </div>
+              <p class="mt-2 text-xs font-mono text-[#5b5a55] leading-relaxed">
+                Cancel any month · Priority path to future annual offline licensing
+              </p>
+              <ul class="mt-6 space-y-3 text-sm text-[#5b5a55] leading-relaxed">
+                <li class="flex items-start gap-2.5"><span class="text-emerald-700 font-bold">•</span><span>Up to 2 re-compressions + regression gate runs per month</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-emerald-700 font-bold">•</span><span>Triggered whenever you ship a new fine-tune or base-model bump</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-emerald-700 font-bold">•</span><span>Consistent <code class="font-mono text-[#0b0b0b]">.milp-allocation.txt</code> manifests &amp; SHA-256 audit history across releases</span></li>
+              </ul>
+            </div>
+            <a
+              href="/contact/?tier=retainer#scoping"
+              class="mt-8 w-full inline-flex items-center justify-center gap-2 border border-[#0b0b0b]/25 text-[#0b0b0b] hover:bg-[#0b0b0b] hover:text-[#f5f2ea] px-5 py-3.5 rounded-lg text-sm font-medium transition-all"
+            >
+              <span>Discuss Retainer →</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Scope & IP Guardrails Strip -->
+        <div class="mt-8 bg-white border border-[#0b0b0b]/12 rounded-2xl p-6 sm:p-7 shadow-sm">
+          <div class="text-[11px] font-mono font-semibold uppercase tracking-widest text-[#5b5a55] mb-4">
+            Scope &amp; IP Guardrails
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-xs sm:text-sm text-[#5b5a55] leading-relaxed">
+            <div>
+              <strong class="text-[#0b0b0b] block mb-1">Standard runtimes included</strong>
+              Tier 2 covers standard <code class="font-mono text-xs text-[#0b0b0b]">llama.cpp</code> / Ollama-compatible architectures (<code class="font-mono text-xs text-[#0b0b0b]">Qwen</code>, <code class="font-mono text-xs text-[#0b0b0b]">Gemma</code>, <code class="font-mono text-xs text-[#0b0b0b]">Llama</code>, <code class="font-mono text-xs text-[#0b0b0b]">Ministral</code>/decision models). Custom runtime forks or bespoke ASVD/low-rank factorization R&amp;D are quoted separately.
+            </div>
+            <div class="md:border-l md:border-[#0b0b0b]/10 md:pl-5">
+              <strong class="text-[#0b0b0b] block mb-1">Closed solver, open receipts</strong>
+              You receive compiled weights, <code class="font-mono text-xs text-[#0b0b0b]">.milp-allocation.txt</code> manifests, eval receipts, and deploy configs. Proprietary Fisher-MILP solver code remains QTensor IP.
+            </div>
+            <div class="md:border-l md:border-[#0b0b0b]/10 md:pl-5">
+              <strong class="text-[#0b0b0b] block mb-1">Data &amp; license hygiene</strong>
+              Send synthetic or redacted calibration samples by default. Clients confirm their base-model license permits commercial derivatives.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 6. SELF-SERVE PRICING & STRIPE CHECKOUT -->
     <section id="pricing" class="py-24 sm:py-28 border-b border-[#0b0b0b]/10 bg-[#f5f2ea] scroll-mt-20">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
@@ -1288,8 +1478,8 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           <a href="#try-it" class="hover:text-[#0b0b0b] transition-colors">Try It</a>
           <a href="#how-it-works" class="hover:text-[#0b0b0b] transition-colors">How It Works</a>
           <a href="#models" class="hover:text-[#0b0b0b] transition-colors">Repositories</a>
-          <a href="#pricing" class="hover:text-[#0b0b0b] transition-colors">Pricing</a>
-          <a href="#contact" class="hover:text-[#0b0b0b] transition-colors">Consulting</a>
+          <a href="#pilots" class="hover:text-[#0b0b0b] transition-colors">Pilots</a>
+          <a href="#pricing" class="hover:text-[#0b0b0b] transition-colors">Sprints</a>
           <a href="/contact" class="hover:text-[#0b0b0b] transition-colors">Contact</a>
           <a href="https://huggingface.co/Qtensor" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b0b0b] transition-colors">Hugging Face ↗</a>
           <a href="https://www.linkedin.com/in/trent-i-parsons/" target="_blank" rel="noopener noreferrer" class="hover:text-[#0b0b0b] transition-colors">LinkedIn ↗</a>

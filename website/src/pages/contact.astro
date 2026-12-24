@@ -83,8 +83,8 @@
         <a href="/#releases" class="hover:text-[#0b0b0b] transition-colors">Releases</a>
         <a href="/#try-it" class="hover:text-[#0b0b0b] transition-colors">Try It</a>
         <a href="/#how-it-works" class="hover:text-[#0b0b0b] transition-colors">How It Works</a>
-        <a href="/#pricing" class="hover:text-[#0b0b0b] transition-colors">Pricing</a>
-        <a href="/#contact" class="hover:text-[#0b0b0b] transition-colors">Consulting</a>
+        <a href="/#pilots" class="hover:text-[#0b0b0b] transition-colors">Pilots</a>
+        <a href="/#pricing" class="hover:text-[#0b0b0b] transition-colors">Sprints</a>
         <a href="/contact" class="text-[#0b0b0b] font-semibold border-b-2 border-[#0b0b0b] pb-0.5">Contact</a>
         <a
           href="https://www.linkedin.com/in/trent-i-parsons/"
@@ -108,10 +108,10 @@
           <span aria-hidden="true" class="text-xs">↗</span>
         </a>
         <a
-          href="#contact"
+          href="#scoping"
           class="inline-flex items-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] px-5 py-2.5 rounded-full text-sm font-medium hover:bg-black/85 transition-all shadow-sm active:scale-95"
         >
-          <span>Book a Pilot</span>
+          <span>Scope a Pilot</span>
           <span aria-hidden="true" class="text-xs">↓</span>
         </a>
       </div>
@@ -239,21 +239,51 @@
       </div>
     </section>
 
-    <!-- DIRECT INLINE PILOT FORM SECTION -->
-    <section id="contact" class="py-20 sm:py-24 border-b border-[#0b0b0b]/10 bg-[#faf8f2] scroll-mt-20">
+    <!-- PILOT SCOPING INTAKE SECTION -->
+    <section id="scoping" class="py-20 sm:py-24 border-b border-[#0b0b0b]/10 bg-[#faf8f2] scroll-mt-20">
+      <span id="contact" class="scroll-mt-24"></span>
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
 
-          <!-- Left Column: Info + Dark Callout -->
+          <!-- Left Column: 3-Tier AUD Mini-Summary + Dark Callout -->
           <div class="lg:col-span-5 space-y-6">
             <div>
-              <p class="text-xs font-mono uppercase tracking-widest text-[#5b5a55] mb-2">Custom Compression Pilots</p>
+              <p class="text-xs font-mono uppercase tracking-widest text-[#5b5a55] mb-2">Fixed-Fee Compression Pilots</p>
               <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b] leading-tight">
-                Book a Custom Compression Pilot
+                Pilot Scoping Intake
               </h2>
               <p class="mt-4 text-base text-[#5b5a55] leading-relaxed">
-                Share your base or fine-tuned model family, target VRAM ceiling (4 GB, 6 GB, 8 GB, or 16 GB), and evaluation gates to scope a Role-Constrained Fisher-MILP pilot.
+                Share your model family, target VRAM ceiling, and evaluation readiness. Fixed-scope fees in AUD, delivered as verified artifacts for your own hardware — no cloud hosting required.
               </p>
+            </div>
+
+            <!-- Compact 3-Tier AUD Mini-Summary -->
+            <div class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-6 space-y-4 shadow-sm">
+              <div class="flex items-center justify-between text-[11px] font-mono uppercase tracking-widest text-[#5b5a55] pb-2 border-b border-[#0b0b0b]/10">
+                <span>AUD Fixed-Fee Tiers</span>
+                <a href="/#pilots" class="text-[#0b0b0b] underline hover:opacity-75">Full Scope ↗</a>
+              </div>
+              <div class="flex items-baseline justify-between gap-3">
+                <div>
+                  <div class="text-sm font-semibold text-[#0b0b0b]">1. Feasibility Audit</div>
+                  <div class="text-xs text-[#5b5a55]">5 business days · Credited in full within 30 days</div>
+                </div>
+                <span class="font-mono text-sm font-semibold text-[#0b0b0b] shrink-0">A$3,500</span>
+              </div>
+              <div class="flex items-baseline justify-between gap-3 pt-3 border-t border-[#0b0b0b]/10">
+                <div>
+                  <div class="text-sm font-semibold text-[#0b0b0b]">2. Fixed-VRAM Pilot <span class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-900 ml-1">RECOMMENDED</span></div>
+                  <div class="text-xs text-[#5b5a55]">2 weeks · Typical A$9,000–A$15,000 · 50/50 split</div>
+                </div>
+                <span class="font-mono text-sm font-semibold text-[#0b0b0b] shrink-0">A$12,000</span>
+              </div>
+              <div class="flex items-baseline justify-between gap-3 pt-3 border-t border-[#0b0b0b]/10">
+                <div>
+                  <div class="text-sm font-semibold text-[#0b0b0b]">3. Refresh &amp; CI Retainer</div>
+                  <div class="text-xs text-[#5b5a55]">Monthly in advance · Up to 2 refreshes/mo</div>
+                </div>
+                <span class="font-mono text-sm font-semibold text-[#0b0b0b] shrink-0">A$2,500/mo</span>
+              </div>
             </div>
 
             <div class="bg-[#0b0b0b] text-[#f5f2ea] rounded-2xl p-7">
@@ -284,16 +314,44 @@
             </div>
           </div>
 
-          <!-- Right Column: Inline Form -->
+          <!-- Right Column: Pilot Scoping Intake Form -->
           <div class="lg:col-span-7 bg-white border border-[#0b0b0b]/12 rounded-2xl p-6 sm:p-8 shadow-sm">
-            <p class="text-xs font-mono uppercase tracking-widest text-[#5b5a55] mb-1">Direct Pilot Intake</p>
-            <h3 class="text-2xl font-normal tracking-tight text-[#0b0b0b] mb-2">Send Target Model &amp; VRAM Envelope</h3>
+            <p class="text-xs font-mono uppercase tracking-widest text-[#5b5a55] mb-1">Direct Pilot Scoping</p>
+            <h3 class="text-2xl font-normal tracking-tight text-[#0b0b0b] mb-2">Submit Your Target Model &amp; VRAM Spec</h3>
             <p class="text-xs font-mono text-[#5b5a55] mb-6">
               Prefer direct email? <a href="mailto:consult@qtensor.com.au" class="text-[#0b0b0b] underline hover:opacity-75">consult@qtensor.com.au</a>
             </p>
 
             <form id="consult-form" action="https://formsubmit.co/ajax/consult@qtensor.com.au" method="POST" class="space-y-4">
+              <!-- 1. Selected Engagement -->
+              <div>
+                <label for="scoping-tier" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Selected Engagement *</label>
+                <select
+                  id="scoping-tier"
+                  name="tier"
+                  required
+                  class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                >
+                  <option value="audit">Feasibility Audit — A$3,500 (5 business days)</option>
+                  <option value="pilot" selected>Fixed-VRAM Pilot — A$12,000 (2 weeks)</option>
+                  <option value="retainer">Refresh &amp; CI Retainer — A$2,500/mo</option>
+                  <option value="custom">Custom Architecture / Unsure</option>
+                </select>
+              </div>
+
+              <!-- 2. Name & Work Email -->
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="scoping-name" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Name *</label>
+                  <input
+                    id="scoping-name"
+                    name="Name"
+                    type="text"
+                    required
+                    placeholder="Alex Chen"
+                    class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                  />
+                </div>
                 <div>
                   <label for="consult-email" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Work Email *</label>
                   <input
@@ -305,52 +363,160 @@
                     class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
                   />
                 </div>
+              </div>
+
+              <!-- 3. Company / Organization & Country -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="consult-org" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Organisation *</label>
+                  <label for="consult-org" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Company / Organization *</label>
                   <input
                     id="consult-org"
-                    name="Organisation"
+                    name="Company / Organization"
                     type="text"
                     required
                     placeholder="Engineering / AI / Hardware Team"
                     class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
                   />
                 </div>
+                <div>
+                  <label for="scoping-country" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Country</label>
+                  <input
+                    id="scoping-country"
+                    name="Country"
+                    type="text"
+                    placeholder="e.g. Australia, United States, Germany"
+                    class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                  />
+                </div>
               </div>
 
+              <!-- 4. Base Model & Parameter Count + Vision checkbox -->
               <div>
-                <label for="consult-hw" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Target Hardware &amp; VRAM Budget</label>
+                <label for="scoping-model" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Base Model &amp; Parameter Count *</label>
                 <input
-                  id="consult-hw"
-                  name="Target Hardware"
+                  id="scoping-model"
+                  name="Base Model & Parameter Count"
                   type="text"
-                  placeholder="e.g. 6 GB laptop GPU, 8 GB Windows GPU, RTX 5080 (16 GB), on-prem edge"
+                  required
+                  placeholder="e.g. Qwen 3.5 9B, Llama 3.1 8B, Ministral 8B, fine-tune"
                   class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
                 />
+                <label class="mt-2.5 flex items-center gap-2.5 text-xs text-[#5b5a55] cursor-pointer">
+                  <input
+                    id="scoping-vision"
+                    name="Multimodal / Vision (mmproj) needed"
+                    type="checkbox"
+                    class="h-4 w-4 rounded border-[#0b0b0b]/30 text-[#0b0b0b] focus:ring-[#0b0b0b]"
+                  />
+                  <span>Multimodal / Vision (<code class="font-mono text-[#0b0b0b]">mmproj</code>) needed</span>
+                </label>
               </div>
 
+              <!-- 5 & 7. Target Hardware & Eval Readiness -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="consult-hw" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Target Hardware &amp; VRAM Ceiling *</label>
+                  <select
+                    id="consult-hw"
+                    name="Target Hardware & VRAM Ceiling"
+                    required
+                    class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                  >
+                    <option value="6 GB">6 GB VRAM</option>
+                    <option value="8 GB">8 GB VRAM</option>
+                    <option value="12 GB">12 GB VRAM</option>
+                    <option value="16 GB" selected>16 GB VRAM</option>
+                    <option value="24 GB">24 GB VRAM</option>
+                    <option value="CPU / Edge box">CPU / Edge box</option>
+                    <option value="Other — specify below">Other — specify below</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="scoping-eval" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Evaluation &amp; Calibration Readiness</label>
+                  <select
+                    id="scoping-eval"
+                    name="Evaluation & Calibration Readiness"
+                    class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
+                  >
+                    <option value="Synthetic / redacted samples ready">Synthetic / redacted samples ready</option>
+                    <option value="Held-out eval suite available">Held-out eval suite available</option>
+                    <option value="Need help scoping eval gate">Need help scoping eval gate</option>
+                    <option value="Not sure yet">Not sure yet</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- 6. Primary Goal -->
+              <fieldset class="border border-[#0b0b0b]/12 rounded-lg p-4 bg-[#faf8f2]/70">
+                <legend class="text-xs font-mono uppercase tracking-wider text-[#5b5a55] px-1">Primary Goal</legend>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-1 text-xs sm:text-sm text-[#0b0b0b]">
+                  <label class="flex items-start gap-2 cursor-pointer">
+                    <input type="checkbox" name="Primary Goal" value="Fit smaller GPU / cut cloud bill" class="mt-0.5 h-4 w-4 rounded border-[#0b0b0b]/30 text-[#0b0b0b]" />
+                    <span>Fit smaller GPU / cut cloud bill</span>
+                  </label>
+                  <label class="flex items-start gap-2 cursor-pointer">
+                    <input type="checkbox" name="Primary Goal" value="Air-gapped / on-premise deployment" class="mt-0.5 h-4 w-4 rounded border-[#0b0b0b]/30 text-[#0b0b0b]" />
+                    <span>Air-gapped / on-premise deployment</span>
+                  </label>
+                  <label class="flex items-start gap-2 cursor-pointer">
+                    <input type="checkbox" name="Primary Goal" value="Recover accuracy/calibration vs. Q4_K_M" class="mt-0.5 h-4 w-4 rounded border-[#0b0b0b]/30 text-[#0b0b0b]" />
+                    <span>Recover accuracy/calibration vs. Q4_K_M</span>
+                  </label>
+                  <label class="flex items-start gap-2 cursor-pointer">
+                    <input type="checkbox" name="Primary Goal" value="Faster decode / latency" class="mt-0.5 h-4 w-4 rounded border-[#0b0b0b]/30 text-[#0b0b0b]" />
+                    <span>Faster decode / latency</span>
+                  </label>
+                  <label class="flex items-start gap-2 cursor-pointer sm:col-span-2">
+                    <input type="checkbox" name="Primary Goal" value="Multimodal / vision fit" class="mt-0.5 h-4 w-4 rounded border-[#0b0b0b]/30 text-[#0b0b0b]" />
+                    <span>Multimodal / vision fit</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- 8. Timeline & Notes -->
               <div>
-                <label for="consult-notes" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Model &amp; Evaluation Requirements</label>
+                <label for="consult-notes" class="block text-xs font-mono uppercase tracking-wider text-[#5b5a55] mb-1.5">Timeline &amp; Notes</label>
                 <textarea
                   id="consult-notes"
-                  name="Project Notes"
+                  name="Timeline & Notes"
                   rows="3"
-                  placeholder="Base/fine-tuned model family, context window, vision/tool requirements, accuracy or latency gates..."
+                  placeholder="Target ship date, context length, tool-calling requirements, baseline quant to beat, or hardware specifics..."
                   class="w-full px-4 py-2.5 bg-[#faf8f2] border border-[#0b0b0b]/15 rounded-lg text-sm text-[#0b0b0b] focus:outline-none focus:ring-1 focus:ring-[#0b0b0b]"
                 ></textarea>
               </div>
 
-              <button
-                type="submit"
-                id="btn-submit-consult"
-                class="w-full mt-2 inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] py-3.5 rounded-lg text-sm font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
-              >
-                <span>Book a Custom Compression Pilot</span>
-                <span aria-hidden="true">↗</span>
-              </button>
+              <!-- 9. Required Confirmation Checkbox -->
+              <label class="flex items-start gap-2.5 text-xs text-[#5b5a55] bg-[#faf8f2] border border-[#0b0b0b]/12 rounded-lg p-3.5 cursor-pointer leading-relaxed">
+                <input
+                  id="scoping-hygiene-confirm"
+                  name="Summary Specs Only Confirmation"
+                  type="checkbox"
+                  required
+                  class="mt-0.5 h-4 w-4 shrink-0 rounded border-[#0b0b0b]/30 text-[#0b0b0b] focus:ring-[#0b0b0b]"
+                />
+                <span>This inquiry contains summary specs only — no proprietary weights, API keys, or regulated/personal customer data. *</span>
+              </label>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                <button
+                  type="submit"
+                  id="btn-submit-consult"
+                  class="flex-1 inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] py-3.5 px-5 rounded-lg text-sm font-medium hover:bg-black/85 transition-all cursor-pointer shadow-sm active:scale-95"
+                >
+                  <span>Submit Scoping Inquiry</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
+                <button
+                  type="button"
+                  id="btn-copy-draft"
+                  class="inline-flex items-center justify-center gap-2 border border-[#0b0b0b]/25 text-[#0b0b0b] py-3.5 px-4 rounded-lg text-xs font-mono hover:bg-[#0b0b0b]/5 transition-all cursor-pointer"
+                >
+                  <span>Copy Summary to Clipboard</span>
+                </button>
+              </div>
 
               <p class="text-xs text-[#5b5a55] font-mono leading-relaxed">
-                Your inquiry is routed directly to <a href="mailto:consult@qtensor.com.au" class="underline text-[#0b0b0b] hover:opacity-80">consult@qtensor.com.au</a>.
+                Your inquiry is routed directly to <a href="mailto:consult@qtensor.com.au" class="underline text-[#0b0b0b] hover:opacity-80">consult@qtensor.com.au</a> via FormSubmit.
               </p>
             </form>
 
@@ -358,9 +524,9 @@
               <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-[#0b0b0b] text-[#f5f2ea] flex items-center justify-center font-mono text-xl">
                 ✓
               </div>
-              <h4 class="text-xl font-medium text-[#0b0b0b] mb-2">Pilot Request Received</h4>
+              <h4 class="text-xl font-medium text-[#0b0b0b] mb-2">Pilot Scoping Request Received</h4>
               <p class="text-xs text-[#5b5a55] leading-relaxed mb-6 max-w-md mx-auto">
-                Your compression pilot inquiry has been submitted to consult@qtensor.com.au. We will follow up regarding your target model, VRAM ceiling, and held-out benchmark gates.
+                Your scoping inquiry has been submitted to consult@qtensor.com.au. We will respond with scope confirmation, VRAM feasibility notes, and next steps.
               </p>
               <div class="flex flex-col sm:flex-row gap-3 justify-center">
                 <button
@@ -368,7 +534,7 @@
                   id="btn-copy-consult-info"
                   class="inline-flex items-center justify-center gap-2 border border-[#0b0b0b]/20 text-[#0b0b0b] px-5 py-2.5 rounded-lg text-xs font-mono hover:bg-[#0b0b0b]/5 transition-all cursor-pointer"
                 >
-                  <span>Copy Request Summary</span>
+                  <span>Copy Summary to Clipboard</span>
                 </button>
                 <button
                   type="button"
@@ -439,12 +605,74 @@
       });
     }
 
+    const TIER_LABELS = {
+      audit: 'Feasibility Audit — A$3,500 (5 business days)',
+      pilot: 'Fixed-VRAM Pilot — A$12,000 (2 weeks)',
+      retainer: 'Refresh & CI Retainer — A$2,500/mo',
+      custom: 'Custom Architecture / Unsure',
+    };
+
+    const tierSelect = document.getElementById('scoping-tier');
+    const urlParams = new URLSearchParams(window.location.search);
+    const tierParam = (urlParams.get('tier') || '').toLowerCase();
+    if (tierSelect && tierParam && Object.prototype.hasOwnProperty.call(TIER_LABELS, tierParam)) {
+      tierSelect.value = tierParam;
+    }
+
     const form = document.getElementById('consult-form');
     const conf = document.getElementById('consult-confirmation');
     const submitBtn = document.getElementById('btn-submit-consult');
     const copyBtn = document.getElementById('btn-copy-consult-info');
+    const copyDraftBtn = document.getElementById('btn-copy-draft');
     const resetBtn = document.getElementById('btn-reset-consult');
     let lastSummary = '';
+
+    function collectScopingData() {
+      const tierKey = tierSelect?.value || 'pilot';
+      const tierLabel = TIER_LABELS[tierKey] || tierKey;
+      const name = document.getElementById('scoping-name')?.value || '';
+      const email = document.getElementById('consult-email')?.value || '';
+      const org = document.getElementById('consult-org')?.value || '';
+      const country = document.getElementById('scoping-country')?.value || 'Not specified';
+      const model = document.getElementById('scoping-model')?.value || '';
+      const vision = Boolean(document.getElementById('scoping-vision')?.checked);
+      const hw = document.getElementById('consult-hw')?.value || 'Not specified';
+      const evalReady = document.getElementById('scoping-eval')?.value || 'Not specified';
+      const goals = Array.from(document.querySelectorAll('input[name="Primary Goal"]:checked')).map((el) => el.value);
+      const notes = document.getElementById('consult-notes')?.value || '';
+      const hygieneConfirmed = Boolean(document.getElementById('scoping-hygiene-confirm')?.checked);
+
+      const summary = [
+        'QTensor Pilot Scoping Inquiry',
+        `Selected Engagement: ${tierLabel}`,
+        `Name: ${name}`,
+        `Work Email: ${email}`,
+        `Company / Organization: ${org}`,
+        `Country: ${country}`,
+        `Base Model & Parameter Count: ${model}`,
+        `Multimodal / Vision (mmproj): ${vision ? 'Yes' : 'No'}`,
+        `Target Hardware & VRAM Ceiling: ${hw}`,
+        `Primary Goals: ${goals.length ? goals.join('; ') : 'Not specified'}`,
+        `Evaluation & Calibration Readiness: ${evalReady}`,
+        notes ? `Timeline & Notes: ${notes}` : '',
+        `Summary Specs Only Confirmed: ${hygieneConfirmed ? 'Yes' : 'No'}`,
+        `Timestamp: ${new Date().toISOString()}`
+      ].filter(Boolean).join('\n');
+
+      return { tierKey, tierLabel, name, email, org, country, model, vision, hw, evalReady, goals, notes, hygieneConfirmed, summary };
+    }
+
+    if (copyDraftBtn) {
+      copyDraftBtn.addEventListener('click', () => {
+        const data = collectScopingData();
+        copyToClipboard(data.summary).then(() => {
+          copyDraftBtn.innerHTML = '<span>Copied!</span>';
+          setTimeout(() => {
+            copyDraftBtn.innerHTML = '<span>Copy Summary to Clipboard</span>';
+          }, 1800);
+        });
+      });
+    }
 
     if (form && conf) {
       form.addEventListener('submit', async (e) => {
@@ -455,30 +683,25 @@
           submitBtn.innerHTML = '<span>Submitting...</span>';
         }
 
-        const email = document.getElementById('consult-email')?.value || '';
-        const org = document.getElementById('consult-org')?.value || '';
-        const hw = document.getElementById('consult-hw')?.value || 'Not specified';
-        const notes = document.getElementById('consult-notes')?.value || '';
-
-        lastSummary = [
-          'QTensor Custom Compression Pilot Request',
-          `Email: ${email}`,
-          `Organisation: ${org}`,
-          `Target Hardware: ${hw}`,
-          notes ? `Notes: ${notes}` : '',
-          `Timestamp: ${new Date().toISOString()}`
-        ].filter(Boolean).join('\n');
+        const data = collectScopingData();
+        lastSummary = data.summary;
 
         const payload = {
-          'Work Email': email,
-          'Organisation': org,
-          'Target Hardware': hw,
-          ...(notes ? { 'Project Notes': notes } : {}),
-          email: email,
-          organisation: org,
-          targetHardware: hw,
-          _replyto: email,
-          _subject: `QTensor Custom Compression Pilot - ${org}`
+          'Selected Engagement': data.tierLabel,
+          'Name': data.name,
+          'Work Email': data.email,
+          'Company / Organization': data.org,
+          'Country': data.country,
+          'Base Model & Parameter Count': data.model,
+          'Multimodal / Vision (mmproj)': data.vision ? 'Yes' : 'No',
+          'Target Hardware & VRAM Ceiling': data.hw,
+          'Primary Goals': data.goals.length ? data.goals.join('; ') : 'Not specified',
+          'Evaluation & Calibration Readiness': data.evalReady,
+          ...(data.notes ? { 'Timeline & Notes': data.notes } : {}),
+          'Summary Specs Only Confirmed': data.hygieneConfirmed ? 'Yes' : 'No',
+          email: data.email,
+          _replyto: data.email,
+          _subject: `QTensor Scoping [${data.tierLabel}] - ${data.org || data.name}`
         };
 
         try {
@@ -497,11 +720,11 @@
             conf.classList.remove('hidden');
           } else {
             console.error('Submission failed with status:', response.status);
-            alert('Submission failed with status ' + response.status + '. Please try again or email consult@qtensor.com.au directly.');
+            alert('Submission failed with status ' + response.status + '. Please copy your summary and email consult@qtensor.com.au directly.');
           }
         } catch (err) {
           console.error('Submission error:', err);
-          alert('Network error submitting request. Please try again or email consult@qtensor.com.au directly.');
+          alert('Network error submitting request. Please copy your summary and email consult@qtensor.com.au directly.');
         } finally {
           if (submitBtn) {
             submitBtn.disabled = false;
@@ -516,7 +739,7 @@
         copyToClipboard(lastSummary).then(() => {
           copyBtn.innerHTML = '<span>Copied to Clipboard!</span>';
           setTimeout(() => {
-            copyBtn.innerHTML = '<span>Copy Request Summary</span>';
+            copyBtn.innerHTML = '<span>Copy Summary to Clipboard</span>';
           }, 1800);
         });
       });
