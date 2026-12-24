@@ -98,6 +98,18 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
                   "billingDuration": 1
                 },
                 "description": "Monthly in advance, cancel any month. Up to 2 re-compressions + regression gate runs per month with consistent .milp-allocation.txt manifests & SHA-256 audit history."
+              },
+              {
+                "@type": "Offer",
+                "name": "Enterprise Multi-Model / Custom Runtime Engagements",
+                "url": "https://qtensor.com.au/contact/?tier=custom#scoping",
+                "priceCurrency": "AUD",
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "priceCurrency": "AUD",
+                  "minPrice": "25000"
+                },
+                "description": "Above single-model pilots: models >35B, multi-tier hardware SKUs, non-standard runtime forks, bespoke ASVD/low-rank R&D, or formal MSA/security procurement."
               }
             ]
           }
@@ -1132,18 +1144,18 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
       </div>
     </section>
 
-    <!-- 6. SELF-SERVE PRICING & STRIPE CHECKOUT -->
+    <!-- 6. SELF-SERVE USD SPRINTS & ENTERPRISE MULTI-MODEL SCOPE -->
     <section id="pricing" class="py-24 sm:py-28 border-b border-[#0b0b0b]/10 bg-[#f5f2ea] scroll-mt-20">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div class="max-w-3xl mb-8">
           <p class="text-xs sm:text-sm font-mono font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
-            Self-Serve Sprints &amp; Enterprise Pilots
+            Self-Serve USD Packs &amp; Enterprise Multi-Model Scope
           </p>
           <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b]">
-            Fixed-Price Compression &amp; Verification
+            Self-Serve 48-Hour Sprints (USD) &amp; Enterprise Scope
           </h2>
           <p class="mt-3 text-base text-[#5b5a55] leading-relaxed">
-            Order a 48-hour diagnostic, private pure-PTQ sprint, or full enterprise pilot. Zero retraining, zero custom runtime forks, and deterministic before-vs-after proof.
+            The three Stripe cards below (<span class="font-mono text-[#0b0b0b]">US$299</span> / <span class="font-mono text-[#0b0b0b]">US$495</span> / <span class="font-mono text-[#0b0b0b]">US$1,495</span>) are fixed-pack self-serve 48-hour runs billed in <strong class="text-[#0b0b0b]">USD</strong>. Looking for a full custom engagement on your own fine-tuned model? See <a href="#pilots" class="text-[#0b0b0b] underline underline-offset-4 hover:opacity-75 font-medium">Fixed-Fee Compression Pilots (AUD) ↑</a> above.
           </p>
           <div class="mt-6">
             <a
@@ -1249,30 +1261,30 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
             </a>
           </div>
 
-          <!-- Card 4: Enterprise Fixed-Outcome Pilot -->
+          <!-- Card 4: Enterprise Multi-Model / Custom Runtime Engagements -->
           <div class="bg-white border border-[#0b0b0b]/12 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
             <div>
               <div class="flex items-center justify-between gap-2 mb-4">
-                <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0b0b0b]/5 text-[#0b0b0b] border border-[#0b0b0b]/10">3-WEEK SOW</span>
+                <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0b0b0b]/5 text-[#0b0b0b] border border-[#0b0b0b]/10">ENTERPRISE · MSA</span>
                 <span class="text-xs font-mono text-[#5b5a55]">Invoice / SOW</span>
               </div>
-              <h3 class="text-xl font-medium tracking-tight text-[#0b0b0b]">Enterprise Fixed-Outcome Pilot</h3>
+              <h3 class="text-xl font-medium tracking-tight text-[#0b0b0b]">Enterprise Multi-Model / Custom Runtime</h3>
               <div class="mt-3 flex items-baseline gap-2">
                 <span class="text-2xl sm:text-3xl font-mono font-semibold text-[#0b0b0b]">From A$25,000</span>
               </div>
-              <ul class="mt-5 space-y-2.5 text-xs sm:text-sm text-[#5b5a55] leading-relaxed">
-                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Multi-tier hardware SKUs (Jetson Orin, DGX Spark, RTX/L40S) &amp; &gt;32B models</span></li>
-                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Full held-out MATH-500, HumanEval &amp; custom domain evaluation</span></li>
-                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Paired two-sided exact McNemar statistical receipts</span></li>
-                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Complete <strong class="text-[#0b0b0b]">5-Page SOW Milestone Verification PDF</strong></span></li>
-                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Fixed-fee Gate-Pass Guarantee (50% start / 50% on verified gate pass)</span></li>
+              <p class="mt-1.5 text-[11px] font-mono text-[#5b5a55]">Above single-model A$12,000 pilots</p>
+              <ul class="mt-4 space-y-2.5 text-xs sm:text-sm text-[#5b5a55] leading-relaxed">
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Models &gt;35B, multi-model fleets, or multi-tier hardware SKUs (Jetson Orin, DGX Spark, RTX/L40S)</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Non-standard runtime forks or bespoke ASVD / low-rank factorization R&amp;D</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Full held-out eval + paired exact McNemar receipts &amp; 5-Page SOW Verification PDF</span></li>
+                <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">•</span><span>Formal MSA / security procurement &amp; Gate-Pass milestone billing (50/50)</span></li>
               </ul>
             </div>
             <a
-              href="#contact"
+              href="/contact/?tier=custom#scoping"
               class="mt-6 w-full inline-flex items-center justify-center gap-2 bg-[#0b0b0b] text-[#f5f2ea] hover:bg-black/85 px-4 py-3 rounded-lg text-sm font-medium transition-all"
             >
-              <span>Scope Enterprise Pilot ↓</span>
+              <span>Scope Enterprise Engagement →</span>
             </a>
           </div>
         </div>
