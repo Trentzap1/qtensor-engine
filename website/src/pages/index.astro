@@ -10,17 +10,17 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>QTensor — Fixed-VRAM LLM &amp; GGUF Compression (4–16 GB GPUs)</title>
-  <meta name="description" content="Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets. 16,400+ Hugging Face downloads across MiniCPM5-15B, Muse-Glimmer-1.5-30B, Nemotron-3.5-Decision-8B, Qwen3.5-9B &amp; Gemma 4." />
+  <meta name="description" content="Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets. 18,300+ Hugging Face downloads (as of Dec 2026) across Qwen4-35B-A3B, MiniCPM5-15B, Muse-Glimmer-1.5-30B, Nemotron-3.5-Decision-8B, Qwen3.5-9B &amp; Gemma 4." />
 
   <!-- Open Graph / Twitter Meta Tags -->
   <meta property="og:title" content="QTensor — Fixed-VRAM LLM &amp; GGUF Compression (4–16 GB GPUs)" />
-  <meta property="og:description" content="Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets. 16,400+ Hugging Face downloads across MiniCPM5-15B, Muse-Glimmer-1.5-30B, Nemotron-3.5-Decision-8B, Qwen3.5-9B &amp; Gemma 4." />
+  <meta property="og:description" content="Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets. 18,300+ Hugging Face downloads (as of Dec 2026) across Qwen4-35B-A3B, MiniCPM5-15B, Muse-Glimmer-1.5-30B, Nemotron-3.5-Decision-8B, Qwen3.5-9B &amp; Gemma 4." />
   <meta property="og:url" content="https://qtensor.com.au/" />
   <meta property="og:site_name" content="QTensor" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="QTensor — Fixed-VRAM LLM &amp; GGUF Compression (4–16 GB GPUs)" />
-  <meta name="twitter:description" content="Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets. 16,400+ Hugging Face downloads across MiniCPM5-15B, Muse-Glimmer-1.5-30B, Nemotron-3.5-Decision-8B, Qwen3.5-9B &amp; Gemma 4." />
+  <meta name="twitter:description" content="Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets. 18,300+ Hugging Face downloads (as of Dec 2026) across Qwen4-35B-A3B, MiniCPM5-15B, Muse-Glimmer-1.5-30B, Nemotron-3.5-Decision-8B, Qwen3.5-9B &amp; Gemma 4." />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -32,7 +32,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           "legalName": "Trent Ian Parsons trading as QTensor",
           "url": "https://qtensor.com.au/",
           "email": "consult@qtensor.com.au",
-          "description": "Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets with 16,400+ public downloads on Hugging Face.",
+          "description": "Deterministic Role-Constrained Fisher-MILP pure-PTQ GGUF compression for strict 4–16 GB VRAM budgets with 18,300+ public downloads on Hugging Face (as of Dec 2026).",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Launceston",
@@ -195,6 +195,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
         <a href="#try-it" class="hover:text-[#0b0b0b] transition-colors">Try It</a>
         <a href="#how-it-works" class="hover:text-[#0b0b0b] transition-colors">How It Works</a>
         <a href="#models" class="hover:text-[#0b0b0b] transition-colors">Repositories</a>
+        <a href="#verify-qcert" class="hover:text-[#0b0b0b] transition-colors">Verify .qcert</a>
         <a href="#pilots" class="hover:text-[#0b0b0b] transition-colors">Pilots</a>
         <a href="#pricing" class="hover:text-[#0b0b0b] transition-colors">Sprints</a>
         <a href="/contact" class="hover:text-[#0b0b0b] transition-colors">Contact</a>
@@ -293,10 +294,10 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
 
           <div class="py-8 sm:px-6 lg:last:pr-0">
             <div class="text-3xl sm:text-4xl font-light tracking-tight text-[#0b0b0b] font-mono">
-              16,400+
+              18,300+
             </div>
             <div class="mt-3 text-sm text-[#5b5a55] leading-relaxed">
-              Public downloads across <a href="https://huggingface.co/Qtensor" target="_blank" rel="noopener noreferrer" class="font-mono text-[#0b0b0b] underline hover:opacity-75">huggingface.co/Qtensor</a> (9 likes across flagship GGUFs), with <span class="font-mono text-[#0b0b0b]">.milp-allocation.txt</span> manifests &amp; SHA-256 receipts.
+              Public downloads (as of Dec 2026) across <a href="https://huggingface.co/Qtensor" target="_blank" rel="noopener noreferrer" class="font-mono text-[#0b0b0b] underline hover:opacity-75">huggingface.co/Qtensor</a> (9 likes across flagship GGUFs), with signed <a href="#verify-qcert" class="font-mono text-[#0b0b0b] underline hover:opacity-75">.qcert</a> &amp; <span class="font-mono text-[#0b0b0b]">.milp-allocation.txt</span> receipts.
             </div>
           </div>
         </div>
@@ -333,6 +334,49 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
                 </tr>
               </thead>
               <tbody class="divide-y divide-[#0b0b0b]/10 text-[#0b0b0b]">
+                <!-- Row -1: Qwen4-35B-A3B (LATEST 16 GB WDDM Flagship) -->
+                <tr class="hover:bg-[#f5f2ea]/60 transition-colors align-top bg-emerald-50/60">
+                  <td class="py-5 px-5">
+                    <div class="font-semibold text-[#0b0b0b] text-sm sm:text-base">
+                      Qwen4-35B-A3B <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 ml-1">NEW · 16 GB WDDM · .qcert</span>
+                    </div>
+                    <div class="text-xs font-mono text-[#5b5a55] mt-1">All-256 routed experts (2.69 bpw, zero expert pruning) · Apache-2.0</div>
+                    <div class="text-xs text-[#5b5a55] mt-0.5">Stock <span class="font-mono text-[#0b0b0b]">llama.cpp</span> · <span class="font-mono text-[#0b0b0b]">q8_0</span> KV + MTP-2 · <a href="#verify-qcert" class="underline text-[#0b0b0b]">Ed25519 .qcert</a></div>
+                  </td>
+                  <td class="py-5 px-5 font-mono text-xs">
+                    <div><strong class="text-[#0b0b0b]">12.80 GiB</strong> trunk</div>
+                    <div class="mt-0.5">+ <strong class="text-[#0b0b0b]">10.73 GiB</strong> IQ4_NL Engram (mmap)</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">Opt: 20.27 GiB Q8_0 (--ple)</div>
+                    <div class="text-[11px] text-[#5b5a55]">+ 585.7 MiB mmproj-Q8_0</div>
+                  </td>
+                  <td class="py-5 px-5 font-mono text-xs">
+                    <div class="font-semibold text-emerald-800">15.10 GiB Peak</div>
+                    <div class="text-[11px] text-[#5b5a55]">(15,461 MiB · 517 MiB free)</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">@ filled 32K q8_0 KV + MTP-2</div>
+                    <div class="text-[11px] text-[#5b5a55]">32 GB RAM min (48–64+ for Q8_0)</div>
+                  </td>
+                  <td class="py-5 px-5 text-xs">
+                    <div class="font-mono font-semibold text-[#0b0b0b]">219/240 (91.25%) tool calls · 0 schema errs · 0 loops</div>
+                    <div class="text-emerald-800 font-medium mt-0.5">43/45 (95.56%) forensic QA · 49/50 (98.0%) HumanEval · 80/100 MATH-500 SymPy (58 strict) · 10/10 fresh 32K recall · 0.8333 pass^3 edits</div>
+                    <div class="text-[#5b5a55] mt-0.5">.qcert integrity+runtime: <strong class="text-[#0b0b0b]">exit 0</strong>; policy gates honestly <strong class="text-[#0b0b0b]">POLICY_FAIL (exit 2)</strong> (prose KLD 0.269, code KLD 0.204, Top-1 81.6%, t0_min 0.28, tool lower 86.99% vs 90%).</div>
+                  </td>
+                  <td class="py-5 px-5 font-mono text-xs">
+                    <div class="font-semibold text-emerald-800">258.85 tok/s</div>
+                    <div class="text-[11px] text-[#5b5a55]">@ filled 32K (85.19% MTP-2)</div>
+                    <div class="text-[11px] text-[#5b5a55] mt-0.5">RTX 5080 16 GB WDDM</div>
+                  </td>
+                  <td class="py-5 px-5 text-right whitespace-nowrap">
+                    <a
+                      href="https://huggingface.co/Qtensor/Qwen4-35B-A3B-qtensor-GGUF"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#0b0b0b] underline hover:opacity-70"
+                    >
+                      <span>Repo</span> ↗
+                    </a>
+                  </td>
+                </tr>
+
                 <!-- Row 0: MiniCPM5-15B-A2.5B (NEW Flagship MoE) -->
                 <tr class="hover:bg-[#f5f2ea]/60 transition-colors align-top bg-emerald-50/40">
                   <td class="py-5 px-5">
@@ -340,7 +384,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
                       MiniCPM5-15B-A2.5B <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 ml-1">NEW · MoE</span>
                     </div>
                     <div class="text-xs font-mono text-[#5b5a55] mt-1">QTensor-16G-Pro (:Q5_K_M) · 12G-Speed (:Q4_K_S) · 8G-Turbo (:IQ3_XS)</div>
-                    <div class="text-xs text-[#5b5a55] mt-0.5">160-expert MoE + bundled <span class="font-mono text-[#0b0b0b]">DSpark-Q8_0</span> · 3.27k downloads · 3 likes</div>
+                    <div class="text-xs text-[#5b5a55] mt-0.5">160-expert MoE + bundled <span class="font-mono text-[#0b0b0b]">DSpark-Q8_0</span> · 3.89k downloads · 3 likes</div>
                   </td>
                   <td class="py-5 px-5 font-mono text-xs">
                     <div><strong class="text-[#0b0b0b]">5.80 GiB</strong> (8G)</div>
@@ -384,7 +428,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
                     <div class="font-semibold text-[#0b0b0b] text-sm sm:text-base">
                       Qwen3.5-9B <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 ml-1">QTensor-6G · :IQ4_XS</span>
                     </div>
-                    <div class="text-xs text-[#5b5a55] mt-1">Flagship 6 GB Laptop + Vision · 4.33k downloads</div>
+                    <div class="text-xs text-[#5b5a55] mt-1">Flagship 6 GB Laptop + Vision · 4.62k downloads</div>
                   </td>
                   <td class="py-5 px-5 font-mono">
                     <div class="font-semibold text-[#0b0b0b]">4.44 GiB</div>
@@ -463,7 +507,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
                     <div class="font-semibold text-[#0b0b0b] text-sm sm:text-base">
                       Gemma 4 26B-A4B <span class="font-mono text-xs px-2 py-0.5 rounded bg-[#0b0b0b]/5 text-[#0b0b0b] ml-1">QTensor-16G-MXFP4</span>
                     </div>
-                    <div class="text-xs text-[#5b5a55] mt-1">16 GB Multimodal MoE · 3.62k downloads · 3 likes</div>
+                    <div class="text-xs text-[#5b5a55] mt-1">16 GB Multimodal MoE · 4.01k downloads · 3 likes</div>
                   </td>
                   <td class="py-5 px-5 font-mono">
                     <div class="font-semibold text-[#0b0b0b]">12.54 GiB</div>
@@ -500,7 +544,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
                     <div class="font-semibold text-[#0b0b0b] text-sm sm:text-base">
                       Gemma 4 12B-IT <span class="font-mono text-xs px-2 py-0.5 rounded bg-[#0b0b0b]/5 text-[#0b0b0b] ml-1">:IQ3_XXS · :IQ3_S</span>
                     </div>
-                    <div class="text-xs text-[#5b5a55] mt-1">QTensor-6G &amp; QTensor-8G · 4.14k downloads · 3 likes</div>
+                    <div class="text-xs text-[#5b5a55] mt-1">QTensor-6G &amp; QTensor-8G · 4.35k downloads · 3 likes</div>
                   </td>
                   <td class="py-5 px-5 font-mono">
                     <div class="font-semibold text-[#0b0b0b]">4.30 GiB (6 GB)</div>
@@ -537,7 +581,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
                     <div class="font-semibold text-[#0b0b0b] text-sm sm:text-base">
                       Muse-Glimmer-1.5-30B <span class="font-mono text-xs px-2 py-0.5 rounded bg-[#0b0b0b]/5 text-[#0b0b0b] ml-1">QTensor-12G</span>
                     </div>
-                    <div class="text-xs text-[#5b5a55] mt-1">16 GB Dense Multimodal · 830 downloads · Apache-2.0</div>
+                    <div class="text-xs text-[#5b5a55] mt-1">16 GB Dense Multimodal · 870 downloads · Apache-2.0</div>
                   </td>
                   <td class="py-5 px-5 font-mono">
                     <div class="font-semibold text-[#0b0b0b]">12.20 GiB</div>
@@ -615,7 +659,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
                     <div class="font-semibold text-[#0b0b0b] text-sm sm:text-base">
                       Public Benchmark Receipts <span class="font-mono text-xs px-2 py-0.5 rounded bg-blue-100 text-blue-900 ml-1">DATASET</span>
                     </div>
-                    <div class="text-xs font-mono text-[#5b5a55] mt-1">gemma-4-edge-benchmarks · 243+ downloads</div>
+                    <div class="text-xs font-mono text-[#5b5a55] mt-1">gemma-4-edge-benchmarks · 465 downloads</div>
                   </td>
                   <td class="py-5 px-5 font-mono text-xs text-[#5b5a55]">
                     <div>Parquet tables +</div>
@@ -679,6 +723,24 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           </div>
 
           <div class="mt-6 space-y-5">
+            <!-- Command -1: Qwen4-35B-A3B 16G WDDM Flagship -->
+            <div class="bg-[#18181b] border border-emerald-500/40 rounded-xl p-5 flex flex-col justify-between gap-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <span class="text-xs font-mono font-semibold text-emerald-400">Qwen4-35B-A3B · 16 GB WDDM Flagship (258.85 tok/s @ filled 32K, .qcert signed)</span>
+                  <div class="text-[11px] font-mono text-[#a1a1aa] mt-0.5">12.80 GiB GPU trunk + 10.73 GiB IQ4_NL Engram mmap · All-256 experts (2.69 bpw) · 517 MiB free VRAM · llama-server</div>
+                </div>
+                <button
+                  type="button"
+                  data-copy-target="cmd-qwen4"
+                  class="copy-cmd-btn shrink-0 px-3 py-1.5 rounded-md border border-[#3f3f46] bg-[#27272a] hover:bg-[#3f3f46] text-xs font-mono text-white transition-all cursor-pointer self-start sm:self-auto"
+                >
+                  Copy
+                </button>
+              </div>
+              <pre class="overflow-x-auto bg-[#0b0b0d] border border-[#27272a] rounded-lg px-4 py-3 text-xs font-mono text-[#f5f5f7]"><code id="cmd-qwen4">llama-server -m Qwen4-35B-A3B-QTensor-16G-00001-of-00002.gguf -ngl 99 -ot per_layer_token_embd=CPU --load-mode mmap --lazy-mode on -fa on -c 32768 -ctk q8_0 -ctv q8_0 -np 1 --fit on --jinja --spec-type draft-mtp --spec-draft-n-max 2 -bs --min-p 0.0</code></pre>
+            </div>
+
             <!-- Command 0: MiniCPM5-15B + DSpark-Q8_0 (Full width) -->
             <div class="bg-[#18181b] border border-emerald-500/40 rounded-xl p-5 flex flex-col justify-between gap-4">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -833,7 +895,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
               Hugging Face Repositories
             </h2>
             <p class="mt-3 text-base text-[#5b5a55] max-w-2xl">
-              <strong class="text-[#0b0b0b]">16,400+ total downloads</strong> across <code class="font-mono text-sm text-[#0b0b0b]">huggingface.co/Qtensor</code> (9 likes across flagship GGUFs), with multimodal vision projectors, allocation manifests, and downloadable benchmark datasets.
+              <strong class="text-[#0b0b0b]">18,300+ total downloads</strong> (as of Dec 2026) across <code class="font-mono text-sm text-[#0b0b0b]">huggingface.co/Qtensor</code> (9 likes across flagship GGUFs), with signed <a href="#verify-qcert" class="underline text-[#0b0b0b]">.qcert</a> certificates, multimodal vision projectors, allocation manifests, and downloadable benchmark datasets.
             </p>
           </div>
           <a
@@ -848,6 +910,28 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Card 0: Qwen4-35B-A3B -->
+          <a
+            href="https://huggingface.co/Qtensor/Qwen4-35B-A3B-qtensor-GGUF"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-white border-2 border-emerald-600/40 rounded-xl p-6 flex flex-col justify-between hover:border-[#0b0b0b]/60 transition-all shadow-sm group"
+          >
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono text-[#5b5a55] mb-3">
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">NEW · 16G WDDM · .qcert</span>
+                <span>12.80 + 10.73 GiB</span>
+              </div>
+              <h3 class="font-sans font-bold text-base text-[#0b0b0b] mb-2 group-hover:underline">Qwen4-35B-A3B-qtensor-GGUF</h3>
+              <p class="text-xs text-[#5b5a55] leading-relaxed mb-4">
+                All-256 experts (<span class="font-mono text-[#0b0b0b]">2.69 bpw</span>, zero pruning): <span class="font-mono text-[#0b0b0b]">258.85 tok/s</span> @ filled 32K (<span class="font-mono text-[#0b0b0b]">517 MiB</span> free), <span class="font-mono text-[#0b0b0b]">91.25%</span> tool calls (0 loops), <span class="font-mono text-[#0b0b0b]">95.56%</span> forensic QA, <span class="font-mono text-[#0b0b0b]">98%</span> HumanEval, <span class="font-mono text-[#0b0b0b]">10/10</span> 32K recall.
+              </p>
+            </div>
+            <div class="inline-flex items-center justify-between text-xs font-mono font-medium text-[#0b0b0b] pt-3 border-t border-[#0b0b0b]/10 w-full">
+              <span>View on Hugging Face</span> <span>↗</span>
+            </div>
+          </a>
+
           <!-- Card 1: Qwen3.5-9B -->
           <a
             href="https://huggingface.co/Qtensor/Qwen3.5-9B-qtensor-GGUF"
@@ -857,7 +941,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           >
             <div>
               <div class="flex items-center justify-between text-xs font-mono text-[#5b5a55] mb-3">
-                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">GGUF · 4.33k DLs</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">GGUF · 4.62k DLs</span>
                 <span>3.58–4.44 GiB</span>
               </div>
               <h3 class="font-sans font-bold text-base text-[#0b0b0b] mb-2 group-hover:underline">Qwen3.5-9B-qtensor-GGUF</h3>
@@ -879,7 +963,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           >
             <div>
               <div class="flex items-center justify-between text-xs font-mono text-[#5b5a55] mb-3">
-                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">GGUF · 4.14k DLs · 3★</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">GGUF · 4.35k DLs · 3★</span>
                 <span>4.30 / 4.60 GiB</span>
               </div>
               <h3 class="font-sans font-bold text-base text-[#0b0b0b] mb-2 group-hover:underline">gemma-4-12b-it-qtensor-GGUF</h3>
@@ -901,7 +985,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           >
             <div>
               <div class="flex items-center justify-between text-xs font-mono text-[#5b5a55] mb-3">
-                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">GGUF · 3.62k DLs · 3★</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">GGUF · 4.01k DLs · 3★</span>
                 <span>12.54 GiB</span>
               </div>
               <h3 class="font-sans font-bold text-base text-[#0b0b0b] mb-2 group-hover:underline">gemma-4-26b-a4b-it-qtensor-GGUF</h3>
@@ -923,7 +1007,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           >
             <div>
               <div class="flex items-center justify-between gap-2 text-xs font-mono text-[#5b5a55] mb-3">
-                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">GGUF · 3.27k DLs · 3★</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">GGUF · 3.89k DLs · 3★</span>
                 <span>5.80–11.48 GiB</span>
               </div>
               <h3 class="font-sans font-bold text-base text-[#0b0b0b] mb-2 group-hover:underline break-words">MiniCPM5-15B-A2.5B-qtensor-GGUF</h3>
@@ -945,7 +1029,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           >
             <div>
               <div class="flex items-center justify-between text-xs font-mono text-[#5b5a55] mb-3">
-                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">GGUF · 830 DLs</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">GGUF · 870 DLs</span>
                 <span>12.20 GiB</span>
               </div>
               <h3 class="font-sans font-bold text-base text-[#0b0b0b] mb-2 group-hover:underline break-words">Muse-Glimmer-1.5-30B-qtensor-GGUF</h3>
@@ -967,7 +1051,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           >
             <div>
               <div class="flex items-center justify-between gap-2 text-xs font-mono text-[#5b5a55] mb-3">
-                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">NEW · OpenMDW-1.1</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">GGUF · 267 DLs · OpenMDW-1.1</span>
                 <span>6.09 GiB / 6.54 GB</span>
               </div>
               <h3 class="font-sans font-bold text-base text-[#0b0b0b] mb-2 group-hover:underline break-words">NVIDIA-Nemotron-3.5-Decision-8B-qtensor-GGUF</h3>
@@ -986,31 +1070,85 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           <a href="https://huggingface.co/datasets/Qtensor/gemma-4-edge-benchmarks" target="_blank" rel="noopener noreferrer" class="bg-white border border-[#0b0b0b]/12 rounded-xl px-4 py-3.5 flex items-center justify-between hover:border-[#0b0b0b]/40 transition-all">
             <div>
               <div class="font-semibold text-[#0b0b0b]">gemma-4-edge-benchmarks</div>
-              <div class="text-[11px] text-[#5b5a55] mt-0.5">Dataset · 2,325 traces &amp; receipts</div>
+              <div class="text-[11px] text-[#5b5a55] mt-0.5">Dataset · 465 downloads</div>
             </div>
             <span class="text-[#0b0b0b]">↗</span>
           </a>
           <a href="https://huggingface.co/Qtensor/gemma-4-26b-a4b-it-qtensor" target="_blank" rel="noopener noreferrer" class="bg-white border border-[#0b0b0b]/12 rounded-xl px-4 py-3.5 flex items-center justify-between hover:border-[#0b0b0b]/40 transition-all">
             <div>
               <div class="font-semibold text-[#0b0b0b]">gemma-4-26b-a4b-it-qtensor</div>
-              <div class="text-[11px] text-[#5b5a55] mt-0.5">Safetensors · 147 downloads</div>
+              <div class="text-[11px] text-[#5b5a55] mt-0.5">Safetensors · 161 downloads</div>
             </div>
             <span class="text-[#0b0b0b]">↗</span>
           </a>
           <a href="https://huggingface.co/Qtensor/gemma-4-12b-it-qtensor" target="_blank" rel="noopener noreferrer" class="bg-white border border-[#0b0b0b]/12 rounded-xl px-4 py-3.5 flex items-center justify-between hover:border-[#0b0b0b]/40 transition-all">
             <div>
               <div class="font-semibold text-[#0b0b0b]">gemma-4-12b-it-qtensor</div>
-              <div class="text-[11px] text-[#5b5a55] mt-0.5">Safetensors · 67 downloads</div>
+              <div class="text-[11px] text-[#5b5a55] mt-0.5">Safetensors · 80 downloads</div>
             </div>
             <span class="text-[#0b0b0b]">↗</span>
           </a>
           <a href="https://huggingface.co/Qtensor/gemma-4-e2b-it-qtensor" target="_blank" rel="noopener noreferrer" class="bg-white border border-[#0b0b0b]/12 rounded-xl px-4 py-3.5 flex items-center justify-between hover:border-[#0b0b0b]/40 transition-all">
             <div>
               <div class="font-semibold text-[#0b0b0b]">gemma-4-e2b-it-qtensor</div>
-              <div class="text-[11px] text-[#5b5a55] mt-0.5">Safetensors · 64 downloads</div>
+              <div class="text-[11px] text-[#5b5a55] mt-0.5">Safetensors · 66 downloads</div>
             </div>
             <span class="text-[#0b0b0b]">↗</span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5A. INDEPENDENT ED25519 TRUST ANCHOR (.qcert VERIFICATION) -->
+    <section id="verify-qcert" class="py-20 sm:py-24 border-b border-[#0b0b0b]/10 bg-[#faf8f2] scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="max-w-3xl mb-10">
+          <p class="text-xs sm:text-sm font-mono font-medium tracking-widest uppercase text-[#5b5a55] mb-3">
+            Independent Trust Anchor · Ed25519 Release Signing Key
+          </p>
+          <h2 class="text-3xl sm:text-4xl font-normal tracking-tight text-[#0b0b0b]">
+            Verify <code class="font-mono text-2xl sm:text-3xl">.qcert</code> Releases &amp; Signing Key Fingerprint
+          </h2>
+          <p class="mt-3 text-base text-[#5b5a55] leading-relaxed">
+            Publishing the release public key independently on <code class="font-mono text-sm text-[#0b0b0b]">qtensor.com.au</code> lets engineers verify that <code class="font-mono text-sm text-[#0b0b0b]">qtensor_release_pub.pem</code> downloaded from Hugging Face was not swapped before running zero-GPU <code class="font-mono text-sm text-[#0b0b0b]">qtensor verify</code>.
+          </p>
+        </div>
+
+        <div class="bg-[#111111] border border-[#27272a] rounded-2xl p-6 sm:p-8 text-[#f5f5f7] shadow-sm space-y-6">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="space-y-3 text-xs font-mono">
+              <div><span class="text-[#a1a1aa]">Signer Identity:</span> <span class="text-white">Trent Ian Parsons trading as QTensor (ABN 67 960 245 395, Launceston, Tasmania, Australia) · consult@qtensor.com.au</span></div>
+              <div><span class="text-[#a1a1aa]">Public Key File:</span> <span class="text-emerald-400">qtensor_release_pub.pem</span> <span class="text-[#a1a1aa]">(Ed25519 · 113 bytes)</span></div>
+              <div class="pt-2 border-t border-[#27272a]">
+                <div class="text-[#a1a1aa] mb-1">File Bytes SHA-256 (exact <code class="text-white">sha256sum</code> / <code class="text-white">Get-FileHash</code> match):</div>
+                <div class="bg-[#0b0b0d] border border-[#27272a] rounded-lg px-3 py-2 text-emerald-400 break-all">ade1032978f91cb76ab4bb001f88be197436107c530f038cfebaaeb21e60d738</div>
+              </div>
+              <div>
+                <div class="text-[#a1a1aa] mb-1">Raw DER SubjectPublicKeyInfo (SPKI, 44 bytes) SHA-256:</div>
+                <div class="bg-[#0b0b0d] border border-[#27272a] rounded-lg px-3 py-2 text-cyan-400 break-all">7ad3664e929801400f7b0114e82f6343bde2cd21818641e2bd1eb5ebab6c9e42</div>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <div class="flex items-center justify-between mb-1.5">
+                  <span class="text-xs font-mono text-[#a1a1aa]">Canonical Public Key PEM (<code class="text-white">qtensor_release_pub.pem</code>)</span>
+                  <button type="button" data-copy-target="qcert-pub-pem" class="copy-cmd-btn px-2.5 py-1 rounded border border-[#3f3f46] bg-[#27272a] hover:bg-[#3f3f46] text-[11px] font-mono text-white cursor-pointer">Copy PEM</button>
+                </div>
+                <pre class="overflow-x-auto bg-[#0b0b0d] border border-[#27272a] rounded-lg px-4 py-3 text-xs font-mono text-[#f5f5f7]"><code id="qcert-pub-pem">-----BEGIN PUBLIC KEY-----
+MCowBQYDK2VwAyEA8GKHSwAH09oKDJVUxml3dWbX0BIegPmGQ/dnk4s6+BM=
+-----END PUBLIC KEY-----</code></pre>
+              </div>
+              <div>
+                <div class="flex items-center justify-between mb-1.5">
+                  <span class="text-xs font-mono text-[#a1a1aa]">Verify Key File &amp; Run Zero-GPU <code class="text-white">.qcert</code> Check</span>
+                  <button type="button" data-copy-target="qcert-verify-cmd" class="copy-cmd-btn px-2.5 py-1 rounded border border-[#3f3f46] bg-[#27272a] hover:bg-[#3f3f46] text-[11px] font-mono text-white cursor-pointer">Copy</button>
+                </div>
+                <pre class="overflow-x-auto bg-[#0b0b0d] border border-[#27272a] rounded-lg px-4 py-3 text-xs font-mono text-[#f5f5f7]"><code id="qcert-verify-cmd">sha256sum qtensor_release_pub.pem  # expect ade1032978f91cb76ab4bb001f88be197436107c530f038cfebaaeb21e60d738
+qtensor verify --artifact . --cert Qwen4-35B-A3B-QTensor-16G.qcert --pubkey qtensor_release_pub.pem --check-runtime runtime_fp.json</code></pre>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1449,7 +1587,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
             Ready to fit your model inside a fixed VRAM budget?
           </h2>
           <p class="mt-6 text-lg sm:text-xl text-[#8e8d88] leading-relaxed">
-            Test our public MiniCPM5-15B, Muse-Glimmer-1.5-30B, Nemotron-3.5-Decision-8B, Qwen3.5-9B, and Gemma 4 GGUFs directly from Hugging Face (16,400+ downloads), or scope a custom Fisher-MILP compression run for your weights.
+            Test our public Qwen4-35B-A3B, MiniCPM5-15B, Muse-Glimmer-1.5-30B, Nemotron-3.5-Decision-8B, Qwen3.5-9B, and Gemma 4 GGUFs directly from Hugging Face (18,300+ downloads as of Dec 2026), or scope a custom Fisher-MILP compression run for your weights.
           </p>
           <div class="mt-10 flex flex-wrap items-center gap-4">
             <a
@@ -1490,6 +1628,7 @@ import { STRIPE_PAYMENT_LINKS } from '../config/stripeLinks';
           <a href="#try-it" class="hover:text-[#0b0b0b] transition-colors">Try It</a>
           <a href="#how-it-works" class="hover:text-[#0b0b0b] transition-colors">How It Works</a>
           <a href="#models" class="hover:text-[#0b0b0b] transition-colors">Repositories</a>
+          <a href="#verify-qcert" class="hover:text-[#0b0b0b] transition-colors">Verify .qcert</a>
           <a href="#pilots" class="hover:text-[#0b0b0b] transition-colors">Pilots</a>
           <a href="#pricing" class="hover:text-[#0b0b0b] transition-colors">Sprints</a>
           <a href="/contact" class="hover:text-[#0b0b0b] transition-colors">Contact</a>
