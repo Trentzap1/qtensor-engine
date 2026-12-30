@@ -1,0 +1,172 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Methodology & Receipts — QTensor"
+  description="Full disjoint benchmark receipts, paired McNemar significance tests, MiniCPM5 breadth_50 ablations, and qtensor-compiler v0.1.1 scope."
+  canonicalPath="/methodology/"
+>
+  <section class="pt-16 pb-20 sm:pt-24 sm:pb-24">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 space-y-16">
+      <div class="max-w-3xl">
+        <p class="font-mono text-xs uppercase tracking-wider text-[#0F766E] mb-3">Engineering Proof &amp; Receipts</p>
+        <h1 class="display-heading text-4xl sm:text-5xl text-[#0F172A] leading-[1.08]">
+          Methodology, Ablations &amp; Disjoint Receipts
+        </h1>
+        <p class="mt-4 text-base sm:text-lg text-[#475569] leading-relaxed">
+          Every number below is read directly from saved evaluation receipts on RTX 5080 (16 GB Windows WDDM, <code class="font-mono text-sm text-[#0F172A]">llama.cpp b13559</code>). We publish KLD, failure buckets, and narrow-breadth trade-offs verbatim alongside headline wins.
+        </p>
+      </div>
+
+      <!-- 1. Qwen4-35B-A3B n=224 Shootout -->
+      <div class="space-y-4">
+        <h2 class="display-heading text-2xl sm:text-3xl text-[#0F172A]">1. Qwen4-35B-A3B — 16 GB WDDM Disjoint Shootout (<code class="font-mono text-xl">n = 224</code>)</h2>
+        <p class="text-sm text-[#475569] leading-relaxed">
+          Auditing <code class="font-mono text-xs text-[#0F172A]">tool_calls_v1</code> (<span class="font-mono text-[#0F172A]">n=240</span>) against QTensor's calibration corpus found <span class="font-mono text-[#0F172A]">16/240</span> overlapping prompt IDs (<code class="font-mono text-xs">tc_0001</code>–<code class="font-mono text-xs">tc_0016</code>). All headline scores and paired McNemar tests below are strictly disjoint (<span class="font-mono text-[#0F172A]">n = 224</span>).
+        </p>
+        <div class="bg-white border border-[#E2E8F0] rounded-xl overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs sm:text-sm border-collapse">
+              <thead>
+                <tr class="bg-[#0F172A] text-[#94A3B8] font-mono text-[11px] uppercase">
+                  <th class="py-3.5 px-4 text-white">Model (16 GB WDDM)</th>
+                  <th class="py-3.5 px-4">Disjoint Tool Calls</th>
+                  <th class="py-3.5 px-4">95% Wilson CI</th>
+                  <th class="py-3.5 px-4">Paired McNemar vs. QTensor</th>
+                  <th class="py-3.5 px-4">n=240 Schema/JSON</th>
+                  <th class="py-3.5 px-4">Filled-32K tok/s</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[#E2E8F0] font-mono text-xs">
+                <tr class="bg-[#0F766E]/5">
+                  <td class="py-3.5 px-4 font-sans font-semibold text-[#0F172A]">QTensor All-256 (2.69 bpw, MTP-2)</td>
+                  <td class="py-3.5 px-4 font-semibold text-[#0F766E]">204/224 (91.07%)</td>
+                  <td class="py-3.5 px-4">[86.61%, 94.15%]</td>
+                  <td class="py-3.5 px-4 text-[#475569]">— (reference)</td>
+                  <td class="py-3.5 px-4 text-[#0F766E] font-semibold">0 / 0</td>
+                  <td class="py-3.5 px-4 font-semibold text-[#0F172A]">261.7</td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 font-sans text-[#0F172A]">Unsloth UD-IQ2_XXS (upstream template)</td>
+                  <td class="py-3.5 px-4">177/224 (79.02%)</td>
+                  <td class="py-3.5 px-4">[73.22%, 83.84%]</td>
+                  <td class="py-3.5 px-4">b=33, c=6, p=1.43e-5</td>
+                  <td class="py-3.5 px-4">9 / 0</td>
+                  <td class="py-3.5 px-4">259.2</td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 font-sans text-[#0F172A]">Unsloth UD-IQ2_XXS (default template)</td>
+                  <td class="py-3.5 px-4">170/224 (75.89%)</td>
+                  <td class="py-3.5 px-4">[69.89%, 81.03%]</td>
+                  <td class="py-3.5 px-4">b=38, c=4, p=5.65e-8</td>
+                  <td class="py-3.5 px-4">9 / 0</td>
+                  <td class="py-3.5 px-4">259.2</td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 font-sans text-[#0F172A]">NumaroQ IQ2_XS</td>
+                  <td class="py-3.5 px-4">175/224 (78.12%)</td>
+                  <td class="py-3.5 px-4">[72.26%, 83.04%]</td>
+                  <td class="py-3.5 px-4">b=35, c=6, p=4.87e-6</td>
+                  <td class="py-3.5 px-4">12 / 0</td>
+                  <td class="py-3.5 px-4">164.2</td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 font-sans text-[#0F172A]">NumaroQ IQ2_XXS-Solo</td>
+                  <td class="py-3.5 px-4">43/224 (19.20%)</td>
+                  <td class="py-3.5 px-4">[14.58%, 24.86%]</td>
+                  <td class="py-3.5 px-4">b=174, c=13, p=3.95e-37</td>
+                  <td class="py-3.5 px-4">92 / 91</td>
+                  <td class="py-3.5 px-4">164.8</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="text-xs text-[#475569]">
+          <strong class="text-[#0F172A]">Honest KLD &amp; additional suites:</strong> QTensor prose KLD is <span class="font-mono">0.269</span> / code KLD <span class="font-mono">0.204</span> vs. NumaroQ <span class="font-mono">IQ2_XS</span> (<span class="font-mono">0.193</span> / <span class="font-mono">0.142</span>). On QTensor's full 648-call certification run: <span class="font-mono">49/50</span> HumanEval, <span class="font-mono">80/100</span> SymPy MATH-500, <span class="font-mono">43/45</span> forensic QA, <span class="font-mono">10/10</span> fresh 32K recall, intact <code class="font-mono">blk.40</code> MTP-2 (<span class="font-mono">85.19%</span> accept).
+        </p>
+      </div>
+
+      <!-- 2. MiniCPM5 8G-Turbo-Balanced & breadth_50 -->
+      <div class="space-y-4">
+        <h2 class="display-heading text-2xl sm:text-3xl text-[#0F172A]">2. MiniCPM5-15B — WDDM 8 GB Specialist &amp; <code class="font-mono text-xl">breadth_50</code> Gate</h2>
+        <p class="text-sm text-[#475569] leading-relaxed">
+          Combining <code class="font-mono text-xs text-[#0F172A]">REAP-112</code> (<span class="font-mono">-30%</span> experts), <code class="font-mono text-xs text-[#0F172A]">top_k=12</code>, <code class="font-mono text-xs text-[#0F172A]">DSpark-MXFP4</code> (<span class="font-mono">222.1 MiB</span>, also compatible with unpruned tiers), and <code class="font-mono text-xs text-[#0F172A]">PR #21038</code> Hadamard <code class="font-mono text-xs text-[#0F172A]">q5_0</code> KV brings filled-32K peak VRAM to <strong class="text-[#0F172A] font-mono">6,825 MiB (6.67 GiB)</strong> — passing Windows WDDM 8 GB. Our unseen 50-question <code class="font-mono text-xs text-[#0F172A]">breadth_50</code> gate (<span class="font-mono">0</span> calibration overlaps) exposed the exact factual-recall cost of expert pruning:
+        </p>
+        <div class="bg-white border border-[#E2E8F0] rounded-xl overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs sm:text-sm border-collapse">
+              <thead>
+                <tr class="bg-[#0F172A] text-[#94A3B8] font-mono text-[11px] uppercase">
+                  <th class="py-3.5 px-4 text-white">Build</th>
+                  <th class="py-3.5 px-4">32K VRAM</th>
+                  <th class="py-3.5 px-4">M / C / P-off (tok/s)</th>
+                  <th class="py-3.5 px-4">FQA / 32K / HE / MATH</th>
+                  <th class="py-3.5 px-4">tool_calls (240)</th>
+                  <th class="py-3.5 px-4">breadth_50 (50)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[#E2E8F0] font-mono text-xs">
+                <tr class="bg-[#0F766E]/5">
+                  <td class="py-3.5 px-4 font-sans font-semibold text-[#0F172A]">8G-Turbo-Balanced (REAP-112, 5.24 GiB)</td>
+                  <td class="py-3.5 px-4 text-[#0F766E] font-semibold">6,825 MiB (PASS)</td>
+                  <td class="py-3.5 px-4">536.5 / 417.3 / 287.5</td>
+                  <td class="py-3.5 px-4">45/45 · 10/10 · 39/50 · 77/100</td>
+                  <td class="py-3.5 px-4">137/240 (57.1%)</td>
+                  <td class="py-3.5 px-4">30/50 (60.0%)</td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 font-sans text-[#0F172A]">8G-IQ3_XS (Unpruned, 5.80 GiB)</td>
+                  <td class="py-3.5 px-4">7,784 MiB (Q8_0/q8)</td>
+                  <td class="py-3.5 px-4">447.3 / 393.6 / 240.4</td>
+                  <td class="py-3.5 px-4">43/45 · 10/10 · 38/50 · 82/100</td>
+                  <td class="py-3.5 px-4">147/240 (61.3%)</td>
+                  <td class="py-3.5 px-4 font-semibold text-[#0F766E]">48/50 (96.0%)</td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 font-sans text-[#0F172A]">OpenBMB Q4_K_M (8.49 GiB ref)</td>
+                  <td class="py-3.5 px-4">10,613 MiB</td>
+                  <td class="py-3.5 px-4">491.5 / 393.0 / 286.7</td>
+                  <td class="py-3.5 px-4">42/45 · 10/10 · 45/50 · 82/100</td>
+                  <td class="py-3.5 px-4">150/240 (62.5%)</td>
+                  <td class="py-3.5 px-4 font-semibold text-[#0F766E]">48/50 (96.0%)</td>
+                </tr>
+                <tr class="text-[#64748B] bg-[#F8FAFC]">
+                  <td class="py-3.5 px-4 font-sans">REAP-96-k12 (Held back — not released)</td>
+                  <td class="py-3.5 px-4">6,745 MiB</td>
+                  <td class="py-3.5 px-4">591.3 / 372.8 / 303.1</td>
+                  <td class="py-3.5 px-4">45/45 · 10/10 · 37/50 · 74/100</td>
+                  <td class="py-3.5 px-4">150/240</td>
+                  <td class="py-3.5 px-4 text-[#DC2626] font-semibold">20/50 (40.0%)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="text-xs text-[#475569]">
+          <strong class="text-[#0F172A]">Diag A &amp; release discipline:</strong> <code class="font-mono">REAP-112</code>'s <span class="font-mono">137/240</span> tool score reflects <span class="font-mono">15</span> <code class="font-mono">missing_tool_calls</code> vs. <span class="font-mono">0</span> on <code class="font-mono">Q4_K_M</code> (correlating with code KLD <span class="font-mono">0.0169</span>). <code class="font-mono">REAP-96-k12</code> was deliberately held back from public release after scoring <span class="font-mono">20/50 (40.0%)</span> on <code class="font-mono">breadth_50</code> (<span class="font-mono">6/20</span> rare factual).
+        </p>
+      </div>
+
+      <!-- 3. Gemma-4 26B v0.1.1 Internal Dry-Run Receipt -->
+      <div class="space-y-3">
+        <h2 class="display-heading text-2xl sm:text-3xl text-[#0F172A]">3. Gemma-4 26B-A4B-it (<code class="font-mono text-xl">qtensor-compiler v0.1.1</code> Verification Receipt)</h2>
+        <div class="bg-white border border-[#E2E8F0] rounded-xl p-6 text-sm text-[#475569] space-y-2">
+          <div class="font-mono text-xs uppercase tracking-wider text-[#0F766E]">Internal Dry-Run Verification Receipt (Not Yet Published on HF)</div>
+          <p>
+            End-to-end zero-hardcoding runbook validation on raw BF16 <code class="font-mono text-xs text-[#0F172A]">google/gemma-4-26B-A4B-it</code>: <span class="font-mono text-[#0F172A]">12.25 GiB</span> compiled GGUF, <strong class="font-mono text-[#0F172A]">239/240 (99.58%)</strong> <code class="font-mono text-xs">tool_calls_v1</code>, <span class="font-mono text-[#0F172A]">75/100</span> SymPy MATH-500, <span class="font-mono text-[#0F172A]">48/50</span> HumanEval, and <span class="font-mono text-[#0F172A]">10/10</span> fresh 32K retrieval. *(Our earlier <span class="font-mono">12.54 GiB</span> <code class="font-mono text-xs">QTensor-16G-MXFP4</code> build is live on Hugging Face.)*
+          </p>
+        </div>
+      </div>
+
+      <!-- 4. Compiler Scope -->
+      <div class="space-y-3 border-t border-[#E2E8F0] pt-10">
+        <h2 class="display-heading text-2xl text-[#0F172A]">4. Current Scope (<code class="font-mono text-lg">v0.1.1</code>) vs. Future Roadmap (<code class="font-mono text-lg">v0.2+</code>)</h2>
+        <p class="text-sm text-[#475569] leading-relaxed">
+          <strong class="text-[#0F172A]">Shipping today (<code class="font-mono text-xs">v0.1.1</code>):</strong> Single-box stock <code class="font-mono text-xs text-[#0F172A]">llama.cpp</code> GGUF compilation, co-budgeted WDDM/Linux VRAM planning, zero-overlap eval suites, and offline Ed25519 <code class="font-mono text-xs text-[#0F172A]">.qcert</code> signing/verification. <strong class="text-[#0F172A]">Not yet turnkey:</strong> Multi-node <code class="font-mono text-xs text-[#0F172A]">vLLM</code> cluster orchestration and custom Blackwell Triton kernel packs remain in <code class="font-mono text-xs text-[#0F172A]">v0.2+</code> R&amp;D.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

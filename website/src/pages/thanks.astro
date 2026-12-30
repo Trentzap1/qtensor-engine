@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Order Confirmed — QTensor"
+  description="Post-checkout onboarding steps for QTensor Quant Shootout Audit and Custom Compile Sprint."
+  canonicalPath="/thanks/"
+  noindex={true}
+>
+  <section class="pt-16 pb-24 sm:pt-24 sm:pb-28">
+    <div class="max-w-2xl mx-auto px-5 sm:px-8">
+      <div class="bg-white border border-[#E2E8F0] rounded-2xl p-7 sm:p-10 space-y-6">
+        <div class="inline-flex items-center gap-2 font-mono text-xs text-[#0F766E] bg-[#0F766E]/10 px-3 py-1 rounded-full">
+          <span>Payment Received</span>
+          <span>·</span>
+          <span id="thanks-tier-badge">QTensor Sprint</span>
+        </div>
+
+        <h1 class="display-heading text-3xl sm:text-4xl text-[#0F172A]">
+          You're booked. Here are the 3 next steps.
+        </h1>
+
+        <ol class="space-y-4 text-sm text-[#475569] leading-relaxed">
+          <li class="flex gap-3">
+            <span class="font-mono font-semibold text-[#0F766E] shrink-0">01</span>
+            <span>Reply to your Stripe confirmation email or email <a href="mailto:consult@qtensor.com.au" class="font-mono text-[#0F766E] underline">consult@qtensor.com.au</a> with your model link/parameter count, target GPU VRAM + OS (<code class="font-mono text-xs text-[#0F172A]">Windows WDDM</code> or <code class="font-mono text-xs text-[#0F172A]">Linux</code>), and optional redacted eval prompts.</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="font-mono font-semibold text-[#0F766E] shrink-0">02</span>
+            <span>Need a mutual NDA before sharing private weights or prompts? Mention it in your reply and we will countersign before transfer.</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="font-mono font-semibold text-[#0F766E] shrink-0">03</span>
+            <span>Your turnaround clock (<span id="thanks-turnaround" class="font-mono text-[#0F172A]">~2–5 business days</span>) starts as soon as weights and prompt specs arrive.</span>
+          </li>
+        </ol>
+
+        <div class="pt-4 border-t border-[#E2E8F0] flex flex-wrap gap-3">
+          <a href="mailto:consult@qtensor.com.au?subject=QTensor%20Onboarding%20Specs" class="inline-flex items-center gap-2 bg-[#0F766E] hover:bg-[#115E59] text-white px-5 py-2.5 rounded-lg text-sm font-medium transition-colors">
+            Email Onboarding Specs →
+          </a>
+          <a href="/" class="inline-flex items-center px-5 py-2.5 rounded-lg border border-[#E2E8F0] text-sm font-medium text-[#475569] hover:text-[#0F172A] transition-colors">
+            Return Home
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const t = (new URLSearchParams(window.location.search).get('tier') || '').toLowerCase();
+      const badge = document.getElementById('thanks-tier-badge');
+      const turn = document.getElementById('thanks-turnaround');
+      if (t === '1a') {
+        badge.textContent = 'Tier 1A · Quant Shootout Audit (A$1,500)';
+        turn.textContent = '~2 business days';
+      } else if (t === '1b') {
+        badge.textContent = 'Tier 1B · Custom Compile & .qcert Sprint (A$2,900)';
+        turn.textContent = '~3–5 business days';
+      }
+    })();
+  </script>
+</BaseLayout>
