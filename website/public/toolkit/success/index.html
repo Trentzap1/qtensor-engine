@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Download Ready — QTensor Local-LLM Eval &amp; WDDM Toolkit v1.0</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    body { margin: 0; font-family: 'Inter', system-ui, sans-serif; background: #FAFAFA; color: #0F172A; line-height: 1.6; }
+    .wrap { max-width: 680px; margin: 64px auto; padding: 0 24px; }
+    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 32px; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .btn { display: inline-block; background: #0F766E; color: #fff; text-decoration: none; padding: 13px 24px; border-radius: 999px; font-weight: 600; font-size: 15px; margin-top: 16px; }
+    .btn:hover { background: #115E59; }
+    .box { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; padding: 14px; font-size: 12.5px; word-break: break-all; margin-top: 16px; }
+    .muted { color: #475569; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="card">
+      <div class="mono" style="font-size:12px;color:#0F766E;text-transform:uppercase;letter-spacing:0.08em;">Order Verified · QTensor Toolkit v1.0.0</div>
+      <h1 style="margin:10px 0 12px;font-size:28px;letter-spacing:-0.02em;">Your download is ready.</h1>
+      <p id="status" class="muted">Verifying your Stripe Checkout session…</p>
+      <div id="ready" style="display:none;">
+        <a id="dl-btn" class="btn" href="#">Download qtensor-local-toolkit-v1.0.0.zip</a>
+        <div class="box mono">
+          <div><strong>SHA-256:</strong> <span id="sha256">39490364250d10df54d012cd31af1ace7bb6f804c60a42c9a403253c4059616a</span></div>
+          <div style="margin-top:6px;"><strong>Link validity:</strong> 15 minutes (refresh this page with your receipt URL to re-issue)</div>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:24px;">
+        Closed this tab? Email <a href="mailto:consult@qtensor.com.au" style="color:#0F766E;">consult@qtensor.com.au</a> with your receipt email for a fresh link.
+      </p>
+      <p class="muted" style="font-size:12px;margin-top:20px;border-top:1px solid #E2E8F0;padding-top:14px;">
+        Trent Ian Parsons trading as QTensor (ABN 67 960 245 395, Launceston, Tasmania, Australia) · consult@qtensor.com.au · qtensor.com.au/#verify-qcert
+      </p>
+    </div>
+  </main>
+  <script>
+    const API_BASE = "https://api.qtensor.com.au";
+    const params = new URLSearchParams(window.location.search);
+    const sid = params.get("session_id");
+    const statusEl = document.getElementById("status");
+    const readyEl = document.getElementById("ready");
+    const dlBtn = document.getElementById("dl-btn");
+    const shaEl = document.getElementById("sha256");
+
+    if (!sid) {
+      statusEl.textContent = "Missing Stripe session_id in URL. Please use the redirect link from your Stripe checkout receipt or email consult@qtensor.com.au.";
+    } else {
+      fetch(`${API_BASE}/api/toolkit-download?session_id=${encodeURIComponent(sid)}&mode=info`)
+        .then(r => r.json())
+        .then(data => {
+          if (!data.ok) throw new Error(data.error || "Verification failed");
+          statusEl.textContent = "Payment confirmed (AUD). Click below to download your toolkit archive.";
+          dlBtn.href = `${API_BASE}${data.download_path}`;
+          if (data.sha256) shaEl.textContent = data.sha256;
+          readyEl.style.display = "block";
+        })
+        .catch(err => {
+          statusEl.textContent = `Could not verify checkout session (${err.message}). Please email consult@qtensor.com.au with your receipt.`;
+        });
+    }
+  </script>
+</body>
+</html>
